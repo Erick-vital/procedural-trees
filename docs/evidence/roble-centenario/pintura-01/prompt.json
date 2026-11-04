@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-04",
+  "tool": "image_gen.imagegen (integrado)",
+  "status": "propuesta_pendiente_de_aprobacion",
+  "reference": "assets/roble-pintado/v0.2.0/foliage.png",
+  "reference_role": "Pintura fuente del roble existente; edición sutil para centenario.",
+  "prompt": "Use case: precise-object-edit. Asset type: proposed hand-painted foliage source sheet for a centenarian oak in a stylized low-poly Godot game. Image 1 is the edit target: four isolated lobed oak leaves in a 2x2 layout from the existing approved oak painting. Produce a subtle aged variation of this SAME sheet. Preserve the four leaves' placement, size, attachment stems, recognizable rounded oak lobes, main veins, and broad opaque brushwork style. Keep full leaves within frame with transparent spacing. Change color selectively: retain one healthy deep green leaf; make two leaves a little less saturated, dusty olive and sage green; give the remaining leaf a gentle muted warm green. Add restrained warm/cool tonal variation inside each leaf using broad painted strokes matching the original. Add tiny irregular dry ochre edge touches on a few lobes and just a few small muted brown weathering speckles, sparse and subtle (well below 5 percent surface). Permit only minute edge nicks on one or two lobes; preserve overall leaf fullness. Most surface remains living green. The result should feel like the same oak with a little age and weathering. No autumn orange, no dead leaves, no extensive yellowing, no big holes, no photorealism, no outlines, no shadows, no labels, no text, no extra objects. True transparent background. This is a painting proposal, not a rendered tree or branch atlas.",
+  "output": "docs/evidence/roble-centenario/pintura-01/propuesta.png",
+  "transparent_background": true,
+  "seed": "No expuesta por la herramienta; conservar PNG para reproducir esta propuesta.",
+  "reference_sha256": "742fa095c8ba9d382afa4e73e35198b034632825a0e820942be75efbfcb0100d",
+  "output_sha256": "3031bcb1ae30b4a3c62bbbfbdeeda374fa6a38c30b3ad97ba0261a6c154b2659"
+}

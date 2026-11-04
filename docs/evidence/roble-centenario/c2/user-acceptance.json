@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-04",
+  "status": "accepted",
+  "user_message": "me gusta, apruebo la rama, sigue con el árbol completo",
+  "scope": "Rama centenaria3100/p:0 sobre bare aprobado:18 ejes,42 grupos,798 tris/dos materiales. Autoriza integrar árbol completo y tres controles; no aprueba por adelantado las copas completas.",
+  "approved_branch_glb_sha256": "f99f614959a671da1188d8254ab7615da5db554c3d2473653435c9f7f22f9da7",
+  "approved_bare_branch_glb_sha256": "95696881900bf980cb926345a972eec8992f05d6c5cdeb79bc5fe5ec2931133f",
+  "approved_groups_sha256": "bd5be735330f5cbf90005820915c889763d39f172d5eae8c886a9241d42176a6",
+  "evidence": "docs/evidence/roble-centenario/c2/informe.md",
+  "no_performance_tests": true
+}

@@ -1,0 +1,23 @@
+{
+  "version": "1.0.0",
+  "status": "completed",
+  "started_at": "2026-11-04T08:43:45.356217+00:00",
+  "workflow": "codex-in-repository",
+  "independent_model_call": false,
+  "count": 4,
+  "origin": "codex-session",
+  "origin_is_declared": true,
+  "blueprint_sha256": "7bd41f421af152928e7009583064d2cbb84d9f8864046f13652f6b202b9368e2",
+  "request_sha256": "c873cb81013a921a713b031ac598ac19b6bbf2ba141ff9b78e24e4c8c4af36a4",
+  "resolved_sha256": "f75edf392f76096bb31342a5fe64db249a4f5949a795a4761ef44e87abea81d2",
+  "finished_at": "2026-11-04T08:43:45.483355+00:00",
+  "files_sha256": {
+    "request.json": "846c34b1cb575314fafa49a42b7bd49560a8e8e992f39752e6f2c0b52df56bdc",
+    "resolved.json": "609d24488c5bb15a18585cf220f321b1a2fd6b167c0b783f20157c9cc6e48bba",
+    "blueprint.json": "b1e9257cb4c510a54ddc87273061242da8c01119f53805a816f2a903ac4ed3e7"
+  },
+  "sources_sha256": {
+    "src/treegen/language.py": "d1f49d01716c316fdfb2cfcfeda7bfeb2792886e489f6c68a01ddd8ff7a60e09",
+    "src/treegen/blueprints.py": "51c187c076b30d3a1e187e0409b333c77bd00d985c495f48e519e3b49a4f21f5"
+  }
+}

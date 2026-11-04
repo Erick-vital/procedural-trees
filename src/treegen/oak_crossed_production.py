@@ -23,9 +23,10 @@ def wood_model(reference, wood, resolved):
     return build_wood(wood,reference['branches'],.02,secondary_only=True)
 
 
-def validate_resources(resources):
-    if set(resources)!=set(PATHS):raise ValueError('Recursos de cruzadas incompletos')
-    for key,path in PATHS.items():
+def validate_resources(resources,paths=None):
+    paths=PATHS if paths is None else paths
+    if set(resources)!=set(paths):raise ValueError('Recursos de cruzadas incompletos')
+    for key,path in paths.items():
         r=resources[key];p=ROOT/path
         if r['path']!=path or not p.is_file() or p.stat().st_size>16*1024*1024:raise ValueError('Recurso fuera del catálogo o excesivo')
         raw=p.read_bytes()
@@ -33,7 +34,7 @@ def validate_resources(resources):
         if path.endswith('.png'):
             size=(2000,2000) if key=='foliage' else (1254,1254)
             if raw[:8]!=b'\x89PNG\r\n\x1a\n' or struct.unpack_from('>II',raw,16)!=size:raise ValueError('Dimensiones de recurso incorrectas')
-    frozen=json.loads((ROOT/PATHS['templates']).read_text())
+    frozen=json.loads((ROOT/paths['templates']).read_text())
     if len(frozen['templates'])!=8 or (frozen['grid'],frozen['tile_px'],frozen['usable'])!=(5,400,.92):raise ValueError('Plantillas incompatibles')
     return frozen
 

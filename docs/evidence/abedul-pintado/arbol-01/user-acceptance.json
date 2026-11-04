@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-04",
+  "status": "accepted",
+  "user_message": "pues la verdad gusta, es simple pero el abedul es un arbol simple en general, yo daria esta version por aprobada",
+  "scope": "Aprobación artística del abedul adulto10 m/abedul_pintado@1.0.0 presentado, piloto y controles6100–6103. No extiende aprobación a nuevas edades ni semillas no revisadas. La consulta sobre una variante anciana es una propuesta por discutir, no autorización de implementación.",
+  "approved_glbs_sha256": {
+    "pilot": "296d4d0cb180871d7258a15f02dba50f48a1c25f4686364615c5ec874a3e32ac",
+    "control-01": "738f636d033c554ee787c25060bf28ee36bb0cce8f7ecf316b61ca1c2ec80bc4",
+    "control-02": "4942766342416e4b3fab00a5b720282b307d7e7680d7cdc18ee63c7ad085c6d6",
+    "control-03": "8bb5b0c2663f76150fca03afa34d1d63f16763e8204f7510d525138cb9a74c5d"
+  },
+  "recipe_sha256": "6435dac51ae6ab4eeab3d22d5b74db44a5a9e8d6cb70eadcbba3b398014caceb",
+  "evidence": "docs/evidence/abedul-pintado/arbol-01/informe.md",
+  "gallery": "artifacts/abedul-pintado/arbol-02/index.html",
+  "recipe_metadata": "Receta congelada con metadato histórico experimental; aprobación registrada aparte sin cambiar hashes.",
+  "performance_tests": "Sin nuevos benchmarks."
+}

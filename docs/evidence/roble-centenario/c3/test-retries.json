@@ -1,0 +1,22 @@
+{
+  "initial_results": "artifacts/roble-centenario/c3-completo-01/tests/results-initial.json",
+  "retries": [
+    {
+      "file": "tests/test_execution.py",
+      "initial_log": "artifacts/roble-centenario/c3-completo-01/tests/test_execution.txt",
+      "initial_exit_code": 1,
+      "retry_log": "artifacts/roble-centenario/c3-completo-01/tests/retry-execution.txt",
+      "retry_exit_code": 0,
+      "reason": "Socket loopback no permitido dentro del sandbox; repetición fuera."
+    },
+    {
+      "file": "tests/test_oak_centenarian_canopy.py",
+      "initial_log": "artifacts/roble-centenario/c3-completo-01/tests/test_oak_centenarian_canopy.txt",
+      "initial_exit_code": 1,
+      "retry_log": "artifacts/roble-centenario/c3-completo-01/tests/retry-centenarian-canopy.txt",
+      "retry_exit_code": 0,
+      "reason": "La suite importó el test anterior a la corrección; repetición con ledger.axis_quotas correcta."
+    }
+  ],
+  "final_passed": true
+}

@@ -1,0 +1,20 @@
+{
+  "version": "centenarian-paint-0.1.0",
+  "tool": "Blender Cycles CPU, 8 muestras, seed2718",
+  "source": "source-foliage.png",
+  "source_sha256": "3031bcb1ae30b4a3c62bbbfbdeeda374fa6a38c30b3ad97ba0261a6c154b2659",
+  "foliage_sha256": "08fe2f049daad57d7a5d21e132638f9f11b4df059d6681409e85151aabc607f0",
+  "size": [
+    2000,
+    2000
+  ],
+  "alpha_matches_historical": true,
+  "method": "Color de la propuesta aprobada; alfa de fuente histórica conserva siluetas, raíces y contactos. Plantillas/UV históricos sin cambios. No usa el alfa generado de la propuesta. Color histórico como respaldo donde la propuesta es transparente, para evitar bordes negros.",
+  "bake_command": "blender --background --factory-startup --python blender/bake_centenarian_paint.py",
+  "sources_sha256": {
+    "blender/bake_centenarian_paint.py": "b39fe50842d9c53d3604ed7babce3a304717496dff961ec2905c17888590778b",
+    "blender/oak_crossed_trial.py": "1aa5975da25394082831fbcbc942491f449aa7d6af4ccd6edcc108805259ea7f",
+    "assets/roble-pintado/v0.3.0/templates.json": "39d00e37cd1fa7ce3a2e8a4388b768c850e7455fa633032be1e65f0105c9006f",
+    "assets/roble-pintado/v0.2.0/foliage.png": "742fa095c8ba9d382afa4e73e35198b034632825a0e820942be75efbfcb0100d"
+  }
+}

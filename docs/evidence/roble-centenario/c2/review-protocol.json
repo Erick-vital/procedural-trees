@@ -1,0 +1,1135 @@
+{
+  "shots": [
+    {
+      "id": "front",
+      "camera": {
+        "location": [
+          7.845602,
+          -46.2677990286067,
+          14.969263663432804
+        ],
+        "basis_columns": [
+          [
+            1.0,
+            0.0,
+            -0.0
+          ],
+          [
+            0.0,
+            0.11914522061843064,
+            0.9928768384869221
+          ],
+          [
+            0.0,
+            -0.9928768384869221,
+            0.11914522061843064
+          ]
+        ],
+        "ortho_scale": 19.0763863
+      },
+      "background": "#EEE9DF",
+      "light": [
+        -35,
+        -25,
+        0
+      ]
+    },
+    {
+      "id": "side",
+      "camera": {
+        "location": [
+          57.2556075286067,
+          3.1422064999999995,
+          14.969263663432804
+        ],
+        "basis_columns": [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            -0.11914522061843064,
+            0.0,
+            0.9928768384869221
+          ],
+          [
+            0.9928768384869221,
+            0.0,
+            0.11914522061843064
+          ]
+        ],
+        "ortho_scale": 19.0763863
+      },
+      "background": "#EEE9DF",
+      "light": [
+        -35,
+        -25,
+        0
+      ]
+    },
+    {
+      "id": "perspective",
+      "camera": {
+        "location": [
+          41.70604589218807,
+          -30.718237392188072,
+          22.58424055687523
+        ],
+        "basis_columns": [
+          [
+            0.7071067811865476,
+            0.7071067811865476,
+            -0.0
+          ],
+          [
+            -0.19245008972987526,
+            0.19245008972987526,
+            0.9622504486493764
+          ],
+          [
+            0.6804138174397717,
+            -0.6804138174397717,
+            0.2721655269759087
+          ]
+        ],
+        "ortho_scale": 19.0763863
+      },
+      "background": "#EEE9DF",
+      "light": [
+        -35,
+        -25,
+        0
+      ]
+    },
+    {
+      "id": "back",
+      "camera": {
+        "location": [
+          -26.577212753060778,
+          37.56502125306078,
+          19.36690742591823
+        ],
+        "basis_columns": [
+          [
+            -0.7071067811865476,
+            -0.7071067811865476,
+            0.0
+          ],
+          [
+            0.14673479641335554,
+            -0.14673479641335554,
+            0.978231976089037
+          ],
+          [
+            -0.6917144638660746,
+            0.6917144638660746,
+            0.20751433915982237
+          ]
+        ],
+        "ortho_scale": 19.0763863
+      },
+      "background": "#EEE9DF",
+      "light": [
+        -35,
+        -25,
+        0
+      ]
+    },
+    {
+      "id": "top",
+      "camera": {
+        "location": [
+          7.845602,
+          3.1422064999999995,
+          58.80454900000001
+        ],
+        "basis_columns": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "ortho_scale": 19.0763863
+      },
+      "background": "#EEE9DF",
+      "light": [
+        -35,
+        -25,
+        0
+      ]
+    },
+    {
+      "id": "below",
+      "camera": {
+        "location": [
+          39.38256359308588,
+          -28.394755093085873,
+          -13.03581011516011
+        ],
+        "basis_columns": [
+          [
+            0.7071067811865476,
+            0.7071067811865476,
+            -0.0
+          ],
+          [
+            0.3136775004637546,
+            -0.3136775004637546,
+            0.8962214298964417
+          ],
+          [
+            0.6337242505244779,
+            -0.6337242505244779,
+            -0.4436069753671345
+          ]
+        ],
+        "ortho_scale": 19.0763863
+      },
+      "background": "#EEE9DF",
+      "light": [
+        -35,
+        -25,
+        0
+      ]
+    },
+    {
+      "id": "medium",
+      "camera": {
+        "location": [
+          41.70604589218807,
+          -30.718237392188072,
+          22.58424055687523
+        ],
+        "basis_columns": [
+          [
+            0.7071067811865476,
+            0.7071067811865476,
+            -0.0
+          ],
+          [
+            -0.19245008972987526,
+            0.19245008972987526,
+            0.9622504486493764
+          ],
+          [
+            0.6804138174397717,
+            -0.6804138174397717,
+            0.2721655269759087
+          ]
+        ],
+        "ortho_scale": 36.4939564
+      },
+      "background": "#EEE9DF",
+      "light": [
+        -35,
+        -25,
+        0
+      ],
+      "receiver": false
+    },
+    {
+      "id": "far",
+      "camera": {
+        "location": [
+          41.70604589218807,
+          -30.718237392188072,
+          22.58424055687523
+        ],
+        "basis_columns": [
+          [
+            0.7071067811865476,
+            0.7071067811865476,
+            -0.0
+          ],
+          [
+            -0.19245008972987526,
+            0.19245008972987526,
+            0.9622504486493764
+          ],
+          [
+            0.6804138174397717,
+            -0.6804138174397717,
+            0.2721655269759087
+          ]
+        ],
+        "ortho_scale": 66.352648
+      },
+      "background": "#EEE9DF",
+      "light": [
+        -35,
+        -25,
+        0
+      ],
+      "receiver": false
+    },
+    {
+      "id": "dark",
+      "camera": {
+        "location": [
+          41.70604589218807,
+          -30.718237392188072,
+          22.58424055687523
+        ],
+        "basis_columns": [
+          [
+            0.7071067811865476,
+            0.7071067811865476,
+            -0.0
+          ],
+          [
+            -0.19245008972987526,
+            0.19245008972987526,
+            0.9622504486493764
+          ],
+          [
+            0.6804138174397717,
+            -0.6804138174397717,
+            0.2721655269759087
+          ]
+        ],
+        "ortho_scale": 19.0763863
+      },
+      "background": "#252A28",
+      "light": [
+        -35,
+        -25,
+        0
+      ],
+      "receiver": false
+    },
+    {
+      "id": "alternate-light",
+      "camera": {
+        "location": [
+          41.70604589218807,
+          -30.718237392188072,
+          22.58424055687523
+        ],
+        "basis_columns": [
+          [
+            0.7071067811865476,
+            0.7071067811865476,
+            -0.0
+          ],
+          [
+            -0.19245008972987526,
+            0.19245008972987526,
+            0.9622504486493764
+          ],
+          [
+            0.6804138174397717,
+            -0.6804138174397717,
+            0.2721655269759087
+          ]
+        ],
+        "ortho_scale": 19.0763863
+      },
+      "background": "#EEE9DF",
+      "light": [
+        35,
+        120,
+        0
+      ],
+      "receiver": false
+    },
+    {
+      "id": "shadow_perspective",
+      "camera": {
+        "location": [
+          41.70604589218807,
+          -30.718237392188072,
+          22.58424055687523
+        ],
+        "basis_columns": [
+          [
+            0.7071067811865476,
+            0.7071067811865476,
+            -0.0
+          ],
+          [
+            -0.19245008972987526,
+            0.19245008972987526,
+            0.9622504486493764
+          ],
+          [
+            0.6804138174397717,
+            -0.6804138174397717,
+            0.2721655269759087
+          ]
+        ],
+        "ortho_scale": 23.2234268
+      },
+      "background": "#EEE9DF",
+      "light": [
+        -75,
+        -25,
+        0
+      ],
+      "receiver": true
+    },
+    {
+      "id": "contact-close",
+      "camera": {
+        "location": [
+          19.055862555855487,
+          -5.179506121371952,
+          14.068738782341603
+        ],
+        "basis_columns": [
+          [
+            0.7071067811865476,
+            0.7071067811865476,
+            -0.0
+          ],
+          [
+            -0.19245008972987526,
+            0.19245008972987526,
+            0.9622504486493764
+          ],
+          [
+            0.6804138174397717,
+            -0.6804138174397717,
+            0.2721655269759087
+          ]
+        ],
+        "ortho_scale": 3.74465786160671
+      },
+      "background": "#EEE9DF",
+      "light": [
+        -35,
+        -25,
+        0
+      ]
+    }
+  ],
+  "godot": [
+    {
+      "assets": {
+        "bare": {
+          "materials": [
+            {
+              "cull_mode": 2,
+              "cutoff": 0.5,
+              "imported_texture_filter": 3,
+              "mipmap_count": 10,
+              "mipmaps": true,
+              "name": "Painted_Bark",
+              "normal_map": false,
+              "review_texture_filter": 5,
+              "roughness": 0.949999988079071,
+              "shadow_casting": 2,
+              "texture_size": [
+                1254,
+                1254
+              ],
+              "transparency": 0
+            }
+          ],
+          "triangles": 546
+        }
+      },
+      "captures": [
+        {
+          "asset": "bare",
+          "material_settings": [
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Bark"
+            }
+          ],
+          "path": "bare--front.png",
+          "shot": "front"
+        },
+        {
+          "asset": "bare",
+          "material_settings": [
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Bark"
+            }
+          ],
+          "path": "bare--side.png",
+          "shot": "side"
+        },
+        {
+          "asset": "bare",
+          "material_settings": [
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Bark"
+            }
+          ],
+          "path": "bare--perspective.png",
+          "shot": "perspective"
+        },
+        {
+          "asset": "bare",
+          "material_settings": [
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Bark"
+            }
+          ],
+          "path": "bare--back.png",
+          "shot": "back"
+        },
+        {
+          "asset": "bare",
+          "material_settings": [
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Bark"
+            }
+          ],
+          "path": "bare--top.png",
+          "shot": "top"
+        },
+        {
+          "asset": "bare",
+          "material_settings": [
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Bark"
+            }
+          ],
+          "path": "bare--below.png",
+          "shot": "below"
+        },
+        {
+          "asset": "bare",
+          "material_settings": [
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Bark"
+            }
+          ],
+          "path": "bare--medium.png",
+          "shot": "medium"
+        },
+        {
+          "asset": "bare",
+          "material_settings": [
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Bark"
+            }
+          ],
+          "path": "bare--far.png",
+          "shot": "far"
+        },
+        {
+          "asset": "bare",
+          "material_settings": [
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Bark"
+            }
+          ],
+          "path": "bare--dark.png",
+          "shot": "dark"
+        },
+        {
+          "asset": "bare",
+          "material_settings": [
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Bark"
+            }
+          ],
+          "path": "bare--alternate-light.png",
+          "shot": "alternate-light"
+        },
+        {
+          "asset": "bare",
+          "material_settings": [
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Bark"
+            }
+          ],
+          "path": "bare--shadow_perspective.png",
+          "shot": "shadow_perspective"
+        },
+        {
+          "asset": "bare",
+          "material_settings": [
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Bark"
+            }
+          ],
+          "path": "bare--contact-close.png",
+          "shot": "contact-close"
+        }
+      ],
+      "environment": {
+        "ambient": 0.5,
+        "exposure": 1,
+        "shadow_bias": 0.100000001490116,
+        "shadow_normal_bias": 2.0,
+        "shadows": true,
+        "sun_energy": 1.2,
+        "tonemap": "linear"
+      },
+      "godot": {
+        "build": "official",
+        "hash": "ed1daf0bf001b61586d9930840f2f1394092c079",
+        "hex": 263938,
+        "major": 4,
+        "minor": 7,
+        "patch": 2,
+        "status": "stable",
+        "string": "4.7.2-stable (official)",
+        "timestamp": 0
+      },
+      "msaa": 2,
+      "passed": true,
+      "renderer": "gl_compatibility",
+      "video_adapter": "NVIDIA GeForce RTX 5060"
+    },
+    {
+      "assets": {
+        "painted": {
+          "materials": [
+            {
+              "cull_mode": 2,
+              "cutoff": 0.5,
+              "imported_texture_filter": 3,
+              "mipmap_count": 10,
+              "mipmaps": true,
+              "name": "Painted_Bark",
+              "normal_map": false,
+              "review_texture_filter": 5,
+              "roughness": 0.949999988079071,
+              "shadow_casting": 2,
+              "texture_size": [
+                1254,
+                1254
+              ],
+              "transparency": 0
+            },
+            {
+              "cull_mode": 2,
+              "cutoff": 0.5,
+              "imported_texture_filter": 3,
+              "mipmap_count": 10,
+              "mipmaps": true,
+              "name": "Painted_Foliage",
+              "normal_map": false,
+              "review_texture_filter": 5,
+              "roughness": 0.949999988079071,
+              "shadow_casting": 2,
+              "texture_size": [
+                2000,
+                2000
+              ],
+              "transparency": 2
+            }
+          ],
+          "triangles": 798
+        }
+      },
+      "captures": [
+        {
+          "asset": "painted",
+          "material_settings": [
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Bark"
+            },
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Foliage"
+            }
+          ],
+          "path": "painted--front.png",
+          "shot": "front"
+        },
+        {
+          "asset": "painted",
+          "material_settings": [
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Bark"
+            },
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Foliage"
+            }
+          ],
+          "path": "painted--side.png",
+          "shot": "side"
+        },
+        {
+          "asset": "painted",
+          "material_settings": [
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Bark"
+            },
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Foliage"
+            }
+          ],
+          "path": "painted--perspective.png",
+          "shot": "perspective"
+        },
+        {
+          "asset": "painted",
+          "material_settings": [
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Bark"
+            },
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Foliage"
+            }
+          ],
+          "path": "painted--back.png",
+          "shot": "back"
+        },
+        {
+          "asset": "painted",
+          "material_settings": [
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Bark"
+            },
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Foliage"
+            }
+          ],
+          "path": "painted--top.png",
+          "shot": "top"
+        },
+        {
+          "asset": "painted",
+          "material_settings": [
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Bark"
+            },
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Foliage"
+            }
+          ],
+          "path": "painted--below.png",
+          "shot": "below"
+        },
+        {
+          "asset": "painted",
+          "material_settings": [
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Bark"
+            },
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Foliage"
+            }
+          ],
+          "path": "painted--medium.png",
+          "shot": "medium"
+        },
+        {
+          "asset": "painted",
+          "material_settings": [
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Bark"
+            },
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Foliage"
+            }
+          ],
+          "path": "painted--far.png",
+          "shot": "far"
+        },
+        {
+          "asset": "painted",
+          "material_settings": [
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Bark"
+            },
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Foliage"
+            }
+          ],
+          "path": "painted--dark.png",
+          "shot": "dark"
+        },
+        {
+          "asset": "painted",
+          "material_settings": [
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Bark"
+            },
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Foliage"
+            }
+          ],
+          "path": "painted--alternate-light.png",
+          "shot": "alternate-light"
+        },
+        {
+          "asset": "painted",
+          "material_settings": [
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Bark"
+            },
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Foliage"
+            }
+          ],
+          "path": "painted--shadow_perspective.png",
+          "shot": "shadow_perspective"
+        },
+        {
+          "asset": "painted",
+          "material_settings": [
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Bark"
+            },
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Foliage"
+            }
+          ],
+          "path": "painted--contact-close.png",
+          "shot": "contact-close"
+        }
+      ],
+      "environment": {
+        "ambient": 0.5,
+        "exposure": 1,
+        "shadow_bias": 0.100000001490116,
+        "shadow_normal_bias": 2.0,
+        "shadows": true,
+        "sun_energy": 1.2,
+        "tonemap": "linear"
+      },
+      "godot": {
+        "build": "official",
+        "hash": "ed1daf0bf001b61586d9930840f2f1394092c079",
+        "hex": 263938,
+        "major": 4,
+        "minor": 7,
+        "patch": 2,
+        "status": "stable",
+        "string": "4.7.2-stable (official)",
+        "timestamp": 0
+      },
+      "msaa": 2,
+      "passed": true,
+      "renderer": "gl_compatibility",
+      "video_adapter": "NVIDIA GeForce RTX 5060"
+    },
+    {
+      "assets": {
+        "foliage": {
+          "materials": [
+            {
+              "cull_mode": 2,
+              "cutoff": 0.5,
+              "imported_texture_filter": 3,
+              "mipmap_count": 10,
+              "mipmaps": true,
+              "name": "Painted_Foliage",
+              "normal_map": false,
+              "review_texture_filter": 5,
+              "roughness": 0.949999988079071,
+              "shadow_casting": 2,
+              "texture_size": [
+                2000,
+                2000
+              ],
+              "transparency": 2
+            }
+          ],
+          "triangles": 252
+        }
+      },
+      "captures": [
+        {
+          "asset": "foliage",
+          "material_settings": [
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Foliage"
+            }
+          ],
+          "path": "foliage--front.png",
+          "shot": "front"
+        },
+        {
+          "asset": "foliage",
+          "material_settings": [
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Foliage"
+            }
+          ],
+          "path": "foliage--side.png",
+          "shot": "side"
+        },
+        {
+          "asset": "foliage",
+          "material_settings": [
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Foliage"
+            }
+          ],
+          "path": "foliage--perspective.png",
+          "shot": "perspective"
+        },
+        {
+          "asset": "foliage",
+          "material_settings": [
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Foliage"
+            }
+          ],
+          "path": "foliage--back.png",
+          "shot": "back"
+        },
+        {
+          "asset": "foliage",
+          "material_settings": [
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Foliage"
+            }
+          ],
+          "path": "foliage--top.png",
+          "shot": "top"
+        },
+        {
+          "asset": "foliage",
+          "material_settings": [
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Foliage"
+            }
+          ],
+          "path": "foliage--below.png",
+          "shot": "below"
+        },
+        {
+          "asset": "foliage",
+          "material_settings": [
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Foliage"
+            }
+          ],
+          "path": "foliage--medium.png",
+          "shot": "medium"
+        },
+        {
+          "asset": "foliage",
+          "material_settings": [
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Foliage"
+            }
+          ],
+          "path": "foliage--far.png",
+          "shot": "far"
+        },
+        {
+          "asset": "foliage",
+          "material_settings": [
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Foliage"
+            }
+          ],
+          "path": "foliage--dark.png",
+          "shot": "dark"
+        },
+        {
+          "asset": "foliage",
+          "material_settings": [
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Foliage"
+            }
+          ],
+          "path": "foliage--alternate-light.png",
+          "shot": "alternate-light"
+        },
+        {
+          "asset": "foliage",
+          "material_settings": [
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Foliage"
+            }
+          ],
+          "path": "foliage--shadow_perspective.png",
+          "shot": "shadow_perspective"
+        },
+        {
+          "asset": "foliage",
+          "material_settings": [
+            {
+              "alpha_aa": 0,
+              "alpha_edge": 0.300000011920929,
+              "filter": 5,
+              "name": "Painted_Foliage"
+            }
+          ],
+          "path": "foliage--contact-close.png",
+          "shot": "contact-close"
+        }
+      ],
+      "environment": {
+        "ambient": 0.5,
+        "exposure": 1,
+        "shadow_bias": 0.100000001490116,
+        "shadow_normal_bias": 2.0,
+        "shadows": true,
+        "sun_energy": 1.2,
+        "tonemap": "linear"
+      },
+      "godot": {
+        "build": "official",
+        "hash": "ed1daf0bf001b61586d9930840f2f1394092c079",
+        "hex": 263938,
+        "major": 4,
+        "minor": 7,
+        "patch": 2,
+        "status": "stable",
+        "string": "4.7.2-stable (official)",
+        "timestamp": 0
+      },
+      "msaa": 2,
+      "passed": true,
+      "renderer": "gl_compatibility",
+      "video_adapter": "NVIDIA GeForce RTX 5060"
+    }
+  ],
+  "generation_script_sha256": "d824afdbea90b721b462f794b6f28afbf80049bfa33c56cc3a54871dedb85c13",
+  "camera_helper_sha256": "bb387c56923b6841703cef8069867adc42cf06d064385e8fdd5c0e3f5e57080f",
+  "runtime_adapter_sha256": "0cf893cc2b42b3785de12ef7c952792ce81a6450ae742f22e65410bbe6f269df"
+}

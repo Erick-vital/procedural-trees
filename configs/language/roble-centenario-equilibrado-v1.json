@@ -1,0 +1,59 @@
+{
+  "version": "1.0.0",
+  "request": "Moderar la fatiga del centenario: mantener carácter viejo con mayor follaje en brazos fatigados y algunas puntas recuperadas, contraste más suave con focos activos. Conservar madera,54 grupos centrales,pintura aprobada,264 grupos y presupuesto. Semillas3100–3103,copa17/pintura2718.",
+  "origin": "codex-session",
+  "cases": [
+    {
+      "id": "centenario-3100",
+      "seeds": {
+        "base": 3100,
+        "canopy": 17,
+        "paint": 2718
+      },
+      "proposal": {
+        "profile": "centenario",
+        "changes": [],
+        "explanation": "Aplicar la misma regla de fatiga moderada a esta semilla: mantener selección sectorial, recuperar grupos y terminaciones en brazos fatigados, reducir contraste activo. Conservar madera y pintura C5."
+      }
+    },
+    {
+      "id": "centenario-3101",
+      "seeds": {
+        "base": 3101,
+        "canopy": 17,
+        "paint": 2718
+      },
+      "proposal": {
+        "profile": "centenario",
+        "changes": [],
+        "explanation": "Aplicar la misma regla de fatiga moderada a esta semilla: mantener selección sectorial, recuperar grupos y terminaciones en brazos fatigados, reducir contraste activo. Conservar madera y pintura C5."
+      }
+    },
+    {
+      "id": "centenario-3102",
+      "seeds": {
+        "base": 3102,
+        "canopy": 17,
+        "paint": 2718
+      },
+      "proposal": {
+        "profile": "centenario",
+        "changes": [],
+        "explanation": "Aplicar la misma regla de fatiga moderada a esta semilla: mantener selección sectorial, recuperar grupos y terminaciones en brazos fatigados, reducir contraste activo. Conservar madera y pintura C5."
+      }
+    },
+    {
+      "id": "centenario-3103",
+      "seeds": {
+        "base": 3103,
+        "canopy": 17,
+        "paint": 2718
+      },
+      "proposal": {
+        "profile": "centenario",
+        "changes": [],
+        "explanation": "Aplicar la misma regla de fatiga moderada a esta semilla: mantener selección sectorial, recuperar grupos y terminaciones en brazos fatigados, reducir contraste activo. Conservar madera y pintura C5."
+      }
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 Fecha: 2026-10-26. Nueva especie solicitada por el usuario después del roble y
 del pino. Alcance autorizado actual: **pintura y rama aprobadas; árbol completo
-integrado y verificado, aceptación artística pendiente**. Aplicar la [política de nuevos árboles](../docs/politica-arboles-optimizados.md).
+integrado, verificado y aprobado por el usuario el2026-11-04**. Aplicar la [política de nuevos árboles](../docs/politica-arboles-optimizados.md).
 
 ## Dirección propuesta
 
@@ -28,8 +28,8 @@ Tres pruebas pasan, GLB repetido idéntico y reimportado en Blender/Godot;
 [Resultado y reproducción](../docs/evidence/abedul-pintado/rama-01/informe.md).
 
 Rama aceptada posteriormente; [aceptación y continuación](../docs/evidence/abedul-pintado/rama-01/user-acceptance.json).
-Siguiente paso: valoración del árbol completo, ya implementado como se detalla
-al final. No iniciar nuevas edades o fases adicionales por su entrega.
+Árbol completo aprobado; [aceptación y hashes](../docs/evidence/abedul-pintado/arbol-01/user-acceptance.json).
+No iniciar nuevas edades o fases adicionales por su entrega.
 
 La futura representación deberá usar cruzadas, pintura de estilo manual,
 máximo dos materiales y menos de 7000 triángulos totales. La ilustración no
@@ -71,5 +71,9 @@ de madera a 5 mm; revisión visual de copa y madera en Godot.
 CLI con render también idéntico y regresiones roble/pino/columnar exactas.
 80 capturas reales inspeccionadas en cuatro láminas; visor con cuatro semillas.
 [Informe y reproducción](../docs/evidence/abedul-pintado/arbol-01/informe.md).
-**Árbol completo pendiente de aceptación artística del usuario**; perfil
-experimental, sin prometer otras alturas/edades, rendimiento o todos los rangos.
+**Árbol completo aprobado por el usuario el2026-11-04**; metadato experimental
+histórico conservado, sin prometer otras alturas/edades, rendimiento o todos los rangos.
+
+El usuario consulta una posible variante anciana y lecciones del roble. Se trata
+de una exploración de dirección, sin autorizar aún nuevas edades ni rediseñar
+el adulto aprobado. Mantener la política de madera/pintura/rama antes de copa.

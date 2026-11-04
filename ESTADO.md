@@ -1,15 +1,14 @@
 # Estado del proyecto
-
 Última actualización: 2026-11-04.
 ## Situación actual
 
 [Sistema de blueprints](plans/sistema-blueprints.md): **B0–B5 cerrado técnicamente**.
-Dos tipos al cierre B5; catálogo actual: cinco tipos/diecinueve recetas, incluido sauce.
+Dos tipos al cierre B5; catálogo actual: cinco tipos/veintitrés recetas, incluido sauce.
 [F4 lenguaje natural](plans/f4-lenguaje-blueprints.md): **cerrado y aprobado por el usuario**.
 [Arquitectura O5/OF11](plans/arquitectura-roble.md): **familia madura3100–3104 aprobada**; registrada como roble3.0.0 con tres ejes ascendentes. O1–O5/OF8–OF10 históricos conservados.
 [Sauce pintado](plans/sauce-pintado.md): **1.1.0 cerrado y aprobado; 1.0.0 rechazado artísticamente**.
 [Transiciones](plans/transiciones-estacionales.md): **T0–T6 cerradas y lote aprobado; entrega 0.1.0**.
-[Abedul](plans/abedul-pintado.md) 1.0.0 integrado/verificado; arte pendiente.
+[Abedul](plans/abedul-pintado.md) 1.0.0 integrado/verificado/aprobado.
 Roble 2.2.0 cerrado: piloto/joven/adulto/viejo **6812/3132/5820/6900 tris**.
 [Resultado y reproducción](docs/evidence/roble-pintado/integracion-madera-01/informe.md).
 Pino [PP1–PP4](plans/pino-pintado.md) cerrado: **2.3.0 aprobado**, cuatro casos.
@@ -45,7 +44,7 @@ la familia ensayada**, como alternativa explícita a Q3.
   tris**, 399 grupos/1197 planos, dos materiales, PNG de rama 0.1.0 conservados.
   155 pruebas, ocho defectos rechazados, repetición/CLI con GLB idéntico,
   regresiones roble/pino/columnar exactas y 80 capturas Godot inspeccionadas.
-  [Informe y visor](docs/evidence/abedul-pintado/arbol-01/informe.md). Arte pendiente.
+  [Informe y aceptación](docs/evidence/abedul-pintado/arbol-01/informe.md). Arte aprobado.
 - Pino PP1–PP3: dirección A/cruzadas elegidas; atlas/corteza 0.1.0 y materiales
   Godot verificados. [Pintura](docs/evidence/pino-pintado/pp2/informe.md), [materiales](docs/evidence/pino-pintado/pp3/informe.md).
 - Roble **2.2.0** integrado: contrato 1.4, representación 0.2.0; solo secundarias
@@ -118,7 +117,7 @@ la familia ensayada**, como alternativa explícita a Q3.
 
 - **Nuevos árboles:** [política de producción optimizada](docs/politica-arboles-optimizados.md)
   vigente: cruzadas, pintura manual, ≤2 materiales y **<7000 tris totales**;
-  madera simplificada y revisión Godot. Abedul completo: aceptación pendiente.
+  madera simplificada y revisión Godot. Abedul adulto aprobado.
 - Receta/perfil/ejemplar separados; semillas explícitas y componentes registrados.
   CLI exige receta y petición; sin selección “latest”. Inicio rápido: roble 1.0.0
   y viejo-09 aprobado. Recetas 1.0.0/1.1.0/1.2.0 del primero conservadas;
@@ -157,14 +156,17 @@ la familia ensayada**, como alternativa explícita a Q3.
 - No atribuir mejoras IA sin entradas/condiciones reproducibles. Las métricas de
   ocupación o silueta no acreditan naturalidad, rendimiento o aprobación estética.
 
+- Limpieza autorizada 2026-11-04: ~15,17 GiB recuperados; entregas y referencias conservadas; registros extensos locales en artifacts. [Inventario y alcance](docs/evidence/mantenimiento/limpieza-20261104/informe.md).
 ## Siguiente paso y pendientes
-**J3 joven con más cobertura/volumen aprobado**: `roble_copa_ancha@3.2.0`,5 m.
-Cuatro casos3100–3103: **4536/4817/4256/4842 tris**,264 grupos/dos materiales.
-[Informe J3](docs/evidence/roble-joven/j3/informe.md):35 checks,365 pruebas/77 archivos;
-cuatro GLB repetidos, madera/PNG exactos, todos los ejes cubiertos y dos regresiones.
-120 capturas Godot; [aprobación J3](docs/evidence/roble-joven/j3/user-acceptance.json).
-[J2 con cambios solicitados](docs/evidence/roble-joven/j2/user-review.json); J1 aprobado conservado.
-Galería `artifacts/roble-joven/j3-volumen-01/index.html`; sin nuevos benchmarks.
+**C6 centenario3.5.0 aprobado**:6102/6688/5843/5977 tris,dos materiales.
+Fatiga moderada:sectores débiles10–24 grupos; madera/54 grupos centrales exactos.
+Pintura integrada C5 aprobada; atlas intacto. [C6](docs/evidence/roble-centenario/c6/informe.md).
+[Aceptación C6](docs/evidence/roble-centenario/c6/user-acceptance.json); referencia centenaria vigente.
+36 checks/384 pruebas y120 capturas Godot revisadas; cuatro GLB repetidos idénticos.
+**J3 joven3.2.0 aprobado**:4536/4817/4256/4842 tris,dos materiales,35 checks/365 pruebas.
+[Informe J3](docs/evidence/roble-joven/j3/informe.md), [aprobación](docs/evidence/roble-joven/j3/user-acceptance.json).
+J2 histórico conservado; J3 repetido, madera/PNG exactos y120 capturas inspeccionadas.
+Sin nuevos benchmarks; recetas y aceptación de las etapas anteriores conservadas.
 **Roble3.0.0 maduro3100–3104 aprobado**,5745/6158/5447/6087/6006 tris/dos materiales;
 [aceptación](docs/evidence/roble-central/familia-01/user-acceptance.json), cinco GLB repetidos idénticos.
 [Entrega y uso](docs/evidence/oak-foliage/of11/informe.md); recetas históricas intactas.
@@ -176,7 +178,7 @@ T6 cerrada: [entrega de transiciones](docs/entrega-transiciones.md), lote aproba
 - [T5 verificada](docs/evidence/estaciones/integracion-t5/informe.md): 194 pruebas, 2377 capturas más cuatro en copia limpia; cuatro casos 3132–6900 tris, dos materiales/tres texturas, 16 extremos Blender/Godot.
 - T6: `artifacts/estaciones/cierre-t6-02/`; galería, inventario de 266 fuentes/entradas y reconstrucción aislada idéntica. [Auditoría](docs/evidence/estaciones/cierre-t6/informe.md).
 - Pintura/calendario T3, normales .35 T4 y **lote T5/T6 aprobados**. [Aceptación final](docs/evidence/estaciones/cierre-t6/user-acceptance.json). Caída sin iniciar; sin benchmark.
-- Abedul completo sigue pendiente de valoración artística; sin nuevas edades.
+- Abedul adulto1.0.0 aprobado; variante anciana consultada, sin iniciar nuevas edades.
 - Roble 2.2.0 cerrado; usar `blueprints/roble_copa_ancha/2.2.0.json` y
   `presets/blueprints/roble-madera/`; galería `artifacts/roble-pintado/integracion-madera-01/index.html`.
 - Roble2.2.0 sin benchmark ni garantía de rangos completos; posibles separaciones/cantos/costuras.
@@ -195,5 +197,3 @@ hojas angulosas/solapadas. FPS medidos para pino2.3.0 y roble3.0.0; sin viento, 
 Sin bloqueos técnicos fuera del sandbox. Dentro pueden fallar audio al cerrar
 Blender y sockets loopback; ejecución autorizada fuera. T5 captura por lotes acotados,
 bucle automático desactivado y dos dibujos explícitos por vista.
-
-Referencias: [operación histórica](docs/operacion-historica.md); [estudio just-a-simple-tree](docs/evidence/estaciones/referencia-just-a-simple-tree/informe.md), referencia de diseño.

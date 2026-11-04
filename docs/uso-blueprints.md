@@ -67,7 +67,11 @@ no atribuir garantía visual a todos sus rangos/semillas.
 | Sauce colgante revisado aprobado | `blueprints/sauce_colgante/1.1.0.json` | `presets/blueprints/sauce-revision/pilot.json` |
 | Roble joven O5 anterior, cambios artísticos solicitados | `blueprints/roble_copa_ancha/3.1.0.json` | `presets/blueprints/roble-joven/joven-3100.json` |
 | Roble joven O5 con más follaje, lote J3 aprobado | `blueprints/roble_copa_ancha/3.2.0.json` | `presets/blueprints/roble-joven-volumen/joven-3100.json` |
-| Abedul pintado completo, arte pendiente de aprobación | `blueprints/abedul_pintado/1.0.0.json` | `presets/blueprints/abedul-pintado/pilot.json` |
+| Roble centenario O5 anterior, cambios solicitados | `blueprints/roble_copa_ancha/3.3.0.json` | `presets/blueprints/roble-centenario/centenario-3100.json` |
+| Roble centenario con centro y fatiga, arte pendiente | `blueprints/roble_copa_ancha/3.4.0.json` | `presets/blueprints/roble-centenario-fatiga/centenario-3100.json` |
+| Roble centenario C4 con pintura aprobada, fatiga con cambios solicitados | `blueprints/roble_copa_ancha/3.4.1.json` | `presets/blueprints/roble-centenario-pintura/centenario-3100.json` |
+| Roble centenario con fatiga moderada, aprobado | `blueprints/roble_copa_ancha/3.5.0.json` | `presets/blueprints/roble-centenario-equilibrado/centenario-3100.json` |
+| Abedul pintado adulto completo, aprobado | `blueprints/abedul_pintado/1.0.0.json` | `presets/blueprints/abedul-pintado/pilot.json` |
 | Reproducir viejo-09 aprobado | `blueprints/roble_copa_ancha/1.0.0.json` | `presets/blueprints/roble-copa-ancha-viejo-09.json` |
 | Roble aprobado con madera selectiva | `blueprints/roble_copa_ancha/2.2.0.json` | `presets/blueprints/roble-madera/pilot.json` |
 | Roble pintado con tres láminas por grupo | `blueprints/roble_copa_ancha/2.1.0.json` | `presets/blueprints/roble-cruzado/pilot.json` |
@@ -128,7 +132,7 @@ Esta referencia histórica no inicia fases adicionales; F4 vigente usa el chat d
 Abedul pintado: perfil inicial adulto de 10 m, cuatro semillas verificadas,
 **6254–6278 tris/2 materiales**, tres planos inclinados por grupo. Usa contrato
 1.5, recursos pintados 0.1.0 aprobados y cota previa de 6446 tris. El árbol
-completo continúa pendiente de aprobación artística. Parámetros cerrados;
+completo está aprobado: [aceptación](evidence/abedul-pintado/arbol-01/user-acceptance.json). Parámetros cerrados;
 pueden cambiarse las semillas explícitas sin prometer aceptación de otros casos.
 
 ```sh
@@ -558,3 +562,77 @@ PYTHONPATH=src python3 -m treegen generate-blueprint-plan artifacts/mi-joven-vol
 35 checks,365 pruebas y120 capturas Godot; sin benchmark nuevo. Las semillas
 no ensayadas pueden rechazarse por capacidad/presupuesto y no tienen aceptación
 visual implícita. Galería `artifacts/roble-joven/j3-volumen-01/index.html`.
+
+
+## Centenario completo —3.3.0 experimental
+
+Perfil fijo15 m, contrato1.9 y264 grupos/792 láminas, dos materiales. Conserva
+los bare C1 aprobados y la rama3100/p:0 C2 aprobada, sin scaffold como asset.
+Copas completas pendientes de aprobación artística; versiones anteriores intactas.
+Petición F4 en `configs/language/roble-centenario-c3-v1.json`, interpretación de
+Codex en el chat sin llamada independiente a modelo. Sin nuevos benchmarks.
+
+```sh
+PYTHONPATH=src python3 -m treegen generate-blueprint blueprints/roble_copa_ancha/3.3.0.json --instance presets/blueprints/roble-centenario/centenario-3100.json --output artifacts/mi-centenario --no-render
+PYTHONPATH=src python3 -m treegen plan-blueprints blueprints/roble_copa_ancha/3.3.0.json --request configs/language/roble-centenario-c3-v1.json --output artifacts/mi-centenario-plan
+PYTHONPATH=src python3 -m treegen generate-blueprint-plan artifacts/mi-centenario-plan --output artifacts/mi-centenario-lote
+```
+
+La receta no necesita resultados anteriores para generar. Los verificadores
+usan evidencia C1/C2 para comparar aprobaciones; semillas no ensayadas pueden
+rechazarse por capacidad y no heredan aceptación artística.
+
+Cuatro casos verificados:5865/6451/5606/5740 tris;373 pruebas/79 archivos,31
+checks y92 capturas finales revisadas. Copas abiertas con huecos; arte pendiente.
+[Informe y reproducción C3](evidence/roble-centenario/c3/informe.md).
+
+
+## Centenario con copa central y fatiga —3.4.0 experimental
+
+C4 adapta el relleno central del adulto: tres ejes nuevos con soportes reales,
+237 tris, sin modificar la madera bare original.264 grupos globales:54 al
+centro alto y210 repartidos por sectores. Uno/dos brazos fatigados quedan con
+menos grupos pequeños y puntas más desnudas; dos focos activos reciben más
+masa. Pinturas intactas,15 m, dos materiales, límite6999. Madera base admitida
+hasta5178 tris; rechazar si no cabe, sin recortarla ni relajar presupuesto.
+Regla artística determinista por semilla, sin afirmación biológica o de FPS.
+3.3.0 permanece disponible como referencia con cambios artísticos solicitados.
+
+```sh
+PYTHONPATH=src python3 -m treegen generate-blueprint blueprints/roble_copa_ancha/3.4.0.json --instance presets/blueprints/roble-centenario-fatiga/centenario-3100.json --output artifacts/mi-centenario-fatiga --no-render
+PYTHONPATH=src python3 -m treegen plan-blueprints blueprints/roble_copa_ancha/3.4.0.json --request configs/language/roble-centenario-c4-v1.json --output artifacts/mi-centenario-fatiga-plan
+PYTHONPATH=src python3 -m treegen generate-blueprint-plan artifacts/mi-centenario-fatiga-plan --output artifacts/mi-centenario-fatiga-lote
+```
+
+Cuatro casos C4 verificados:6102/6688/5843/5977 tris/dos materiales,40 checks,
+378 pruebas/80 archivos y120 capturas revisadas. Pinturas aprobadas conservadas;
+arte C4 pendiente. [Informe y comparación](evidence/roble-centenario/c4/informe.md).
+
+## Centenario C4 con pintura envejecida — 3.4.1
+
+Misma geometría, grupos, UV y contactos que 3.4.0; atlas propio de color
+oliva/salvia y desgaste sutil, a partir de la pintura aprobada. Máscara histórica
+conservada exactamente. Cuatro controles:6102/6688/5843/5977 tris, dos materiales.
+Pintura integrada aprobada por el usuario; fatiga con cambios solicitados en C6.
+
+```sh
+PYTHONPATH=src python3 -m treegen generate-blueprint blueprints/roble_copa_ancha/3.4.1.json --instance presets/blueprints/roble-centenario-pintura/centenario-3100.json --output artifacts/mi-centenario-pintura --no-render
+PYTHONPATH=src python3 -m treegen plan-blueprints blueprints/roble_copa_ancha/3.4.1.json --request configs/language/roble-centenario-pintura-v1.json --output artifacts/mi-centenario-pintura-plan
+```
+
+[Validación y reproducción](evidence/roble-centenario/c5/informe.md).
+
+## Centenario con fatiga moderada — 3.5.0
+
+Derivado de3.4.1 con su pintura integrada aprobada. Mantiene madera y54 grupos
+centrales exactos; reparte los210 restantes con contraste sectorial menor y
+recupera terminaciones en brazos fatigados.264 grupos/dos materiales y mismos
+6102/6688/5843/5977 tris. Copa y pintura aprobadas por el usuario;
+[aceptación y hashes](evidence/roble-centenario/c6/user-acceptance.json).
+
+```sh
+PYTHONPATH=src python3 -m treegen generate-blueprint blueprints/roble_copa_ancha/3.5.0.json --instance presets/blueprints/roble-centenario-equilibrado/centenario-3100.json --output artifacts/mi-centenario-equilibrado --no-render
+PYTHONPATH=src python3 -m treegen plan-blueprints blueprints/roble_copa_ancha/3.5.0.json --request configs/language/roble-centenario-equilibrado-v1.json --output artifacts/mi-centenario-equilibrado-plan
+```
+
+[Comparación y reproducción C6](evidence/roble-centenario/c6/informe.md).

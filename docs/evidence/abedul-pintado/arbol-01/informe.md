@@ -1,7 +1,7 @@
 # Abedul pintado — árbol completo 1.0.0
 
-Fecha: 2026-10-26. **Implementado y verificado; aceptación artística del árbol
-completo pendiente**. Pintura y rama aceptadas previamente:
+Fecha: 2026-10-26. **Implementado, verificado y aprobado por el usuario el2026-11-04**.
+[Aceptación del adulto y hashes](user-acceptance.json). Pintura y rama aceptadas previamente:
 [autorización de continuación](../rama-01/user-acceptance.json).
 
 ![Piloto real en Godot](piloto.png)
@@ -93,8 +93,8 @@ Se leen tronco claro, ramificación ascendente, huecos irregulares y grupos de
 hojas caídos en las vistas inspeccionadas. No se observa una desaparición
 dominante de copa en esos ángulos. Persisten masas densas por rama, variación
 angular de cobertura, trazos de canto, corteza muy clara en caras iluminadas y
-pérdida de detalle lejano. El usuario debe valorar el conjunto; la revisión del
-agente no acredita aprobación artística ni fidelidad botánica exacta.
+pérdida de detalle lejano. El usuario aprueba el conjunto el2026-11-04; la revisión del agente y su
+aprobación artística no certifican fidelidad botánica exacta.
 
 Sin benchmark de abedul, viento, LOD, bosque ni nuevas edades. No se promete
 rendimiento por el ahorro de tris ni naturalidad para cualquier semilla.
@@ -131,5 +131,5 @@ escenas de árbol/madera, materiales y visor de cuatro semillas:
 
 Visor dejado abierto: arrastrar para girar, rueda para zoom, espacio giro
 automático, `N` cambiar semilla, `1` árbol, `2` madera, `B` fondo, `L` luz,
-`R` cámara. La receta sigue experimental y no hereda aprobación del árbol
-completo por la aceptación previa de la rama.
+`R` cámara. La receta conserva su metadato histórico experimental; la aprobación artística
+del adulto se registra aparte, sin modificar receta ni recursos congelados.

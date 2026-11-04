@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-04",
+  "status": "painting-approved-fatigue-changes-requested",
+  "user_message": "ok apruebo la pintura. por cierto sobre la fatiga por sectores siento que esta un poco exagerada, me gusta que este para representar el arbol que es viejo pero hazla un poco menos exagerada para que no este tan notorio, equilibralo un poco",
+  "scope": "Aprobación de la pintura integrada C5/3.4.1. Fatiga sectorial requiere moderación; no es aprobación global de la copa.",
+  "approved_textures_sha256": {
+    "foliage.png": "08fe2f049daad57d7a5d21e132638f9f11b4df059d6681409e85151aabc607f0",
+    "source-foliage.png": "3031bcb1ae30b4a3c62bbbfbdeeda374fa6a38c30b3ad97ba0261a6c154b2659"
+  },
+  "next": "C6/3.5.0 con fatiga moderada y misma pintura."
+}

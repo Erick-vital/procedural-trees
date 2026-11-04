@@ -1,0 +1,5 @@
+{
+  "issue": "Las cuatro tomas far quedan vacías por plano lejano fijo200 m. Las cámaras alejadas para centenarios de15 m superan esa distancia.",
+  "correction": "Adaptador de revisión C3 con farclip por toma: max(200, distancia al centro+2*span). Nuevas capturas de todo el lote con mismas cámaras y GLB; sin modificar assets.",
+  "status": "first-review-preserved"
+}

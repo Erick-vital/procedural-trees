@@ -10,6 +10,49 @@ __pycache__/
 *.blend1
 *.blend2
 
+# Salidas de trabajo: guardar modelos/capturas regenerables en estas carpetas.
+/output/
+/outputs/
+/tmp/
+/temp/
+/renders/
+/captures/
+/logs/
+/build/
+/dist/
+
+# Importaciones Godot y cachés de Python/herramientas, también en subproyectos.
+.godot/
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+
+# Copias de Blender, temporales de editores y registros de ejecución.
+*.blend[0-9]*
+*.blend@
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+Thumbs.db
+
+# Exportaciones 3D fuera del catálogo de fuentes. Las fuentes intencionales
+# pueden vivir en assets/; no ignorar PNG/JSON/MD ni Blender de forma global.
+*.glb
+*.gltf
+*.glb.import
+*.gltf.import
+!/assets/**/*.glb
+!/assets/**/*.gltf
+
 # Configuración privada y credenciales locales.
 .env
 .env.*

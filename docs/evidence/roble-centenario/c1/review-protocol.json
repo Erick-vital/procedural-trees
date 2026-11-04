@@ -1,0 +1,778 @@
+{
+  "version": "centenarian-wood-review-1.0",
+  "inputs_written_before_capture": [
+    {
+      "output": "/home/tao/repos/procedural/arboles/artifacts/roble-centenario/c1-madera-02/captures",
+      "report": "/home/tao/repos/procedural/arboles/artifacts/roble-centenario/c1-madera-02/old-godot.json",
+      "center": [
+        -0.022943500000000228,
+        0.2431314999999996,
+        7.5029835
+      ],
+      "span": 28.569705,
+      "original_low": [
+        -14.307796,
+        -12.278558,
+        0.0
+      ],
+      "assets": [
+        {
+          "id": "centenario-3100-bare",
+          "resource": "res://centenario-3100-bare.glb",
+          "metrics": {
+            "vertices": 2510,
+            "triangles": 4281,
+            "bounds_blender": [
+              [
+                -13.59167,
+                -9.712749,
+                0.0
+              ],
+              [
+                14.261909,
+                12.306034,
+                15.004858
+              ]
+            ],
+            "height_m": 15.004858,
+            "triangles_by_material": {
+              "Painted_Bark": 4281
+            },
+            "geometry_sha256": "1a300c249682c786b34e0511fe77825fa026bb88b6a473cb090e9a58a6b322bb"
+          }
+        },
+        {
+          "id": "centenario-3100-scaffold",
+          "resource": "res://centenario-3100-scaffold.glb",
+          "metrics": {
+            "vertices": 536,
+            "triangles": 1004,
+            "bounds_blender": [
+              [
+                -10.585324,
+                -7.969191,
+                0.0
+              ],
+              [
+                13.256225,
+                11.726558,
+                12.602248
+              ]
+            ],
+            "height_m": 12.602248,
+            "triangles_by_material": {
+              "Painted_Bark": 1004
+            },
+            "geometry_sha256": "2667f6a8a25197a1885b06e9ef6084cd7bf823af9725361bea4793f87f0e03e3"
+          }
+        },
+        {
+          "id": "centenario-3101-bare",
+          "resource": "res://centenario-3101-bare.glb",
+          "metrics": {
+            "vertices": 2874,
+            "triangles": 4867,
+            "bounds_blender": [
+              [
+                -13.490152,
+                -10.034257,
+                0.0
+              ],
+              [
+                11.039447,
+                12.002792,
+                15.005304
+              ]
+            ],
+            "height_m": 15.005304,
+            "triangles_by_material": {
+              "Painted_Bark": 4867
+            },
+            "geometry_sha256": "e2144215d02c3641305c0f9b944fb6bffe9bc83ae63112e01cc7ad5f9e8a966a"
+          }
+        },
+        {
+          "id": "centenario-3101-scaffold",
+          "resource": "res://centenario-3101-scaffold.glb",
+          "metrics": {
+            "vertices": 536,
+            "triangles": 1004,
+            "bounds_blender": [
+              [
+                -10.441317,
+                -7.091592,
+                0.0
+              ],
+              [
+                8.380149,
+                11.173814,
+                14.592079
+              ]
+            ],
+            "height_m": 14.592079,
+            "triangles_by_material": {
+              "Painted_Bark": 1004
+            },
+            "geometry_sha256": "68a4da7ba9f7d20b79ceb9138216705647f35b4bf047ee586cfad49ca734fa07"
+          }
+        },
+        {
+          "id": "centenario-3102-bare",
+          "resource": "res://centenario-3102-bare.glb",
+          "metrics": {
+            "vertices": 2348,
+            "triangles": 4022,
+            "bounds_blender": [
+              [
+                -11.383145,
+                -12.278558,
+                0.0
+              ],
+              [
+                12.252931,
+                12.594132,
+                15.005967
+              ]
+            ],
+            "height_m": 15.005967,
+            "triangles_by_material": {
+              "Painted_Bark": 4022
+            },
+            "geometry_sha256": "1380183c661d515d28c143f20b009b3fde3c3e05e9ced050e821a5a0fc743e3c"
+          }
+        },
+        {
+          "id": "centenario-3102-scaffold",
+          "resource": "res://centenario-3102-scaffold.glb",
+          "metrics": {
+            "vertices": 536,
+            "triangles": 1004,
+            "bounds_blender": [
+              [
+                -8.394543,
+                -9.978077,
+                0.0
+              ],
+              [
+                11.612936,
+                10.626863,
+                11.778347
+              ]
+            ],
+            "height_m": 11.778347,
+            "triangles_by_material": {
+              "Painted_Bark": 1004
+            },
+            "geometry_sha256": "4368ea428a374fd600e74411e192508a74c36694b758330a0e181d876260dbb6"
+          }
+        },
+        {
+          "id": "centenario-3103-bare",
+          "resource": "res://centenario-3103-bare.glb",
+          "metrics": {
+            "vertices": 2427,
+            "triangles": 4156,
+            "bounds_blender": [
+              [
+                -14.307796,
+                -10.048647,
+                0.0
+              ],
+              [
+                12.122023,
+                12.764821,
+                15.002608
+              ]
+            ],
+            "height_m": 15.002608,
+            "triangles_by_material": {
+              "Painted_Bark": 4156
+            },
+            "geometry_sha256": "5e2adbd3800c659115572059325ef5d8aaed77f22f8768f5752a2feba62153a8"
+          }
+        },
+        {
+          "id": "centenario-3103-scaffold",
+          "resource": "res://centenario-3103-scaffold.glb",
+          "metrics": {
+            "vertices": 536,
+            "triangles": 1004,
+            "bounds_blender": [
+              [
+                -13.991151,
+                -8.281736,
+                0.0
+              ],
+              [
+                7.283863,
+                10.095156,
+                11.161264
+              ]
+            ],
+            "height_m": 11.161264,
+            "triangles_by_material": {
+              "Painted_Bark": 1004
+            },
+            "geometry_sha256": "798df5369715eac2befd45b0e7c6227f9b6096b7c9c3e3aeef288924724e41cd"
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "old-front",
+          "camera": {
+            "location": [
+              -0.022943500000000228,
+              -85.04062546498483,
+              16.031359196498485
+            ],
+            "basis_columns": [
+              [
+                1.0,
+                0.0,
+                -0.0
+              ],
+              [
+                0.0,
+                0.09950371902099893,
+                0.9950371902099893
+              ],
+              [
+                0.0,
+                -0.9950371902099893,
+                0.09950371902099893
+              ]
+            ],
+            "ortho_scale": 34.283646
+          },
+          "background": "#EEE9DF",
+          "light": [
+            -35,
+            -25,
+            0
+          ]
+        },
+        {
+          "id": "old-side",
+          "camera": {
+            "location": [
+              85.26081346498484,
+              0.2431314999999996,
+              16.031359196498485
+            ],
+            "basis_columns": [
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -0.09950371902099893,
+                0.0,
+                0.9950371902099893
+              ],
+              [
+                0.9950371902099893,
+                0.0,
+                0.09950371902099893
+              ]
+            ],
+            "ortho_scale": 34.283646
+          },
+          "background": "#EEE9DF",
+          "light": [
+            -35,
+            -25,
+            0
+          ]
+        },
+        {
+          "id": "old-perspective",
+          "camera": {
+            "location": [
+              58.294722626534394,
+              -58.074534626534394,
+              30.83004995061376
+            ],
+            "basis_columns": [
+              [
+                0.7071067811865476,
+                0.7071067811865476,
+                -0.0
+              ],
+              [
+                -0.19245008972987526,
+                0.19245008972987526,
+                0.9622504486493764
+              ],
+              [
+                0.6804138174397717,
+                -0.6804138174397717,
+                0.2721655269759087
+              ]
+            ],
+            "ortho_scale": 34.283646
+          },
+          "background": "#EEE9DF",
+          "light": [
+            -35,
+            -25,
+            0
+          ]
+        },
+        {
+          "id": "old-top",
+          "camera": {
+            "location": [
+              -0.022943500000000228,
+              0.2431314999999996,
+              93.2120985
+            ],
+            "basis_columns": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "ortho_scale": 34.283646
+          },
+          "background": "#EEE9DF",
+          "light": [
+            -35,
+            -25,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "output": "/home/tao/repos/procedural/arboles/artifacts/roble-centenario/c1-madera-02/captures",
+      "report": "/home/tao/repos/procedural/arboles/artifacts/roble-centenario/c1-madera-02/mature-godot.json",
+      "center": [
+        -0.07947799999999994,
+        0.6092365000000002,
+        6.020651
+      ],
+      "span": 16.27383,
+      "original_low": [
+        -8.216393,
+        -6.985751,
+        0.0
+      ],
+      "assets": [
+        {
+          "id": "maduro-3100-bare",
+          "resource": "res://maduro-3100-bare.glb",
+          "metrics": {
+            "vertices": 2174,
+            "triangles": 3714,
+            "bounds_blender": [
+              [
+                -8.216393,
+                -6.985751,
+                0.0
+              ],
+              [
+                8.057437,
+                8.204224,
+                12.041302
+              ]
+            ],
+            "height_m": 12.041302,
+            "triangles_by_material": {
+              "Painted_Bark": 3714
+            },
+            "geometry_sha256": "1bac08230f7a3e483a88dfa31ba9d4bb1a6f1dfbd2d215c9ef302ad06b5efdde"
+          }
+        },
+        {
+          "id": "maduro-3100-scaffold",
+          "resource": "res://maduro-3100-scaffold.glb",
+          "metrics": {
+            "vertices": 482,
+            "triangles": 904,
+            "bounds_blender": [
+              [
+                -6.398753,
+                -5.477042,
+                0.0
+              ],
+              [
+                6.255163,
+                6.173775,
+                11.744353
+              ]
+            ],
+            "height_m": 11.744353,
+            "triangles_by_material": {
+              "Painted_Bark": 904
+            },
+            "geometry_sha256": "b967bbd12dad27081ec916e78b9dbcd41822a99cf33080a8845c22a21711cad7"
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "mature-front",
+          "camera": {
+            "location": [
+              -0.07947799999999994,
+              -47.96996173146509,
+              10.878570823146509
+            ],
+            "basis_columns": [
+              [
+                1.0,
+                0.0,
+                -0.0
+              ],
+              [
+                0.0,
+                0.09950371902099893,
+                0.9950371902099893
+              ],
+              [
+                0.0,
+                -0.9950371902099893,
+                0.09950371902099893
+              ]
+            ],
+            "ortho_scale": 22.799999999999997
+          },
+          "background": "#EEE9DF",
+          "light": [
+            -35,
+            -25,
+            0
+          ]
+        },
+        {
+          "id": "mature-side",
+          "camera": {
+            "location": [
+              48.49972023146509,
+              0.6092365000000002,
+              10.878570823146509
+            ],
+            "basis_columns": [
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -0.09950371902099893,
+                0.0,
+                0.9950371902099893
+              ],
+              [
+                0.9950371902099893,
+                0.0,
+                0.09950371902099893
+              ]
+            ],
+            "ortho_scale": 22.799999999999997
+          },
+          "background": "#EEE9DF",
+          "light": [
+            -35,
+            -25,
+            0
+          ]
+        },
+        {
+          "id": "mature-perspective",
+          "camera": {
+            "location": [
+              33.13933838399764,
+              -32.60957988399764,
+              19.30817755359906
+            ],
+            "basis_columns": [
+              [
+                0.7071067811865476,
+                0.7071067811865476,
+                -0.0
+              ],
+              [
+                -0.19245008972987526,
+                0.19245008972987526,
+                0.9622504486493764
+              ],
+              [
+                0.6804138174397717,
+                -0.6804138174397717,
+                0.2721655269759087
+              ]
+            ],
+            "ortho_scale": 22.799999999999997
+          },
+          "background": "#EEE9DF",
+          "light": [
+            -35,
+            -25,
+            0
+          ]
+        },
+        {
+          "id": "mature-top",
+          "camera": {
+            "location": [
+              -0.07947799999999994,
+              0.6092365000000002,
+              54.842141
+            ],
+            "basis_columns": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "ortho_scale": 22.799999999999997
+          },
+          "background": "#EEE9DF",
+          "light": [
+            -35,
+            -25,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "output": "/home/tao/repos/procedural/arboles/artifacts/roble-centenario/c1-madera-02/captures",
+      "report": "/home/tao/repos/procedural/arboles/artifacts/roble-centenario/c1-madera-02/normalized-old-godot.json",
+      "center": [
+        0.33511949999999935,
+        1.2966425,
+        7.502429
+      ],
+      "span": 27.853579,
+      "original_low": [
+        -13.59167,
+        -9.712749,
+        0.0
+      ],
+      "assets": [
+        {
+          "id": "centenario-3100-bare",
+          "resource": "res://centenario-3100-bare.glb",
+          "metrics": {
+            "vertices": 2510,
+            "triangles": 4281,
+            "bounds_blender": [
+              [
+                -13.59167,
+                -9.712749,
+                0.0
+              ],
+              [
+                14.261909,
+                12.306034,
+                15.004858
+              ]
+            ],
+            "height_m": 15.004858,
+            "triangles_by_material": {
+              "Painted_Bark": 4281
+            },
+            "geometry_sha256": "1a300c249682c786b34e0511fe77825fa026bb88b6a473cb090e9a58a6b322bb"
+          }
+        },
+        {
+          "id": "centenario-3100-scaffold",
+          "resource": "res://centenario-3100-scaffold.glb",
+          "metrics": {
+            "vertices": 536,
+            "triangles": 1004,
+            "bounds_blender": [
+              [
+                -10.585324,
+                -7.969191,
+                0.0
+              ],
+              [
+                13.256225,
+                11.726558,
+                12.602248
+              ]
+            ],
+            "height_m": 12.602248,
+            "triangles_by_material": {
+              "Painted_Bark": 1004
+            },
+            "geometry_sha256": "2667f6a8a25197a1885b06e9ef6084cd7bf823af9725361bea4793f87f0e03e3"
+          }
+        }
+      ],
+      "shots": [
+        {
+          "id": "normalized-old-front",
+          "camera": {
+            "location": [
+              0.33511949999999935,
+              -81.84939845635589,
+              15.81703309563559
+            ],
+            "basis_columns": [
+              [
+                1.0,
+                0.0,
+                -0.0
+              ],
+              [
+                0.0,
+                0.09950371902099893,
+                0.9950371902099893
+              ],
+              [
+                0.0,
+                -0.9950371902099893,
+                0.09950371902099893
+              ]
+            ],
+            "ortho_scale": 28.5
+          },
+          "background": "#EEE9DF",
+          "light": [
+            -35,
+            -25,
+            0
+          ]
+        },
+        {
+          "id": "normalized-old-side",
+          "camera": {
+            "location": [
+              83.4811604563559,
+              1.2966425,
+              15.81703309563559
+            ],
+            "basis_columns": [
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -0.09950371902099893,
+                0.0,
+                0.9950371902099893
+              ],
+              [
+                0.9950371902099893,
+                0.0,
+                0.09950371902099893
+              ]
+            ],
+            "ortho_scale": 28.5
+          },
+          "background": "#EEE9DF",
+          "light": [
+            -35,
+            -25,
+            0
+          ]
+        },
+        {
+          "id": "normalized-old-perspective",
+          "camera": {
+            "location": [
+              57.19099955025077,
+              -55.55923755025078,
+              30.24478102010031
+            ],
+            "basis_columns": [
+              [
+                0.7071067811865476,
+                0.7071067811865476,
+                -0.0
+              ],
+              [
+                -0.19245008972987526,
+                0.19245008972987526,
+                0.9622504486493764
+              ],
+              [
+                0.6804138174397717,
+                -0.6804138174397717,
+                0.2721655269759087
+              ]
+            ],
+            "ortho_scale": 28.5
+          },
+          "background": "#EEE9DF",
+          "light": [
+            -35,
+            -25,
+            0
+          ]
+        },
+        {
+          "id": "normalized-old-top",
+          "camera": {
+            "location": [
+              0.33511949999999935,
+              1.2966425,
+              91.06316600000001
+            ],
+            "basis_columns": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "ortho_scale": 28.5
+          },
+          "background": "#EEE9DF",
+          "light": [
+            -35,
+            -25,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "sources_sha256": {
+    "scripts/prepare_oak_centenarian_wood.py": "35d2edda92f3b08965ed5d2e8b691fa949383e463e216a48810ae34c59fe5a09",
+    "scripts/prepare_oak_young_wood.py": "0e23c7f519b1eca25a0608b05ecdb1481d11e00891cfa7f7d515d9785f99dd22",
+    "scripts/review_pine_painted.py": "bb387c56923b6841703cef8069867adc42cf06d064385e8fdd5c0e3f5e57080f",
+    "godot/review_painted_oak_pilot.gd": "0152c9300d49f20c78c7d10b2d7c7648fba9e86bb7cc46b0d8138129e9aae24c",
+    "godot/review_painted_pine.gd": "bed67a6165a424d698c6f74be08aa2d631294e22da9fd6da4916ff67bb746439",
+    "godot/verify_oak.gd": "6cc07d2c3fdd2df934f9c3b6b69263ec710eef528a96c9f98eef687050ba49a0"
+  }
+}

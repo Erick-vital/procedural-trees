@@ -1,0 +1,10 @@
+test_all_axes_and_leader_receive_distal_groups (test_oak_young_volume.YoungVolumeTests.test_all_axes_and_leader_receive_distal_groups) ... ok
+test_counts_caps_orthonormal_frames_and_budget (test_oak_young_volume.YoungVolumeTests.test_counts_caps_orthonormal_frames_and_budget) ... ok
+test_old_contract_and_geometry_stay_separate (test_oak_young_volume.YoungVolumeTests.test_old_contract_and_geometry_stay_separate) ... ok
+test_reject_mixed_components_and_invalid_parameters (test_oak_young_volume.YoungVolumeTests.test_reject_mixed_components_and_invalid_parameters) ... ok
+test_repeat_input_immutability_and_distribution_seed (test_oak_young_volume.YoungVolumeTests.test_repeat_input_immutability_and_distribution_seed) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 9.589s
+
+OK

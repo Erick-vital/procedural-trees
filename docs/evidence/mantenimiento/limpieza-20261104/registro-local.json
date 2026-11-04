@@ -1,0 +1,9 @@
+{
+  "date": "2026-11-04",
+  "purpose": "Registros de limpieza conservados localmente, fuera de Git; sin eliminación adicional.",
+  "local_directory": "artifacts/mantenimiento/limpieza-20261104",
+  "files": 83,
+  "bytes": 5957921,
+  "sha256": "f7c810e7ca9e231c4d72b10e798be82e19472a3596ed098dd4bb18a471c61c0a",
+  "index_local": "indice.json"
+}

@@ -241,3 +241,53 @@ ejes con follaje distal y masas mayores, conservando madera y pintura.
 capturas Godot; [lote aprobado](evidence/roble-joven/j3/user-acceptance.json)
 y sin nuevas mediciones de rendimiento.
 [Comparación y comandos](evidence/roble-joven/j3/informe.md).
+
+
+## C1 — madera centenaria antes de integrar follaje
+
+Cuatro estructuras O5 existentes de15 m, semillas3100–3103,4281/4867/4022/4156
+tris y un material; variantes completas y tronco/primarias. Validación técnica
+y revisión visual realizadas; las cuatro variantes bare aprobadas por el usuario.
+Scaffold solo diagnóstico, excluido como asset final. Reserva1584
+para follaje, sin copa completa integrada. Sin nuevas mediciones de rendimiento.
+[Informe y comandos](evidence/roble-centenario/c1/informe.md), galería local
+`artifacts/roble-centenario/c1-madera-02/index.html`.
+
+
+## C2 — rama centenaria con follaje sobre bare aprobado
+
+Muestra3100/p:0 con toda su descendencia bare,18 ejes/546 tris de madera y42
+grupos de follaje/252 tris:798 totales/dos materiales. Madera y PNG exactos,
+repetición y contactos verificados;23+17 checks,9 pruebas,36 capturas Godot.
+Rama aprobada por el usuario; integración C3 completa y arte del lote pendiente. Planificación264
+grupos/1584 tris reservados; no copa completa exportada, sin benchmark.
+[Informe y comandos](evidence/roble-centenario/c2/informe.md), galería
+`artifacts/roble-centenario/c2-rama-01/index.html`.
+
+
+## C3 — centenarios completos
+
+`roble_copa_ancha@3.3.0`, contrato1.9,15 m,264 grupos/792 láminas. Cuatro
+bare C1 íntegros y muestra C2 exacta:5865/6451/5606/5740 tris/dos materiales.
+31 checks,373 pruebas/79 archivos,92 capturas finales revisadas; copas abiertas,
+aceptación artística completa pendiente. Sin nuevos benchmarks; versiones
+joven/maduro aprobadas conservadas. [Informe y comandos](evidence/roble-centenario/c3/informe.md).
+Galería `artifacts/roble-centenario/c3-completo-01/index.html`.
+
+## C4 — copa central y fatiga sectorial
+
+3.4.0 adapta OF11 con tres soportes reales ligeros(237 tris),54 grupos altos
+centrales y210 repartidos entre sectores fatigados/normales/activos. Uno/dos
+brazos más desnudos y dos focos fuertes, derivados de semilla, sin borrar bare.
+6102/6688/5843/5977 tris/dos materiales en3100–3103,40 checks/378 pruebas,
+120 capturas Godot revisadas. Cota6999 con madera base≤5178, rechazo si excede.
+Pintura actual conservada; propuesta nueva separada, sin integrar. Aceptación
+artística C4 pendiente. [Informe y comandos](evidence/roble-centenario/c4/informe.md).
+Galería `artifacts/roble-centenario/c4-fatiga-01/index.html`; sin benchmark.
+
+### Pintura centenaria sobre C4
+
+`roble_copa_ancha@3.4.1` aplica la propuesta aprobada de pintura envejecida sobre
+la geometría exacta de3.4.0: verdes oliva/salvia, variación tonal y desgaste leve.
+Máscara de hojas histórica conservada para mantener silueta y contactos.
+[Uso y validación](evidence/roble-centenario/c5/informe.md).

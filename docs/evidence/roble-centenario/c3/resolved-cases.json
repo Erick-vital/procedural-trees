@@ -1,0 +1,66 @@
+[
+  {
+    "id": "centenario-3100",
+    "instance": {
+      "schema_version": "1.9",
+      "blueprint_id": "roble_copa_ancha",
+      "blueprint_version": "3.3.0",
+      "profile": "centenario",
+      "seeds": {
+        "base": 3100,
+        "canopy": 17,
+        "paint": 2718
+      },
+      "overrides": {}
+    },
+    "resolved_sha256": "242acce814605bf918345844a5dab3f9d65126295ab69c14fe60239bf7d42936"
+  },
+  {
+    "id": "centenario-3101",
+    "instance": {
+      "schema_version": "1.9",
+      "blueprint_id": "roble_copa_ancha",
+      "blueprint_version": "3.3.0",
+      "profile": "centenario",
+      "seeds": {
+        "base": 3101,
+        "canopy": 17,
+        "paint": 2718
+      },
+      "overrides": {}
+    },
+    "resolved_sha256": "44e38a0eceb13c7c42cec5201dad5bc89930fbb27c6a667c3fd08d681d659b91"
+  },
+  {
+    "id": "centenario-3102",
+    "instance": {
+      "schema_version": "1.9",
+      "blueprint_id": "roble_copa_ancha",
+      "blueprint_version": "3.3.0",
+      "profile": "centenario",
+      "seeds": {
+        "base": 3102,
+        "canopy": 17,
+        "paint": 2718
+      },
+      "overrides": {}
+    },
+    "resolved_sha256": "aa52608c4d6b80b8fd9a419d61ae8049e99af902709cdea033b311d6fbe5dfc2"
+  },
+  {
+    "id": "centenario-3103",
+    "instance": {
+      "schema_version": "1.9",
+      "blueprint_id": "roble_copa_ancha",
+      "blueprint_version": "3.3.0",
+      "profile": "centenario",
+      "seeds": {
+        "base": 3103,
+        "canopy": 17,
+        "paint": 2718
+      },
+      "overrides": {}
+    },
+    "resolved_sha256": "287f19b9e7849278fa1a16cb28bcade65bae9a8d23e8274e07dfb56cb27b9ea2"
+  }
+]

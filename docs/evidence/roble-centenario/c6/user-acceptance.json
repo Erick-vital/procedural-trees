@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-04",
+  "status": "accepted",
+  "user_message": "ok apruebo",
+  "scope": "Aceptación artística de los cuatro robles centenarios C6/roble_copa_ancha@3.5.0, semillas3100–3103, con pintura C5 aprobada y fatiga sectorial moderada, presentados en comparación3.4.1/3.5.0. No extiende aprobación a semillas o perfiles no revisados.",
+  "approved_glbs_sha256": {
+    "centenario-3100": "93350cf8ae0534c9b8d01a6bb7032c0be54b9d1b90e8879ba716601efe11cb4a",
+    "centenario-3101": "da9ccb6ddb12ad221ef5ea40b258e6fa3ed633c8bd44e8e202d9e40a5846ae68",
+    "centenario-3102": "a1111413976cd42f56491ced6b76d05b585a859ec3f65977dd31b2db3d137326",
+    "centenario-3103": "6b635807151dc5c727d275796562986e59de3fa92b6139e31b70364aa219206d"
+  },
+  "recipe_sha256": "a92fa023b454003b17816cb251dcb2bdf9dc1ed5f808337bdd4735c66f60ca0d",
+  "comparison_sha256": "7964d4f6496861862eac6605a35dd7b5b4b1236335afd884e4fec0a4d5ff875a",
+  "evidence": "docs/evidence/roble-centenario/c6/informe.md",
+  "gallery": "artifacts/roble-centenario/c6-equilibrado-01/index.html",
+  "recipe_metadata": "Receta congelada con metadato histórico experimental; aceptación registrada aparte sin alterar hashes.",
+  "performance_tests": "Sin nuevas pruebas de rendimiento."
+}

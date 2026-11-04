@@ -1,0 +1,12 @@
+{
+  "status": "corrected",
+  "initial_result": "4 pruebas:3 correctas/1 error en el propio test. Buscaba axis_quotas en la raíz de prepared, pero el contrato lo publica dentro de ledger.",
+  "correction": "Test corregido a ledger.axis_quotas; sin cambiar geometría o entradas.",
+  "first_log": "artifacts/roble-centenario/c3-completo-01/preflight-tests.txt",
+  "corrected_log": "artifacts/roble-centenario/c3-completo-01/preflight-tests-corrected.txt",
+  "full_suite": {
+    "passed": true,
+    "tests": 373,
+    "files": 79
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "version": "1.0.0",
+  "request": "Integrar centenarios completos sobre los bare C1 y rama C2 aprobados, semillas3100–3103,15 m,264 grupos,copa17/pintura2718. Conservar madera y pintura; sin benchmarks.",
+  "origin": "codex-session",
+  "cases": [
+    {
+      "id": "centenario-3100",
+      "seeds": {
+        "base": 3100,
+        "canopy": 17,
+        "paint": 2718
+      },
+      "proposal": {
+        "profile": "centenario",
+        "changes": [],
+        "explanation": "Completar la copa de este bare aprobado con264 grupos; conservar madera, pintura y reglas de la muestra C2 aprobada, variando solo semilla estructural explícita."
+      }
+    },
+    {
+      "id": "centenario-3101",
+      "seeds": {
+        "base": 3101,
+        "canopy": 17,
+        "paint": 2718
+      },
+      "proposal": {
+        "profile": "centenario",
+        "changes": [],
+        "explanation": "Completar la copa de este bare aprobado con264 grupos; conservar madera, pintura y reglas de la muestra C2 aprobada, variando solo semilla estructural explícita."
+      }
+    },
+    {
+      "id": "centenario-3102",
+      "seeds": {
+        "base": 3102,
+        "canopy": 17,
+        "paint": 2718
+      },
+      "proposal": {
+        "profile": "centenario",
+        "changes": [],
+        "explanation": "Completar la copa de este bare aprobado con264 grupos; conservar madera, pintura y reglas de la muestra C2 aprobada, variando solo semilla estructural explícita."
+      }
+    },
+    {
+      "id": "centenario-3103",
+      "seeds": {
+        "base": 3103,
+        "canopy": 17,
+        "paint": 2718
+      },
+      "proposal": {
+        "profile": "centenario",
+        "changes": [],
+        "explanation": "Completar la copa de este bare aprobado con264 grupos; conservar madera, pintura y reglas de la muestra C2 aprobada, variando solo semilla estructural explícita."
+      }
+    }
+  ]
+}

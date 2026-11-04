@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-04",
+  "status": "accepted",
+  "user_message": "ok, sigue con la rama de muestra con follaje usando las bare aprobadas",
+  "scope": "Solo las cuatro maderas completas bare O5/15 m, semillas3100–3103. Autoriza preparar rama de muestra; no aprueba follaje aún.",
+  "excluded_variants": "scaffold: ablaciones de diagnóstico; no son assets finales ni base de la muestra.",
+  "approved_bare_glbs_sha256": {
+    "centenario-3100": "ad80fe0c852f39802d12389f6efad3293be556b9afa9b07b23571de5ab4949cd",
+    "centenario-3101": "a141106921bffddb688b2d378f07f3452fe5ad5d2e20585e31adb4e50ac06300",
+    "centenario-3102": "fb16b70012fedf661b62a84e9ed473294c7cf5fe14aa0f1c0deff4ca539bf8d7",
+    "centenario-3103": "0563f93514c8c9526f9fe8b77751cf2bd2560f9e8d22edb1524c9b82f9e15659"
+  },
+  "evidence": "docs/evidence/roble-centenario/c1/informe.md"
+}

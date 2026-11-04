@@ -1,0 +1,10 @@
+{
+  "status": "failed_attempt_preserved",
+  "output": "artifacts/roble-centenario/c1-madera-01",
+  "error": {
+    "type": "TimeoutError",
+    "message": "Generación excedió 120 segundos"
+  },
+  "log_tail": "INFO Draco is available, use library at /home/tao/repos/blender/.tools/blender-5.2.1-linux-x64/lib/libbf_intern_draco_bridge.so\nINFO MeshOptimizer is available, use library at /home/tao/repos/blender/.tools/blender-5.2.1-linux-x64/lib/libbf_intern_meshopt_bridge.so\n02:29:26 | INFO: Starting glTF 2.0 export\n02:29:26 | INFO: Extracting primitive: BranchSample\n02:29:26 | INFO: Primitives created: 1\n02:29:26 | INFO: Finished glTF 2.0 export in 0.0512542724609375 s\n\nInfo: Saved as \"tree.blend\"\n02:29:26 | INFO: Starting glTF 2.0 export\n02:29:26 | INFO: Extracting primitive: BranchSample\n02:29:26 | INFO: Primitives created: 1\n02:29:26 | INFO: Finished glTF 2.0 export in 0.00874471664428711 s\n\nInfo: Saved as \"tree.blend\"\nBlender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)\npa_write() failed while trying to wake up the mainloop: Operation not permitted\n",
+  "recovery": "Regeneración completa fuera del sandbox en c1-madera-02; no reutiliza exportaciones sin validar del intento fallido."
+}

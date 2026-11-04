@@ -834,3 +834,204 @@ artística de los cuatro jóvenes3100–3103 registrada con hashes de GLB y
 comparación; copa J3 cerrada y aprobada. Receta congelada sin cambios de
 metadatos/hashes; nuevas semillas no heredan aprobación. Sin nuevos benchmarks.
 [Aceptación J3](../docs/evidence/roble-joven/j3/user-acceptance.json).
+
+### C1 — madera centenaria, autorizado 2026-11-04
+
+Tras aprobar J3, el usuario autoriza preparar cuatro estructuras del centenario
+sin hojas para revisar silueta y ramificación. Alcance actual: madera O5
+existente, preset `presets/oak-growth/0.5.0/centenario.json`,15 m, semillas
+3100–3103, sin retocar reglas por individuo ni alterar joven/maduro aprobados.
+Conservar corteza pintada y recetas. No integrar todavía follaje ni nueva receta
+de producción: aprobar primero madera y después rama representativa.
+
+Verificar cuatro exportaciones completas y ablaciones tronco/primarias,
+repetición del piloto, regresiones históricas y contactos/uniones. Diseñar
+presupuesto con reserva1584 de follaje: madera máxima5415+1584=6999; esto es
+reserva, no copa implementada ni garantía de su plenitud futura. Capturas reales
+Godot: cámaras comunes entre los cuatro centenarios, frente/perfil/perspectiva/
+arriba, y comparación con maduro3100 a altura normalizada mediante cámaras,
+sin alterar assets. Conservar semillas, versiones, hashes y protocolos.
+Separar inspección técnica y visual del agente de aprobación artística del
+usuario. Sin nuevos benchmarks, LOD, viento ni fases adicionales.
+
+Resultado C1: cuatro maderas O5 centenarias de15 m generadas sin cambios de
+algoritmo/preset, semillas3100–3103:4281/4867/4022/4156 tris, un material.
+Tronco/primarias1004 por caso. Nueve checks del lote y seis pruebas existentes
+correctos, piloto repetido y referencias O5 centenario/maduro idénticos.
+48 capturas Godot inspeccionadas en láminas y cuatro frentes originales;
+porte ancho/bajo, cruces y disposición radial visibles. Comparación contra
+madera madura O5 histórica, no copa aprobada3.0.0. Fallo inicial de audio dentro
+del sandbox conservado; lote nuevo fuera completado. Reserva1584, sin copa
+integrada ni benchmark. Aprobación artística pendiente antes de rama con follaje.
+[Informe, evidencia y reproducción C1](../docs/evidence/roble-centenario/c1/informe.md).
+
+### C2 — rama con follaje sobre madera bare aprobada, autorizado 2026-11-04
+
+El usuario aprueba las cuatro maderas completas `bare` de C1 y excluye las
+ablaciones `scaffold` como assets finales. Estas últimas siguen solo como
+evidencia de diagnóstico, nunca como base de producción. Aprobación con hashes:
+[decisión C1](../docs/evidence/roble-centenario/c1/user-acceptance.json).
+
+Preparar muestra3100/p:0 con toda su descendencia original, sin quitar ramas ni
+alterar posiciones/normales/UV de madera. Conservar corteza y atlas de follaje
+pintado aprobados. Adaptación separada/versionada de las reglas de cobertura y
+volumen J3 al centenario15 m: cupo distal por eje real, marcos inclinados y
+profundidad, sin el filtro radial que dejó ramas jóvenes desnudas.264 grupos
+reservados para el árbol,1584 tris de follaje, madera máxima5415/total6999;
+materializar solo la rama de muestra. El resto es planificación aritmética, no
+copa completa integrada. Mantener semillas3100/distribución17/pintura2718,
+entradas estrictas y trabajo acotado. Validar presupuesto planificado en los
+cuatro bare aprobados, contactos opacos en GLB, madera exacta, pintura/UV,
+repetición y regresión joven. Revisar Godot desde varios ángulos, distancias,
+fondos y sombras. Aprobación artística de la muestra antes del árbol completo;
+sin benchmark ni nuevas fases o recetas de producción por esta etapa.
+
+Resultado C2: muestra3100/p:0 con18 ejes de madera bare íntegros,546 tris,
+42 grupos/252 tris de follaje, total798/dos materiales. Referencia completa
+idéntica al bare C1 aprobado y cuatro variantes repetidas byte por byte.
+23 checks de exportación/17 de cierre y9 pruebas correctos.36 capturas Godot
+inspeccionadas; perspectiva/contacto originales, resto en láminas. Espesor y
+extremos cubiertos, huecos/cantos/repetición visibles. Planificación de264
+grupos reserva5865/6451/5606/5740 tris en los cuatro bare; no son copas completas
+exportadas. Madera/pintura exactas, sin scaffold como asset, sin benchmark.
+Aprobación artística de muestra pendiente antes de integrar árbol completo.
+[Informe C2 y reproducción](../docs/evidence/roble-centenario/c2/informe.md).
+
+### C3 — centenario completo, autorizado 2026-11-04
+
+El usuario aprueba rama C2 y autoriza continuar con árbol completo. Integrar
+piloto3100 y controles3101–3103,15 m,264 grupos/1584 tris de follaje, semillas
+copa17/pintura2718; conservar exactamente madera bare aprobada C1, pinturas y
+muestra3100/p:0 aprobada C2. Scaffold queda solo diagnóstico, sin exportarlo
+como asset final. Cota madera5415+1584=6999 y dos materiales.
+
+Contrato1.9 y receta nueva `roble_copa_ancha@3.3.0` de centenario fijo, sin
+alterar C2 ni rutas históricas joven/maduro. Separar contrato, distribución,
+preparación, adaptador Blender y auditoría GLB; integrar CLI/API/F4 con entradas
+congeladas y explicación por ejemplar. Generar/repetir cuatro casos, verificar
+madera, contactos/UV/PNG, grupos/caras exactos de la muestra dentro del piloto
+y regresiones joven3.2.0/maduro3.0.0. Revisar Godot con cámaras comunes, giros,
+arriba, tres distancias, fondos y sombras. Aceptación artística de copas completas
+pendiente del usuario; C2 no la anticipa. Sin nuevos benchmarks, LOD ni viento.
+
+Resultado C3:3.3.0/contrato1.9 integrado CLI/API/F4, cuatro centenarios15 m:
+5865/6451/5606/5740 tris,264 grupos/792 láminas/dos materiales. Madera bare C1
+exacta y rama C2 piloto contenida exacta en grupos/caras/atributos; cuatro GLB
+repetidos y piloto CLI idénticos. Joven3.2.0/maduro3.0.0 regenerados idénticos.
+31 checks de cierre y373 pruebas/79 archivos correctos.92 capturas finales
+Godot inspeccionadas y cuatro frentes originales; copas abiertas con huecos,
+cantos y repetición visibles. Plano lejano dinámico en revisión C3 corrige
+cuatro tomas vacías; primer intento preservado. Sin benchmark; aprobación
+artística de copas completas pendiente. Scaffold solo diagnóstico histórico.
+[Informe C3 y reproducción](../docs/evidence/roble-centenario/c3/informe.md).
+
+### C4 — copa central y fatiga por sectores, autorizado 2026-11-04
+
+El usuario señala falta de follaje central/alto en C3 y solicita solución similar
+a la del adulto, además de pérdida de vigor desigual: una o dos primarias más
+desnudas, terminaciones reducidas y otros focos fuertes. C3 queda como referencia
+con cambios artísticos solicitados, no aprobado. Esta petición autoriza añadir
+soportes centrales como en OF11; conservar todas las ramas bare C1 exactamente
+como subconjunto, sin recortar/reformar madera original ni cambiar pintura.
+La distribución C2 aprobada se conserva histórica, pero no limita la nueva
+redistribución solicitada. No imponer cobertura distal homogénea a brazos fatigados.
+
+Nueva alternativa3.4.0/contrato1.9 compatible, componentes centenarios0.2.0 y
+base0.6.0. Tres ejes de copa con ramificaciones ligeras y raíces embebidas,
+237 tris de madera nuevos máximo; para mantener264 grupos/1584 tris y cota6999,
+la nueva ruta admite madera base≤5178, frente a5415 en3.3.0 histórica. Rechazar
+entradas que excedan capacidad/cota, nunca quitar ramas para salvar presupuesto.
+Los cuatro controles3100–3103 caben por diseño; no se admiten automáticamente
+todas las semillas O5. Semillas explícitas copa17/pintura2718, reglas comunes.
+
+Reservar54 grupos al centro alto con soportes reales, protegiendo horquillas
+bajas. Repartir210 por brazos con factores de vigor correlacionados por sector,
+uno o dos fatigados según semilla y dos focos activos; tamaño, terminaciones
+y cupo reflejan ese vigor. Fatiga artística, no simulación fisiológica calibrada.
+Mantener contacto opaco y cotas de altura, atlas y dos materiales. Registrar
+brazos/coeficientes/cupos y cambios de centralidad; no confundir conteos con
+aceptación artística. Comparar3.3.0/3.4.0 con mismos GLB de referencia y cámaras,
+varias vistas/distancias, sombras y madera. Repetición, subconjunto de madera,
+regresiones anteriores y pruebas proporcionadas. Sin nuevos benchmarks.
+### Propuesta de nueva pintura centenaria — autorizada 2026-11-04
+
+El usuario solicita una variación ligera: algunas hojas menos saturadas, más
+variación tonal y pequeños signos de desgaste. Se autoriza una propuesta propia
+del centenario, separada de la pintura conservada en C1–C4 y rutas históricas.
+Esta petición amplía el alcance artístico de pintura de C4, sin cambiar su madera
+ni distribución. PNG generado mediante edición de las cuatro hojas fuente:
+oliva/salvia, contraste tonal contenido, bordes ocres y manchas pardas escasas.
+Inspección visual de propuesta realizada; aceptación del usuario pendiente.
+No es atlas de producción ni resultado Godot. Revisar pintura y después rama
+antes de integrar copa completa, conforme a la política optimizada.
+[Propuesta y procedencia](../docs/evidence/roble-centenario/pintura-01/informe.md).
+
+Resultado C4:3.4.0 integrado CLI/API/F4,centenarios6102/6688/5843/5977 tris,
+264 grupos/dos materiales. Tres ejes/nueve ramas centrales nuevos237 tris;
+toda madera bare original exacta como subconjunto.54 grupos centrales y210
+sectoriales,uno/dos brazos con2–5 grupos reducidos y dos focos activos.
+40 checks y378 pruebas/80 archivos correctos; cuatro GLB repetidos idénticos,
+regresiones3.3.0/3.2.0/3.0.0 idénticas.120 capturas Godot inspeccionadas,
+cuatro frentes y arriba piloto originales. Mayor masa central y fatiga desigual,
+huecos/cantos/repetición aún visibles; aceptación artística pendiente.
+Cota nueva5178+237+1584=6999, sin recortar madera ni cambiar atlas. Propuesta
+de pintura separada aún sin integrar; sin benchmarks ni afirmaciones biológicas.
+[Informe C4 y comparación](../docs/evidence/roble-centenario/c4/informe.md).
+
+### C5 — pintura envejecida sobre C4, autorizado 2026-11-04
+
+El usuario aprueba la propuesta de hojas y solicita aplicarla a la última versión,
+confirmada expresamente como3.4.0. Autoriza integrar esa pintura sobre el árbol
+completo C4; no se solicita rediseñar su distribución ni madera. Variante3.4.1,
+componentes geométricos C4 y contrato1.9 conservados. Nueva fuente y atlas de
+color separados; máscara histórica fija para conservar silueta y contactos.
+Color fuente histórico como respaldo donde el alfa generado difiere, evitando
+bordes negros. Corteza, plantillas, UV, semillas y presupuesto permanecen C4.
+Generar cuatro casos y repetirlos, verificar geometría exportada exacta y recursos
+embebidos, contactos, catálogos estrictos y regresión histórica. Comparación Godot
+con cámaras/luces comunes, giros, distancias, fondos y sombras; aceptación de
+pintura no equivale a aprobación artística del resultado integrado. Sin benchmark.
+[Decisión de pintura](../docs/evidence/roble-centenario/pintura-01/user-acceptance.json).
+
+Resultado C5:3.4.1 implementada, cuatro GLB6102/6688/5843/5977 tris/dos materiales.
+Madera/follaje/UV/normales y grupos exactos frente a3.4.0; cuatro repeticiones
+GLB idénticas. Atlas alfa exacto y color distinto, rehorneado RGBA idéntico,
+respaldo de borde elimina1409 píxeles casi negros del primer ensayo.
+30 checks/381 pruebas correctos y120 capturas Godot;92 finales inspeccionadas
+en láminas, frente piloto original y28 referencias inspeccionadas antes y
+verificadas idénticas. Regresión3.4.0 idéntica. Fallos de dependencia Blender y
+socket API en sandbox conservados/corregidos. Aceptación de pintura registrada;
+resultado artístico integrado pendiente. [Informe C5](../docs/evidence/roble-centenario/c5/informe.md).
+
+### C6 — fatiga sectorial moderada, autorizado 2026-11-04
+
+El usuario aprueba la pintura integrada C5 y pide fatiga menos exagerada, manteniendo
+la lectura de árbol viejo. Aprobación limitada a pintura, no a la copa anterior.
+Nueva3.5.0 con distribución/representación0.3.0; C4/C5 históricos intactos.
+Mantener madera completa y extensión central exactas,54 grupos centrales exactos,
+264 grupos/1584 tris de follaje, pintura C5, UV, presupuesto y semillas explícitas.
+Mismos uno/dos sectores débiles y dos focos activos; elevar peso débil.10→.55 y
+escala.62→.90, reducir peso activo1.8→1.3 y escala1.14→1.07, peso normal.85→1.
+Permitir órdenes terminales también en sectores débiles y llevarlos hasta t.94
+con primer grupo cerca de.87. Reasignar los210 grupos sectoriales, sin añadir
+geometría ni recortar madera. Son reglas artísticas comunes, no retoques por semilla.
+Verificar cuatro casos, repetición, madera/centro/pintura intactos, contactos y
+regresión C5. Comparar en Godot con mismas cámaras/luces, giros/distancias/sombras.
+Pruebas proporcionadas y aceptación de la nueva copa pendiente. Sin benchmarks.
+
+Resultado C6:3.5.0 implementada;6102/6688/5843/5977 tris/dos materiales,
+264 grupos. Sectores débiles antes2–5 grupos, ahora10–24 y terminaciones
+recuperadas; focos activos menos concentrados. Madera completa,54 grupos/162
+láminas centrales y pinturas exactos frente a C5. Cuatro GLB repetidos idénticos,
+36 checks/384 pruebas correctos y120 capturas Godot inspeccionadas en láminas,
+frentes3100/3103 originales. Regresión3.4.1 idéntica. Copa más repartida con
+huecos/cantos/asimetría persistentes; aceptación artística del equilibrio pendiente.
+Pintura integrada C5 aprobada y conservada. Sin benchmarks ni fallos de esta etapa.
+[Informe, comparación y reproducción C6](../docs/evidence/roble-centenario/c6/informe.md).
+
+Cierre C6,2026-11-04:el usuario aprueba los cuatro centenarios3.5.0 presentados,
+incluida la fatiga moderada sobre pintura C5 ya aprobada.3.5.0 queda como
+referencia centenaria vigente para estos controles. Aceptación con hashes de
+cuatro GLB, receta y comparación, sin alterar metadatos congelados ni ampliar
+perfiles/semillas o iniciar otras fases.
+[Aceptación C6](../docs/evidence/roble-centenario/c6/user-acceptance.json).

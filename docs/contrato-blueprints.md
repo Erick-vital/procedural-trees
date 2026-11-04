@@ -471,3 +471,46 @@ documentan aparte; recetas congeladas con metadato experimental. El lote J3
 3100–3103 de3.2.0 está [aprobado](evidence/roble-joven/j3/user-acceptance.json),
 sin extender la aceptación a otras semillas.3.2.0 responde
 a la petición de más follaje/volumen, sin modificar madera ni PNG aprobados.
+
+
+## Contrato1.9 — roble centenario O5
+
+Esquemas `schemas/tree-blueprint-centenarian-oak.schema.json` y
+`schemas/tree-instance-centenarian-oak.schema.json`. Receta3.3.0, perfil
+`centenario` fijo15 m, sin overrides. Componentes registrados
+`oak-growth-centenarian@0.5.0`, `oak-centenarian-groups@0.1.0` y
+`oak-centenarian-crossed@0.1.0`; solo se admite esa combinación, sin mezclarlos
+con joven1.8/maduro1.7. Los contratos y recetas anteriores siguen disponibles.
+
+264 grupos/1584 tris de follaje,span/H.16,núcleo0, madera máxima5415 y cota
+completa6999/dos materiales. Rechazar entradas fuera del contrato, falta de
+capacidad o trabajo que exceda cotas. La distribución completa conserva IDs,
+semillas y geometría de la muestra C2 aprobada, incluida3100/p:0. Madera bare C1
+íntegra; scaffold solo evidencia de diagnóstico. Preparación anfitrión separada
+de Blender y auditoría GLB de caras/UV/PNG/contactos. La aprobación C2 no
+anticipa la aceptación artística de los árboles completos.
+
+
+Ampliación compatible1.9 para C4/3.4.0: componentes base0.6.0/distribución y
+representación0.2.0, sin mezclarlos con0.5.0/0.1.0 de3.3.0. Misma parametría
+fija15 m/264 grupos; regla nueva limita madera O5 de entrada a5178 tris y añade
+exactamente237 en nueve ramas de tres ejes centrales:5415+1584=6999. No recorta
+madera para cumplir la cota. Rechaza seeds que excedan el nuevo límite aunque
+sean válidas en la receta anterior. Reserva54 grupos centrales y210 por brazos.
+Uno/dos brazos con fatiga y dos focos activos derivados de la semilla base;
+distribución, tamaños y puntas reflejan el sector. No es simulación fisiológica.
+Madera original como subconjunto exacto, pinturas compartidas sin modificar;
+C2/C3 históricas conservadas, nueva aceptación artística del lote pendiente.
+
+C5/3.4.1 conserva componentes y geometría C4/3.4.0. El contrato1.9 admite
+un segundo catálogo completo de pintura: `assets/roble-centenario/v0.1.0/`
+con `foliage.png` y `source-foliage.png`; corteza, plantillas y distribución de
+UV fuente siguen históricos. No se admiten mezclas de atlas nuevo con fuente
+histórica ni rutas arbitrarias. Preparación, adaptador Blender y auditoría de
+contactos usan el recurso resuelto y sus hashes; alfa de atlas idéntico al
+histórico para conservar los anclajes. Las otras recetas mantienen su catálogo.
+
+C6/3.5.0 amplía1.9 con distribución/representación centenarias0.3.0, emparejadas
+con base0.6.0. Conserva cotas C4, madera y extensión central; modera fatiga en
+los210 grupos sectoriales y conserva54 centrales exactos. Las combinaciones
+0.2.0 y0.1.0 históricas siguen resolviéndose por sus módulos originales.

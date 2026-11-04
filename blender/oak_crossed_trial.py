@@ -14,14 +14,22 @@ from pine_painted_sample import create
 from foliage_lab import write,sha
 
 
-def bake(templates,path):
+def bake(templates,path,color_source=None):
     mat=bpy.data.materials.new('BakeEmission');mat.use_nodes=True
     nodes=mat.node_tree.nodes;nodes.clear();links=mat.node_tree.links
     output=nodes.new('ShaderNodeOutputMaterial');emission=nodes.new('ShaderNodeEmission')
     texture=nodes.new('ShaderNodeTexImage');texture.image=bpy.data.images.load(str(ASSETS/'foliage.png'))
+    color_texture=texture
+    if color_source is not None:
+        color_texture=nodes.new('ShaderNodeTexImage');color_texture.image=bpy.data.images.load(str(color_source))
+        # La propuesta puede mover unos píxeles de borde: recuperar allí el color
+        # original evita pintar negro opaco al conservar la máscara histórica.
+        blend=nodes.new('ShaderNodeMixRGB');blend.blend_type='MIX'
+        links.new(color_texture.outputs['Alpha'],blend.inputs[0])
+        links.new(texture.outputs['Color'],blend.inputs[1]);links.new(color_texture.outputs['Color'],blend.inputs[2])
     alpha=nodes.new('ShaderNodeMath');alpha.operation='GREATER_THAN';alpha.inputs[1].default_value=.5
     transparent=nodes.new('ShaderNodeBsdfTransparent');mix=nodes.new('ShaderNodeMixShader')
-    links.new(texture.outputs['Color'],emission.inputs['Color']);links.new(texture.outputs['Alpha'],alpha.inputs[0])
+    links.new(blend.outputs[0] if color_source is not None else texture.outputs['Color'],emission.inputs['Color']);links.new(texture.outputs['Alpha'],alpha.inputs[0])
     links.new(alpha.outputs[0],mix.inputs[0]);links.new(transparent.outputs[0],mix.inputs[1]);links.new(emission.outputs[0],mix.inputs[2]);links.new(mix.outputs[0],output.inputs['Surface'])
     pieces=[]
     for i,g in enumerate(templates):

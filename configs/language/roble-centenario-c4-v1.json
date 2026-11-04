@@ -1,0 +1,59 @@
+{
+  "version": "1.0.0",
+  "request": "Más follaje central alto como el adulto, con uno/dos brazos fatigados, puntas reducidas y otros focos activos. Conservar madera bare como subconjunto y pinturas; agregar soportes reales. Semillas3100–3103,copa17/pintura2718,sin benchmarks.",
+  "origin": "codex-session",
+  "cases": [
+    {
+      "id": "centenario-3100",
+      "seeds": {
+        "base": 3100,
+        "canopy": 17,
+        "paint": 2718
+      },
+      "proposal": {
+        "profile": "centenario",
+        "changes": [],
+        "explanation": "Aplicar la misma regla C4: centro alto sostenido, sectores de fatiga correlacionados y focos activos, derivados de esta semilla; conservar madera bare como subconjunto y atlas aprobados."
+      }
+    },
+    {
+      "id": "centenario-3101",
+      "seeds": {
+        "base": 3101,
+        "canopy": 17,
+        "paint": 2718
+      },
+      "proposal": {
+        "profile": "centenario",
+        "changes": [],
+        "explanation": "Aplicar la misma regla C4: centro alto sostenido, sectores de fatiga correlacionados y focos activos, derivados de esta semilla; conservar madera bare como subconjunto y atlas aprobados."
+      }
+    },
+    {
+      "id": "centenario-3102",
+      "seeds": {
+        "base": 3102,
+        "canopy": 17,
+        "paint": 2718
+      },
+      "proposal": {
+        "profile": "centenario",
+        "changes": [],
+        "explanation": "Aplicar la misma regla C4: centro alto sostenido, sectores de fatiga correlacionados y focos activos, derivados de esta semilla; conservar madera bare como subconjunto y atlas aprobados."
+      }
+    },
+    {
+      "id": "centenario-3103",
+      "seeds": {
+        "base": 3103,
+        "canopy": 17,
+        "paint": 2718
+      },
+      "proposal": {
+        "profile": "centenario",
+        "changes": [],
+        "explanation": "Aplicar la misma regla C4: centro alto sostenido, sectores de fatiga correlacionados y focos activos, derivados de esta semilla; conservar madera bare como subconjunto y atlas aprobados."
+      }
+    }
+  ]
+}

@@ -1,0 +1,2534 @@
+{
+  "before_bytes": 46160322560,
+  "keep": {
+    "artifacts/roble-central/performance-smoke-01": "referencia en código, configuración, informe o plan",
+    "artifacts/roble-central/performance-01": "referencia en código, configuración, informe o plan",
+    "artifacts/roble-central/performance-smoke-02": "referencia en código, configuración, informe o plan",
+    "artifacts/roble-central/familia-01": "referencia en código, configuración, informe o plan",
+    "artifacts/q3b/acceptance-final": "referencia en código, configuración, informe o plan",
+    "artifacts/q3b/acceptance": "referencia en código, configuración, informe o plan",
+    "artifacts/pino-pintado/pp4-full-05": "referencia en código, configuración, informe o plan",
+    "artifacts/pino-pintado/pp4-volume-01": "referencia en código, configuración, informe o plan",
+    "artifacts/pino-pintado/pp4-wood-01": "referencia en código, configuración, informe o plan",
+    "artifacts/pino-pintado/performance-smoke-01": "referencia en código, configuración, informe o plan",
+    "artifacts/pino-pintado/performance-01": "referencia en código, configuración, informe o plan",
+    "artifacts/pino-pintado/pp2-sample-02": "referencia en código, configuración, informe o plan",
+    "artifacts/pino-pintado/pp2-repeat-02": "referencia en código, configuración, informe o plan",
+    "artifacts/pino-pintado/pp4-cards-02": "referencia en código, configuración, informe o plan",
+    "artifacts/pino-pintado/performance-v11-01": "referencia en código, configuración, informe o plan",
+    "artifacts/pino-pintado/performance-smoke-02": "referencia en código, configuración, informe o plan",
+    "artifacts/pino-pintado/pp3-review-02": "referencia en código, configuración, informe o plan",
+    "artifacts/f5/rama-r3-160-01": "referencia en código, configuración, informe o plan",
+    "artifacts/f5/integracion-r4-regresion-01": "referencia en código, configuración, informe o plan",
+    "artifacts/f5/integracion-r4-repeat-01": "referencia en código, configuración, informe o plan",
+    "artifacts/f5/pilot-01": "referencia en código, configuración, informe o plan",
+    "artifacts/f5/rama-r2-03": "referencia en código, configuración, informe o plan",
+    "artifacts/f5/rama-r3-128-01": "referencia en código, configuración, informe o plan",
+    "artifacts/f5/integracion-r4-04": "referencia en código, configuración, informe o plan",
+    "artifacts/f5/ensayo-01": "referencia en código, configuración, informe o plan",
+    "artifacts/f5/integracion-r4-01": "referencia en código, configuración, informe o plan",
+    "artifacts/f5/pilot-03": "referencia en código, configuración, informe o plan",
+    "artifacts/f5/pilot-04": "referencia en código, configuración, informe o plan",
+    "artifacts/f5/integracion-r4-02": "referencia en código, configuración, informe o plan",
+    "artifacts/f5/rama-r1-03": "referencia en código, configuración, informe o plan",
+    "artifacts/f5/rama-r2-alpha-tests": "referencia en código, configuración, informe o plan",
+    "artifacts/roble-centenario/c5-pintura-01": "referencia en código, configuración, informe o plan",
+    "artifacts/roble-centenario/c2-repeticion-01": "referencia en código, configuración, informe o plan",
+    "artifacts/roble-centenario/c1-madera-01": "referencia en código, configuración, informe o plan",
+    "artifacts/roble-centenario/c2-rama-01": "referencia en código, configuración, informe o plan",
+    "artifacts/roble-centenario/c3-completo-01": "referencia en código, configuración, informe o plan",
+    "artifacts/roble-centenario/c5-pintura-02": "referencia en código, configuración, informe o plan",
+    "artifacts/roble-centenario/c1-madera-02": "referencia en código, configuración, informe o plan",
+    "artifacts/roble-centenario/c4-fatiga-01": "referencia en código, configuración, informe o plan",
+    "artifacts/roble-centenario/c6-equilibrado-01": "referencia en código, configuración, informe o plan",
+    "artifacts/rediseno-follaje/rf5-lote-01": "referencia en código, configuración, informe o plan",
+    "artifacts/rediseno-follaje/rf2-densidad-01": "referencia en código, configuración, informe o plan",
+    "artifacts/rediseno-follaje/rf2-ramillas-final": "referencia en código, configuración, informe o plan",
+    "artifacts/rediseno-follaje/rf2-moldes-01": "referencia en código, configuración, informe o plan",
+    "artifacts/rediseno-follaje/rf2-moldes-final": "referencia en código, configuración, informe o plan",
+    "artifacts/rediseno-follaje/rf3-acceptance-02": "referencia en código, configuración, informe o plan",
+    "artifacts/roble-joven/j2-piloto-01": "referencia en código, configuración, informe o plan",
+    "artifacts/roble-joven/j2-completo-01": "referencia en código, configuración, informe o plan",
+    "artifacts/roble-joven/j1-rama-repeat-01": "referencia en código, configuración, informe o plan",
+    "artifacts/roble-joven/j2-preflight-01": "referencia en código, configuración, informe o plan",
+    "artifacts/roble-joven/j1-madera-01": "referencia en código, configuración, informe o plan",
+    "artifacts/roble-joven/j1-rama-01": "referencia en código, configuración, informe o plan",
+    "artifacts/roble-joven/j3-volumen-01": "referencia en código, configuración, informe o plan",
+    "artifacts/f1/joven": "referencia en código, configuración, informe o plan",
+    "artifacts/f1/bare-depth1": "referencia en código, configuración, informe o plan",
+    "artifacts/f1/adulto-seed-30": "referencia en código, configuración, informe o plan",
+    "artifacts/f1/adulto-seed-31": "referencia en código, configuración, informe o plan",
+    "artifacts/f1/adulto": "referencia en código, configuración, informe o plan",
+    "artifacts/f1/xdg": "referencia en código, configuración, informe o plan",
+    "artifacts/f1/viejo": "referencia en código, configuración, informe o plan",
+    "artifacts/f1/foliage-seed": "referencia en código, configuración, informe o plan",
+    "artifacts/f1/repeat": "referencia en código, configuración, informe o plan",
+    "artifacts/f1/maximum": "referencia en código, configuración, informe o plan",
+    "artifacts/f1/minimum": "referencia en código, configuración, informe o plan",
+    "artifacts/f4/ensayo-02": "referencia en código, configuración, informe o plan",
+    "artifacts/f4/ensayo-01": "referencia en código, configuración, informe o plan",
+    "artifacts/f4/cli-tree-02": "referencia en código, configuración, informe o plan",
+    "artifacts/f4/cli-plan-02": "referencia en código, configuración, informe o plan",
+    "artifacts/f4/ensayo-03": "referencia en código, configuración, informe o plan",
+    "artifacts/abedul-pintado/arbol-02": "referencia en código, configuración, informe o plan",
+    "artifacts/abedul-pintado/arbol-01": "referencia en código, configuración, informe o plan",
+    "artifacts/abedul-pintado/rama-01": "referencia en código, configuración, informe o plan",
+    "artifacts/abedul-pintado/render-cli-01": "referencia en código, configuración, informe o plan",
+    "artifacts/abedul-pintado/rama-02": "referencia en código, configuración, informe o plan",
+    "artifacts/abedul-pintado/rama-04": "referencia en código, configuración, informe o plan",
+    "artifacts/abedul-pintado/piloto-completo-01": "referencia en código, configuración, informe o plan",
+    "artifacts/visores/2026-10-29-pino-roble": "visor o referencia de entrada conservada",
+    "artifacts/estaciones/roble-otono-01": "referencia en código, configuración, informe o plan",
+    "artifacts/estaciones/integracion-t5-03": "referencia en código, configuración, informe o plan",
+    "artifacts/estaciones/roble-pintura-01": "referencia en código, configuración, informe o plan",
+    "artifacts/estaciones/calendario-t01-03": "referencia en código, configuración, informe o plan",
+    "artifacts/estaciones/atlas-t2-05": "referencia en código, configuración, informe o plan",
+    "artifacts/estaciones/roble-otono-04": "referencia en código, configuración, informe o plan",
+    "artifacts/estaciones/cierre-t6-02": "referencia en código, configuración, informe o plan",
+    "artifacts/estaciones/normales-t4-06": "referencia en código, configuración, informe o plan",
+    "artifacts/estaciones/mezcla-t3-04": "referencia en código, configuración, informe o plan",
+    "artifacts/f0/xdg": "referencia en código, configuración, informe o plan",
+    "artifacts/q3/acceptance": "referencia en código, configuración, informe o plan",
+    "artifacts/q3/preview": "referencia en código, configuración, informe o plan",
+    "artifacts/f2/verification": "referencia en código, configuración, informe o plan",
+    "artifacts/f2/api-verification": "referencia en código, configuración, informe o plan",
+    "artifacts/f2/verification-final": "referencia en código, configuración, informe o plan",
+    "artifacts/f2/smoke": "referencia en código, configuración, informe o plan",
+    "artifacts/f2/api-final": "referencia en código, configuración, informe o plan",
+    "artifacts/f2/lote-final": "referencia en código, configuración, informe o plan",
+    "artifacts/f2/lote": "referencia en código, configuración, informe o plan",
+    "artifacts/blueprints/b3-controls-05": "referencia en código, configuración, informe o plan",
+    "artifacts/blueprints/b0-reproduction-02": "referencia en código, configuración, informe o plan",
+    "artifacts/blueprints/b3-controls-03": "referencia en código, configuración, informe o plan",
+    "artifacts/blueprints/b4-columnar-01": "referencia en código, configuración, informe o plan",
+    "artifacts/blueprints/b5-closure-01": "referencia en código, configuración, informe o plan",
+    "artifacts/blueprints/pine-v1.1-review-01": "referencia en código, configuración, informe o plan",
+    "artifacts/blueprints/pine-attempt-02": "referencia en código, configuración, informe o plan",
+    "artifacts/blueprints/b3-controls-02": "referencia en código, configuración, informe o plan",
+    "artifacts/blueprints/b5-closure-02": "referencia en código, configuración, informe o plan",
+    "artifacts/blueprints/b2-acceptance-01": "referencia en código, configuración, informe o plan",
+    "artifacts/blueprints/b2-pilot-02": "referencia en código, configuración, informe o plan",
+    "artifacts/blueprints/b2-pilot-01": "referencia en código, configuración, informe o plan",
+    "artifacts/blueprints/b3-controls-04": "referencia en código, configuración, informe o plan",
+    "artifacts/blueprints/b3-original-recipe-regression": "referencia en código, configuración, informe o plan",
+    "artifacts/sauce-pintado/cli-01": "referencia en código, configuración, informe o plan",
+    "artifacts/sauce-pintado/arbol-02": "referencia en código, configuración, informe o plan",
+    "artifacts/sauce-pintado/rama-revision-05": "referencia en código, configuración, informe o plan",
+    "artifacts/sauce-pintado/revision-defectos-02": "referencia en código, configuración, informe o plan",
+    "artifacts/sauce-pintado/arbol-05": "referencia en código, configuración, informe o plan",
+    "artifacts/sauce-pintado/revision-01": "referencia en código, configuración, informe o plan",
+    "artifacts/sauce-pintado/arbol-01": "referencia en código, configuración, informe o plan",
+    "artifacts/sauce-pintado/defectos-01": "referencia en código, configuración, informe o plan",
+    "artifacts/sauce-pintado/rama-01": "referencia en código, configuración, informe o plan",
+    "artifacts/sauce-pintado/rama-02": "referencia en código, configuración, informe o plan",
+    "artifacts/sauce-pintado/revision-cli-02": "referencia en código, configuración, informe o plan",
+    "artifacts/sauce-pintado/revision-03": "referencia en código, configuración, informe o plan",
+    "artifacts/foliage/rf0-rf1-acceptance": "referencia en código, configuración, informe o plan",
+    "artifacts/foliage/rf2-acceptance": "referencia en código, configuración, informe o plan",
+    "artifacts/foliage/rf0-rf1": "referencia en código, configuración, informe o plan",
+    "artifacts/foliage/rf2-acceptance-final": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-foliage/of6-maduro-03": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-foliage/of9-repeat-03": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-foliage/of6-repeat-03": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-foliage/of8-repeat-02": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-foliage/of9-maduro-03": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-foliage/of7-repeat-04": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-foliage/of5-repeat-02": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-foliage/of10-maduro-05": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-foliage/of11-repeat-03": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-foliage/of8-maduro-02": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-foliage/of11-maduro-03": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-foliage/of3-maduro-01": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-foliage/blueprint-3-cli-02": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-foliage/of5-maduro-01": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-foliage/of6-maduro-01": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-foliage/of9-maduro-02": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-foliage/blueprint-3-cli-repeat-02": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-foliage/of7-maduro-04": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-foliage/of2-variantes-02": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-foliage/of4-repeat-01": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-foliage/of3-repeat-02": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-foliage/of6-maduro-02": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-foliage/of1-rama-04": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-foliage/of5-maduro-02": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-foliage/blueprint-3-tests-01": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-foliage/of10-repeat-05": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-foliage/of3-maduro-02": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-foliage/of4-maduro-01": "referencia en código, configuración, informe o plan",
+    "artifacts/addon-comparison/acceptance-final": "referencia en código, configuración, informe o plan",
+    "artifacts/addon-comparison/adapted": "referencia en código, configuración, informe o plan",
+    "artifacts/addon-comparison/initial": "referencia en código, configuración, informe o plan",
+    "artifacts/addon-comparison/acceptance": "referencia en código, configuración, informe o plan",
+    "artifacts/addon-comparison/preview": "referencia en código, configuración, informe o plan",
+    "artifacts/addon-comparison/selected": "referencia en código, configuración, informe o plan",
+    "artifacts/q3-fusion/pilot-01": "referencia en código, configuración, informe o plan",
+    "artifacts/q3-fusion/controls": "referencia en código, configuración, informe o plan",
+    "artifacts/q3-fusion/pilot-03": "referencia en código, configuración, informe o plan",
+    "artifacts/q3-fusion/acceptance": "referencia en código, configuración, informe o plan",
+    "artifacts/q1/acceptance": "referencia en código, configuración, informe o plan",
+    "artifacts/q2/preview-viejo": "referencia en código, configuración, informe o plan",
+    "artifacts/q2/draft": "referencia en código, configuración, informe o plan",
+    "artifacts/q2/acceptance": "referencia en código, configuración, informe o plan",
+    "artifacts/addon-review/final": "referencia en código, configuración, informe o plan",
+    "artifacts/addon-review/probes": "referencia en código, configuración, informe o plan",
+    "artifacts/addon-review/reproducible": "referencia en código, configuración, informe o plan",
+    "artifacts/q1b/acceptance": "referencia en código, configuración, informe o plan",
+    "artifacts/q1b/preview": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-growth/ensayo-02": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-growth/validacion-01": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-growth/o2-ensayo-01": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-growth/o5-validacion-02": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-growth/o4-validacion-01": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-growth/o3-validacion-01": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-growth/repeat-03": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-growth/validacion-03": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-growth/o3-validacion-03": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-growth/ensayo-01": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-growth/o3-validacion-02": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-growth/r4-regression-01": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-growth/o2-repeat-01": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-growth/o2-validacion-01": "referencia en código, configuración, informe o plan",
+    "artifacts/oak-growth/ensayo-03": "referencia en código, configuración, informe o plan",
+    "artifacts/roble-pintado/implementacion-01": "referencia en código, configuración, informe o plan",
+    "artifacts/roble-pintado/madera-03": "referencia en código, configuración, informe o plan",
+    "artifacts/roble-pintado/rama-ramillas-03": "referencia en código, configuración, informe o plan",
+    "artifacts/roble-pintado/rama-muestra-repeat-01": "referencia en código, configuración, informe o plan",
+    "artifacts/roble-pintado/madera-02": "referencia en código, configuración, informe o plan",
+    "artifacts/roble-pintado/rama-ramillas-03-repeat": "referencia en código, configuración, informe o plan",
+    "artifacts/roble-pintado/madera-01": "referencia en código, configuración, informe o plan",
+    "artifacts/roble-pintado/review-02": "referencia en código, configuración, informe o plan",
+    "artifacts/roble-pintado/rama-ramillas-02": "referencia en código, configuración, informe o plan",
+    "artifacts/roble-pintado/ramillas-comparacion-01": "referencia en código, configuración, informe o plan",
+    "artifacts/roble-pintado/rama-muestra-01": "referencia en código, configuración, informe o plan",
+    "artifacts/roble-pintado/cruzadas-01": "referencia en código, configuración, informe o plan",
+    "artifacts/roble-pintado/implementacion-02": "referencia en código, configuración, informe o plan",
+    "artifacts/roble-pintado/ramillas-jerarquia-01": "referencia en código, configuración, informe o plan",
+    "artifacts/roble-pintado/piloto-completo-01": "referencia en código, configuración, informe o plan",
+    "artifacts/roble-pintado/integracion-madera-01": "referencia en código, configuración, informe o plan",
+    "artifacts/addon-comparison/sapling-initial": "dependencia de artifacts/addon-comparison/preview",
+    "artifacts/addon-comparison/easy-bounded": "dependencia de artifacts/addon-comparison/preview"
+  },
+  "delete_runs": [
+    {
+      "path": "artifacts/abedul-pintado/piloto-completo-02",
+      "bytes": 13135872
+    },
+    {
+      "path": "artifacts/abedul-pintado/rama-03",
+      "bytes": 65572864
+    },
+    {
+      "path": "artifacts/addon-comparison/density-adjustment",
+      "bytes": 3305472
+    },
+    {
+      "path": "artifacts/addon-comparison/selected-preview",
+      "bytes": 42586112
+    },
+    {
+      "path": "artifacts/addon-review/graph-inspection",
+      "bytes": 208896
+    },
+    {
+      "path": "artifacts/blueprints/b0-audit-01",
+      "bytes": 8192
+    },
+    {
+      "path": "artifacts/blueprints/b0-final-audit-01",
+      "bytes": 8192
+    },
+    {
+      "path": "artifacts/blueprints/b0-reproduction-01",
+      "bytes": 12288000
+    },
+    {
+      "path": "artifacts/blueprints/b3-controls-01",
+      "bytes": 36864
+    },
+    {
+      "path": "artifacts/blueprints/pine-attempt-01",
+      "bytes": 62251008
+    },
+    {
+      "path": "artifacts/blueprints/pine-dev-01",
+      "bytes": 24576
+    },
+    {
+      "path": "artifacts/blueprints/pine-dev-02",
+      "bytes": 24576
+    },
+    {
+      "path": "artifacts/blueprints/pine-dev-03",
+      "bytes": 24576
+    },
+    {
+      "path": "artifacts/blueprints/pine-dev-04",
+      "bytes": 3706880
+    },
+    {
+      "path": "artifacts/estaciones/atlas-t2-01",
+      "bytes": 24592384
+    },
+    {
+      "path": "artifacts/estaciones/atlas-t2-02",
+      "bytes": 106479616
+    },
+    {
+      "path": "artifacts/estaciones/atlas-t2-03",
+      "bytes": 98967552
+    },
+    {
+      "path": "artifacts/estaciones/atlas-t2-04",
+      "bytes": 111882240
+    },
+    {
+      "path": "artifacts/estaciones/atlas-t2-initial-resources",
+      "bytes": 11923456
+    },
+    {
+      "path": "artifacts/estaciones/calendario-t01-01",
+      "bytes": 38662144
+    },
+    {
+      "path": "artifacts/estaciones/calendario-t01-02",
+      "bytes": 363655168
+    },
+    {
+      "path": "artifacts/estaciones/cierre-t6-01",
+      "bytes": 43028480
+    },
+    {
+      "path": "artifacts/estaciones/integracion-t5-01",
+      "bytes": 301330432
+    },
+    {
+      "path": "artifacts/estaciones/integracion-t5-02",
+      "bytes": 905641984
+    },
+    {
+      "path": "artifacts/estaciones/mezcla-t3-01",
+      "bytes": 34656256
+    },
+    {
+      "path": "artifacts/estaciones/mezcla-t3-02",
+      "bytes": 176680960
+    },
+    {
+      "path": "artifacts/estaciones/mezcla-t3-03",
+      "bytes": 179257344
+    },
+    {
+      "path": "artifacts/estaciones/normales-t4-01",
+      "bytes": 86450176
+    },
+    {
+      "path": "artifacts/estaciones/normales-t4-02",
+      "bytes": 92160000
+    },
+    {
+      "path": "artifacts/estaciones/normales-t4-03",
+      "bytes": 121843712
+    },
+    {
+      "path": "artifacts/estaciones/normales-t4-04",
+      "bytes": 344199168
+    },
+    {
+      "path": "artifacts/estaciones/normales-t4-05",
+      "bytes": 344440832
+    },
+    {
+      "path": "artifacts/estaciones/roble-otono-02",
+      "bytes": 101691392
+    },
+    {
+      "path": "artifacts/estaciones/roble-otono-03",
+      "bytes": 101511168
+    },
+    {
+      "path": "artifacts/f2/cli-invalid",
+      "bytes": 8192
+    },
+    {
+      "path": "artifacts/f2/seed-comparison",
+      "bytes": 7356416
+    },
+    {
+      "path": "artifacts/f2/smoke-authorized",
+      "bytes": 5074944
+    },
+    {
+      "path": "artifacts/f4/plan-cli-01",
+      "bytes": 24576
+    },
+    {
+      "path": "artifacts/f5/integracion-r4-03",
+      "bytes": 139694080
+    },
+    {
+      "path": "artifacts/f5/pilot-02",
+      "bytes": 860160
+    },
+    {
+      "path": "artifacts/f5/rama-r1-01",
+      "bytes": 79671296
+    },
+    {
+      "path": "artifacts/f5/rama-r1-02",
+      "bytes": 175185920
+    },
+    {
+      "path": "artifacts/f5/rama-r2-01",
+      "bytes": 4689920
+    },
+    {
+      "path": "artifacts/f5/rama-r2-02",
+      "bytes": 208580608
+    },
+    {
+      "path": "artifacts/f5/review-pilot-01",
+      "bytes": 54165504
+    },
+    {
+      "path": "artifacts/foliage/rf0-probe",
+      "bytes": 4096
+    },
+    {
+      "path": "artifacts/foliage/rf0-probe-2",
+      "bytes": 12845056
+    },
+    {
+      "path": "artifacts/foliage/rf0-rf1-final",
+      "bytes": 58486784
+    },
+    {
+      "path": "artifacts/foliage/rf2-pilot",
+      "bytes": 171831296
+    },
+    {
+      "path": "artifacts/foliage/rf2-probe",
+      "bytes": 15716352
+    },
+    {
+      "path": "artifacts/oak-foliage/blueprint-3-cli-01",
+      "bytes": 2084864
+    },
+    {
+      "path": "artifacts/oak-foliage/of1-rama-01",
+      "bytes": 8192
+    },
+    {
+      "path": "artifacts/oak-foliage/of1-rama-02",
+      "bytes": 97427456
+    },
+    {
+      "path": "artifacts/oak-foliage/of1-rama-03",
+      "bytes": 97239040
+    },
+    {
+      "path": "artifacts/oak-foliage/of1-repeat-01",
+      "bytes": 42897408
+    },
+    {
+      "path": "artifacts/oak-foliage/of1-repeat-02",
+      "bytes": 42897408
+    },
+    {
+      "path": "artifacts/oak-foliage/of10-maduro-01",
+      "bytes": 249991168
+    },
+    {
+      "path": "artifacts/oak-foliage/of10-maduro-02",
+      "bytes": 260837376
+    },
+    {
+      "path": "artifacts/oak-foliage/of10-maduro-03",
+      "bytes": 253800448
+    },
+    {
+      "path": "artifacts/oak-foliage/of10-maduro-04",
+      "bytes": 253931520
+    },
+    {
+      "path": "artifacts/oak-foliage/of10-repeat-02",
+      "bytes": 93155328
+    },
+    {
+      "path": "artifacts/oak-foliage/of11-maduro-01",
+      "bytes": 233787392
+    },
+    {
+      "path": "artifacts/oak-foliage/of11-maduro-02",
+      "bytes": 8192
+    },
+    {
+      "path": "artifacts/oak-foliage/of2-repeat-01",
+      "bytes": 128708608
+    },
+    {
+      "path": "artifacts/oak-foliage/of2-repeat-02",
+      "bytes": 128708608
+    },
+    {
+      "path": "artifacts/oak-foliage/of2-variantes-01",
+      "bytes": 279007232
+    },
+    {
+      "path": "artifacts/oak-foliage/of7-maduro-01",
+      "bytes": 77455360
+    },
+    {
+      "path": "artifacts/oak-foliage/of7-maduro-02",
+      "bytes": 204955648
+    },
+    {
+      "path": "artifacts/oak-foliage/of7-maduro-03",
+      "bytes": 205029376
+    },
+    {
+      "path": "artifacts/oak-foliage/of8-maduro-01",
+      "bytes": 246939648
+    },
+    {
+      "path": "artifacts/oak-foliage/of9-maduro-01",
+      "bytes": 92295168
+    },
+    {
+      "path": "artifacts/oak-foliage/of9-repeat-02",
+      "bytes": 92385280
+    },
+    {
+      "path": "artifacts/oak-growth/ensayo-04",
+      "bytes": 47661056
+    },
+    {
+      "path": "artifacts/oak-growth/ensayo-05",
+      "bytes": 47357952
+    },
+    {
+      "path": "artifacts/oak-growth/o2-ensayo-02",
+      "bytes": 93679616
+    },
+    {
+      "path": "artifacts/oak-growth/o3-repeat-01",
+      "bytes": 20230144
+    },
+    {
+      "path": "artifacts/oak-growth/o3-repeat-02",
+      "bytes": 20238336
+    },
+    {
+      "path": "artifacts/oak-growth/o4-repeat-01",
+      "bytes": 20217856
+    },
+    {
+      "path": "artifacts/oak-growth/o5-repeat-01",
+      "bytes": 20221952
+    },
+    {
+      "path": "artifacts/oak-growth/o5-validacion-01",
+      "bytes": 448106496
+    },
+    {
+      "path": "artifacts/oak-growth/repeat-01",
+      "bytes": 19865600
+    },
+    {
+      "path": "artifacts/oak-growth/validacion-02",
+      "bytes": 139460608
+    },
+    {
+      "path": "artifacts/pino-pintado/pp2-sample-01",
+      "bytes": 37138432
+    },
+    {
+      "path": "artifacts/pino-pintado/pp3-review-01",
+      "bytes": 59179008
+    },
+    {
+      "path": "artifacts/pino-pintado/pp4-cards-01",
+      "bytes": 32768
+    },
+    {
+      "path": "artifacts/pino-pintado/pp4-dev-pilot",
+      "bytes": 24576
+    },
+    {
+      "path": "artifacts/pino-pintado/pp4-dev-pilot-02",
+      "bytes": 24576
+    },
+    {
+      "path": "artifacts/pino-pintado/pp4-dev-pilot-03",
+      "bytes": 24576
+    },
+    {
+      "path": "artifacts/pino-pintado/pp4-dev-pilot-04",
+      "bytes": 13225984
+    },
+    {
+      "path": "artifacts/pino-pintado/pp4-full-01",
+      "bytes": 213827584
+    },
+    {
+      "path": "artifacts/pino-pintado/pp4-full-02",
+      "bytes": 213868544
+    },
+    {
+      "path": "artifacts/pino-pintado/pp4-full-03",
+      "bytes": 74760192
+    },
+    {
+      "path": "artifacts/pino-pintado/pp4-full-04",
+      "bytes": 75489280
+    },
+    {
+      "path": "artifacts/q1/smoke-viejo-09",
+      "bytes": 5021696
+    },
+    {
+      "path": "artifacts/q1b/camera-check",
+      "bytes": 1667072
+    },
+    {
+      "path": "artifacts/q1b/preview-comparison",
+      "bytes": 41734144
+    },
+    {
+      "path": "artifacts/q1b/preview-diagnosis",
+      "bytes": 94208
+    },
+    {
+      "path": "artifacts/q1b/preview-inputs",
+      "bytes": 24576
+    },
+    {
+      "path": "artifacts/q1b/preview-v2",
+      "bytes": 10371072
+    },
+    {
+      "path": "artifacts/q1b/preview-v2-diagnosis",
+      "bytes": 49152
+    },
+    {
+      "path": "artifacts/q2/focus-inspection",
+      "bytes": 8192
+    },
+    {
+      "path": "artifacts/q2/focus-preview",
+      "bytes": 5148672
+    },
+    {
+      "path": "artifacts/q2/preview-inputs",
+      "bytes": 24576
+    },
+    {
+      "path": "artifacts/q2/q1b-preview",
+      "bytes": 14921728
+    },
+    {
+      "path": "artifacts/q2/tuned-preview",
+      "bytes": 5079040
+    },
+    {
+      "path": "artifacts/q3/focus-comparison",
+      "bytes": 71024640
+    },
+    {
+      "path": "artifacts/q3/focus-inspection",
+      "bytes": 12288
+    },
+    {
+      "path": "artifacts/q3/focus-inspection-authorized",
+      "bytes": 12288
+    },
+    {
+      "path": "artifacts/q3/focus-preview",
+      "bytes": 25772032
+    },
+    {
+      "path": "artifacts/q3/preview-inputs",
+      "bytes": 24576
+    },
+    {
+      "path": "artifacts/q3/preview-integer",
+      "bytes": 5279744
+    },
+    {
+      "path": "artifacts/q3-fusion/pilot-02",
+      "bytes": 12496896
+    },
+    {
+      "path": "artifacts/q3b/preview-a",
+      "bytes": 634880
+    },
+    {
+      "path": "artifacts/q3b/preview-b",
+      "bytes": 124624896
+    },
+    {
+      "path": "artifacts/q3b/preview-c",
+      "bytes": 124375040
+    },
+    {
+      "path": "artifacts/q3b/preview-d",
+      "bytes": 124469248
+    },
+    {
+      "path": "artifacts/q3b/preview-e",
+      "bytes": 19021824
+    },
+    {
+      "path": "artifacts/rediseno-follaje/rf2-ramillas-01",
+      "bytes": 20480
+    },
+    {
+      "path": "artifacts/rediseno-follaje/rf2-ramillas-02",
+      "bytes": 102858752
+    },
+    {
+      "path": "artifacts/rediseno-follaje/rf3-acceptance-01",
+      "bytes": 27484160
+    },
+    {
+      "path": "artifacts/rediseno-follaje/rf3-probe-pilot",
+      "bytes": 13590528
+    },
+    {
+      "path": "artifacts/rediseno-follaje/rf3-probe-reference",
+      "bytes": 12435456
+    },
+    {
+      "path": "artifacts/roble-centenario/c2-validacion-01",
+      "bytes": 12288
+    },
+    {
+      "path": "artifacts/roble-joven/j3-piloto-01",
+      "bytes": 14983168
+    },
+    {
+      "path": "artifacts/roble-pintado/probe-01",
+      "bytes": 10059776
+    },
+    {
+      "path": "artifacts/roble-pintado/probe-02",
+      "bytes": 11763712
+    },
+    {
+      "path": "artifacts/roble-pintado/review-01",
+      "bytes": 73981952
+    },
+    {
+      "path": "artifacts/sauce-pintado/arbol-03",
+      "bytes": 209887232
+    },
+    {
+      "path": "artifacts/sauce-pintado/arbol-04",
+      "bytes": 213884928
+    },
+    {
+      "path": "artifacts/sauce-pintado/rama-revision-01",
+      "bytes": 40960
+    },
+    {
+      "path": "artifacts/sauce-pintado/rama-revision-02",
+      "bytes": 54439936
+    },
+    {
+      "path": "artifacts/sauce-pintado/rama-revision-03",
+      "bytes": 55123968
+    },
+    {
+      "path": "artifacts/sauce-pintado/rama-revision-04",
+      "bytes": 54902784
+    },
+    {
+      "path": "artifacts/sauce-pintado/revision-02",
+      "bytes": 268267520
+    },
+    {
+      "path": "artifacts/sauce-pintado/revision-cli-01",
+      "bytes": 11501568
+    },
+    {
+      "path": "artifacts/sauce-pintado/revision-defectos-01",
+      "bytes": 23896064
+    }
+  ],
+  "delete_caches": [
+    {
+      "path": "artifacts/abedul-pintado/arbol-01/godot/.godot",
+      "bytes": 34488320
+    },
+    {
+      "path": "artifacts/abedul-pintado/arbol-01/xdg/cache",
+      "bytes": 7499776
+    },
+    {
+      "path": "artifacts/abedul-pintado/arbol-02/godot/.godot",
+      "bytes": 34484224
+    },
+    {
+      "path": "artifacts/abedul-pintado/arbol-02/xdg/cache",
+      "bytes": 7499776
+    },
+    {
+      "path": "artifacts/abedul-pintado/rama-01/xdg/cache",
+      "bytes": 20480
+    },
+    {
+      "path": "artifacts/abedul-pintado/rama-02/godot/.godot",
+      "bytes": 6610944
+    },
+    {
+      "path": "artifacts/abedul-pintado/rama-02/xdg/cache",
+      "bytes": 7532544
+    },
+    {
+      "path": "artifacts/abedul-pintado/rama-04/godot/.godot",
+      "bytes": 6610944
+    },
+    {
+      "path": "artifacts/abedul-pintado/rama-04/xdg/cache",
+      "bytes": 7532544
+    },
+    {
+      "path": "artifacts/addon-comparison/acceptance/attempts/xdg/cache",
+      "bytes": 73728
+    },
+    {
+      "path": "artifacts/addon-comparison/acceptance/repeats/xdg/cache",
+      "bytes": 36864
+    },
+    {
+      "path": "artifacts/addon-comparison/acceptance/xdg/cache",
+      "bytes": 6811648
+    },
+    {
+      "path": "artifacts/addon-comparison/acceptance-final/attempts/xdg/cache",
+      "bytes": 73728
+    },
+    {
+      "path": "artifacts/addon-comparison/acceptance-final/repeats/xdg/cache",
+      "bytes": 36864
+    },
+    {
+      "path": "artifacts/addon-comparison/acceptance-final/xdg/cache",
+      "bytes": 6811648
+    },
+    {
+      "path": "artifacts/addon-comparison/adapted/xdg/cache",
+      "bytes": 36864
+    },
+    {
+      "path": "artifacts/addon-comparison/easy-bounded/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/addon-comparison/initial/xdg/cache",
+      "bytes": 24576
+    },
+    {
+      "path": "artifacts/addon-comparison/sapling-initial/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/addon-comparison/selected/xdg/cache",
+      "bytes": 36864
+    },
+    {
+      "path": "artifacts/blueprints/b2-acceptance-01/godot/.godot",
+      "bytes": 757760
+    },
+    {
+      "path": "artifacts/blueprints/b2-acceptance-01/isolated-source/blender/__pycache__",
+      "bytes": 299008
+    },
+    {
+      "path": "artifacts/blueprints/b2-acceptance-01/isolated-source/src/treegen/__pycache__",
+      "bytes": 270336
+    },
+    {
+      "path": "artifacts/blueprints/b2-acceptance-01/xdg/cache",
+      "bytes": 6795264
+    },
+    {
+      "path": "artifacts/blueprints/b3-controls-02/godot/.godot",
+      "bytes": 6586368
+    },
+    {
+      "path": "artifacts/blueprints/b3-controls-02/xdg/cache",
+      "bytes": 5468160
+    },
+    {
+      "path": "artifacts/blueprints/b3-controls-03/godot/.godot",
+      "bytes": 4878336
+    },
+    {
+      "path": "artifacts/blueprints/b3-controls-03/xdg/cache",
+      "bytes": 5451776
+    },
+    {
+      "path": "artifacts/blueprints/b3-controls-04/godot/.godot",
+      "bytes": 5402624
+    },
+    {
+      "path": "artifacts/blueprints/b3-controls-04/xdg/cache",
+      "bytes": 5455872
+    },
+    {
+      "path": "artifacts/blueprints/b3-controls-05/godot/.godot",
+      "bytes": 7471104
+    },
+    {
+      "path": "artifacts/blueprints/b3-controls-05/godot-before-after/.godot",
+      "bytes": 569344
+    },
+    {
+      "path": "artifacts/blueprints/b3-controls-05/xdg/cache",
+      "bytes": 5472256
+    },
+    {
+      "path": "artifacts/blueprints/b4-columnar-01/godot/.godot",
+      "bytes": 3354624
+    },
+    {
+      "path": "artifacts/blueprints/b4-columnar-01/xdg/cache",
+      "bytes": 5455872
+    },
+    {
+      "path": "artifacts/blueprints/b5-closure-01/isolated-source/blender/__pycache__",
+      "bytes": 311296
+    },
+    {
+      "path": "artifacts/blueprints/b5-closure-01/isolated-source/src/treegen/__pycache__",
+      "bytes": 274432
+    },
+    {
+      "path": "artifacts/blueprints/b5-closure-02/isolated-source/blender/__pycache__",
+      "bytes": 311296
+    },
+    {
+      "path": "artifacts/blueprints/b5-closure-02/isolated-source/src/treegen/__pycache__",
+      "bytes": 274432
+    },
+    {
+      "path": "artifacts/blueprints/pine-attempt-02/godot/.godot",
+      "bytes": 2981888
+    },
+    {
+      "path": "artifacts/blueprints/pine-attempt-02/xdg/cache",
+      "bytes": 5447680
+    },
+    {
+      "path": "artifacts/blueprints/pine-v1.1-review-01/godot/.godot",
+      "bytes": 5955584
+    },
+    {
+      "path": "artifacts/blueprints/pine-v1.1-review-01/xdg/cache",
+      "bytes": 5464064
+    },
+    {
+      "path": "artifacts/estaciones/atlas-t2-05/godot/.godot",
+      "bytes": 24133632
+    },
+    {
+      "path": "artifacts/estaciones/calendario-t01-03/godot/.godot",
+      "bytes": 97992704
+    },
+    {
+      "path": "artifacts/estaciones/integracion-t5-03/godot/.godot",
+      "bytes": 259883008
+    },
+    {
+      "path": "artifacts/estaciones/mezcla-t3-04/godot/.godot",
+      "bytes": 9662464
+    },
+    {
+      "path": "artifacts/estaciones/normales-t4-06/godot/.godot",
+      "bytes": 117440512
+    },
+    {
+      "path": "artifacts/estaciones/roble-otono-01/godot/.godot",
+      "bytes": 24059904
+    },
+    {
+      "path": "artifacts/estaciones/roble-otono-04/godot/.godot",
+      "bytes": 24064000
+    },
+    {
+      "path": "artifacts/estaciones/roble-pintura-01/godot/.godot",
+      "bytes": 49872896
+    },
+    {
+      "path": "artifacts/f0/xdg/cache",
+      "bytes": 5435392
+    },
+    {
+      "path": "artifacts/f1/xdg/cache",
+      "bytes": 5414912
+    },
+    {
+      "path": "artifacts/f2/verification/xdg/cache",
+      "bytes": 5414912
+    },
+    {
+      "path": "artifacts/f2/verification-final/xdg/cache",
+      "bytes": 5414912
+    },
+    {
+      "path": "artifacts/f4/ensayo-03/godot/.godot",
+      "bytes": 72126464
+    },
+    {
+      "path": "artifacts/f4/ensayo-03/xdg/cache",
+      "bytes": 7499776
+    },
+    {
+      "path": "artifacts/f5/ensayo-01/godot/.godot",
+      "bytes": 359469056
+    },
+    {
+      "path": "artifacts/f5/ensayo-01/xdg/cache",
+      "bytes": 7761920
+    },
+    {
+      "path": "artifacts/f5/integracion-r4-01/adulto-00/xdg/cache",
+      "bytes": 45056
+    },
+    {
+      "path": "artifacts/f5/integracion-r4-01/joven-03/godot/.godot",
+      "bytes": 27025408
+    },
+    {
+      "path": "artifacts/f5/integracion-r4-01/joven-03/xdg/cache",
+      "bytes": 10416128
+    },
+    {
+      "path": "artifacts/f5/integracion-r4-01/viejo-00/xdg/cache",
+      "bytes": 45056
+    },
+    {
+      "path": "artifacts/f5/integracion-r4-01/viejo-09/xdg/cache",
+      "bytes": 45056
+    },
+    {
+      "path": "artifacts/f5/integracion-r4-02/joven-03/godot/.godot",
+      "bytes": 27025408
+    },
+    {
+      "path": "artifacts/f5/integracion-r4-02/joven-03/xdg/cache",
+      "bytes": 10416128
+    },
+    {
+      "path": "artifacts/f5/integracion-r4-04/adulto-00/godot/.godot",
+      "bytes": 27246592
+    },
+    {
+      "path": "artifacts/f5/integracion-r4-04/adulto-00/xdg/cache",
+      "bytes": 10416128
+    },
+    {
+      "path": "artifacts/f5/integracion-r4-04/joven-03/godot/.godot",
+      "bytes": 27025408
+    },
+    {
+      "path": "artifacts/f5/integracion-r4-04/joven-03/xdg/cache",
+      "bytes": 10416128
+    },
+    {
+      "path": "artifacts/f5/integracion-r4-04/viejo-00/godot/.godot",
+      "bytes": 27336704
+    },
+    {
+      "path": "artifacts/f5/integracion-r4-04/viejo-00/xdg/cache",
+      "bytes": 10416128
+    },
+    {
+      "path": "artifacts/f5/integracion-r4-04/viejo-09/godot/.godot",
+      "bytes": 27328512
+    },
+    {
+      "path": "artifacts/f5/integracion-r4-04/viejo-09/xdg/cache",
+      "bytes": 10416128
+    },
+    {
+      "path": "artifacts/f5/integracion-r4-repeat-01/xdg/cache",
+      "bytes": 45056
+    },
+    {
+      "path": "artifacts/f5/pilot-03/xdg/cache",
+      "bytes": 24576
+    },
+    {
+      "path": "artifacts/f5/pilot-04/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/f5/rama-r1-03/godot/.godot",
+      "bytes": 23629824
+    },
+    {
+      "path": "artifacts/f5/rama-r1-03/xdg/cache",
+      "bytes": 8450048
+    },
+    {
+      "path": "artifacts/f5/rama-r2-03/godot/.godot",
+      "bytes": 17821696
+    },
+    {
+      "path": "artifacts/f5/rama-r2-03/xdg/cache",
+      "bytes": 10424320
+    },
+    {
+      "path": "artifacts/f5/rama-r3-128-01/godot/.godot",
+      "bytes": 20619264
+    },
+    {
+      "path": "artifacts/f5/rama-r3-128-01/xdg/cache",
+      "bytes": 10432512
+    },
+    {
+      "path": "artifacts/f5/rama-r3-160-01/xdg/cache",
+      "bytes": 61440
+    },
+    {
+      "path": "artifacts/foliage/rf0-rf1/xdg/cache",
+      "bytes": 6856704
+    },
+    {
+      "path": "artifacts/foliage/rf0-rf1-acceptance/xdg/cache",
+      "bytes": 6856704
+    },
+    {
+      "path": "artifacts/foliage/rf2-acceptance/xdg/cache",
+      "bytes": 6864896
+    },
+    {
+      "path": "artifacts/foliage/rf2-acceptance-final/xdg/cache",
+      "bytes": 6864896
+    },
+    {
+      "path": "artifacts/oak-foliage/of1-rama-04/godot/.godot",
+      "bytes": 11694080
+    },
+    {
+      "path": "artifacts/oak-foliage/of1-rama-04/xdg/cache",
+      "bytes": 8589312
+    },
+    {
+      "path": "artifacts/oak-foliage/of10-maduro-05/godot/.godot",
+      "bytes": 35680256
+    },
+    {
+      "path": "artifacts/oak-foliage/of10-maduro-05/xdg/cache",
+      "bytes": 12165120
+    },
+    {
+      "path": "artifacts/oak-foliage/of10-repeat-05/xdg/cache",
+      "bytes": 49152
+    },
+    {
+      "path": "artifacts/oak-foliage/of11-maduro-03/godot/.godot",
+      "bytes": 32620544
+    },
+    {
+      "path": "artifacts/oak-foliage/of11-maduro-03/xdg/cache",
+      "bytes": 10403840
+    },
+    {
+      "path": "artifacts/oak-foliage/of11-repeat-03/xdg/cache",
+      "bytes": 49152
+    },
+    {
+      "path": "artifacts/oak-foliage/of2-variantes-02/A/xdg/cache",
+      "bytes": 36864
+    },
+    {
+      "path": "artifacts/oak-foliage/of2-variantes-02/B/xdg/cache",
+      "bytes": 36864
+    },
+    {
+      "path": "artifacts/oak-foliage/of2-variantes-02/C/xdg/cache",
+      "bytes": 36864
+    },
+    {
+      "path": "artifacts/oak-foliage/of2-variantes-02/godot/.godot",
+      "bytes": 38289408
+    },
+    {
+      "path": "artifacts/oak-foliage/of2-variantes-02/xdg/cache",
+      "bytes": 10358784
+    },
+    {
+      "path": "artifacts/oak-foliage/of3-maduro-01/xdg/cache",
+      "bytes": 45056
+    },
+    {
+      "path": "artifacts/oak-foliage/of3-maduro-02/godot/.godot",
+      "bytes": 29659136
+    },
+    {
+      "path": "artifacts/oak-foliage/of3-maduro-02/xdg/cache",
+      "bytes": 8597504
+    },
+    {
+      "path": "artifacts/oak-foliage/of3-repeat-02/xdg/cache",
+      "bytes": 45056
+    },
+    {
+      "path": "artifacts/oak-foliage/of4-maduro-01/godot/.godot",
+      "bytes": 29655040
+    },
+    {
+      "path": "artifacts/oak-foliage/of4-maduro-01/xdg/cache",
+      "bytes": 10399744
+    },
+    {
+      "path": "artifacts/oak-foliage/of4-repeat-01/xdg/cache",
+      "bytes": 45056
+    },
+    {
+      "path": "artifacts/oak-foliage/of5-maduro-01/godot/.godot",
+      "bytes": 29646848
+    },
+    {
+      "path": "artifacts/oak-foliage/of5-maduro-01/xdg/cache",
+      "bytes": 8597504
+    },
+    {
+      "path": "artifacts/oak-foliage/of5-maduro-02/godot/.godot",
+      "bytes": 29646848
+    },
+    {
+      "path": "artifacts/oak-foliage/of5-maduro-02/xdg/cache",
+      "bytes": 10399744
+    },
+    {
+      "path": "artifacts/oak-foliage/of5-repeat-02/xdg/cache",
+      "bytes": 45056
+    },
+    {
+      "path": "artifacts/oak-foliage/of6-maduro-01/godot/.godot",
+      "bytes": 29650944
+    },
+    {
+      "path": "artifacts/oak-foliage/of6-maduro-01/xdg/cache",
+      "bytes": 10399744
+    },
+    {
+      "path": "artifacts/oak-foliage/of6-maduro-02/godot/.godot",
+      "bytes": 29646848
+    },
+    {
+      "path": "artifacts/oak-foliage/of6-maduro-02/xdg/cache",
+      "bytes": 8597504
+    },
+    {
+      "path": "artifacts/oak-foliage/of6-maduro-03/godot/.godot",
+      "bytes": 29646848
+    },
+    {
+      "path": "artifacts/oak-foliage/of6-maduro-03/xdg/cache",
+      "bytes": 10399744
+    },
+    {
+      "path": "artifacts/oak-foliage/of6-repeat-03/xdg/cache",
+      "bytes": 45056
+    },
+    {
+      "path": "artifacts/oak-foliage/of7-maduro-04/godot/.godot",
+      "bytes": 29650944
+    },
+    {
+      "path": "artifacts/oak-foliage/of7-maduro-04/xdg/cache",
+      "bytes": 10399744
+    },
+    {
+      "path": "artifacts/oak-foliage/of7-repeat-04/xdg/cache",
+      "bytes": 45056
+    },
+    {
+      "path": "artifacts/oak-foliage/of8-maduro-02/godot/.godot",
+      "bytes": 35651584
+    },
+    {
+      "path": "artifacts/oak-foliage/of8-maduro-02/xdg/cache",
+      "bytes": 10403840
+    },
+    {
+      "path": "artifacts/oak-foliage/of8-repeat-02/xdg/cache",
+      "bytes": 49152
+    },
+    {
+      "path": "artifacts/oak-foliage/of9-maduro-02/godot/.godot",
+      "bytes": 35655680
+    },
+    {
+      "path": "artifacts/oak-foliage/of9-maduro-02/xdg/cache",
+      "bytes": 10403840
+    },
+    {
+      "path": "artifacts/oak-foliage/of9-maduro-03/godot/.godot",
+      "bytes": 35655680
+    },
+    {
+      "path": "artifacts/oak-foliage/of9-maduro-03/xdg/cache",
+      "bytes": 10403840
+    },
+    {
+      "path": "artifacts/oak-foliage/of9-repeat-03/xdg/cache",
+      "bytes": 49152
+    },
+    {
+      "path": "artifacts/oak-growth/ensayo-01/maduro-3100/xdg/cache",
+      "bytes": 20480
+    },
+    {
+      "path": "artifacts/oak-growth/ensayo-02/maduro-3100/xdg/cache",
+      "bytes": 20480
+    },
+    {
+      "path": "artifacts/oak-growth/ensayo-03/maduro-3100/godot/.godot",
+      "bytes": 5726208
+    },
+    {
+      "path": "artifacts/oak-growth/ensayo-03/maduro-3100/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o2-ensayo-01/maduro-3100/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o2-repeat-01/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o2-validacion-01/before/centenario-3100/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o2-validacion-01/before/joven-3100/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o2-validacion-01/before/maduro-3100/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o2-validacion-01/before/maduro-3101/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o2-validacion-01/before/maduro-3102/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o2-validacion-01/before/maduro-3103/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o2-validacion-01/before/maduro-3104/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o2-validacion-01/centenario-3100/godot/.godot",
+      "bytes": 14409728
+    },
+    {
+      "path": "artifacts/oak-growth/o2-validacion-01/centenario-3100/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o2-validacion-01/joven-3100/godot/.godot",
+      "bytes": 14229504
+    },
+    {
+      "path": "artifacts/oak-growth/o2-validacion-01/joven-3100/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o2-validacion-01/maduro-3100/godot/.godot",
+      "bytes": 14327808
+    },
+    {
+      "path": "artifacts/oak-growth/o2-validacion-01/maduro-3100/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o2-validacion-01/maduro-3101/godot/.godot",
+      "bytes": 14393344
+    },
+    {
+      "path": "artifacts/oak-growth/o2-validacion-01/maduro-3101/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o2-validacion-01/maduro-3102/godot/.godot",
+      "bytes": 14303232
+    },
+    {
+      "path": "artifacts/oak-growth/o2-validacion-01/maduro-3102/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o2-validacion-01/maduro-3103/godot/.godot",
+      "bytes": 14389248
+    },
+    {
+      "path": "artifacts/oak-growth/o2-validacion-01/maduro-3103/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o2-validacion-01/maduro-3104/godot/.godot",
+      "bytes": 14376960
+    },
+    {
+      "path": "artifacts/oak-growth/o2-validacion-01/maduro-3104/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-01/before/maduro-3100/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-02/before/centenario-3100/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-02/before/centenario-3101/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-02/before/centenario-3102/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-02/before/centenario-3103/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-02/before/maduro-3100/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-02/before/maduro-3101/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-02/before/maduro-3102/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-02/before/maduro-3103/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-02/before/maduro-3104/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-02/centenario-3100/godot/.godot",
+      "bytes": 14458880
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-02/centenario-3100/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-02/centenario-3101/godot/.godot",
+      "bytes": 14532608
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-02/centenario-3101/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-02/centenario-3102/godot/.godot",
+      "bytes": 14430208
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-02/centenario-3102/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-02/centenario-3103/xdg/cache",
+      "bytes": 20480
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-02/maduro-3100/godot/.godot",
+      "bytes": 14385152
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-02/maduro-3100/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-02/maduro-3101/godot/.godot",
+      "bytes": 14446592
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-02/maduro-3101/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-02/maduro-3102/godot/.godot",
+      "bytes": 14360576
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-02/maduro-3102/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-02/maduro-3103/godot/.godot",
+      "bytes": 14442496
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-02/maduro-3103/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-02/maduro-3104/godot/.godot",
+      "bytes": 14434304
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-02/maduro-3104/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-03/before/centenario-3100/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-03/before/centenario-3101/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-03/before/centenario-3102/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-03/before/centenario-3103/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-03/before/centenario-3104/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-03/before/joven-3100/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-03/before/maduro-3100/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-03/before/maduro-3101/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-03/before/maduro-3102/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-03/before/maduro-3103/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-03/before/maduro-3104/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-03/centenario-3100/godot/.godot",
+      "bytes": 14458880
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-03/centenario-3100/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-03/centenario-3101/godot/.godot",
+      "bytes": 14532608
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-03/centenario-3101/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-03/centenario-3102/godot/.godot",
+      "bytes": 14430208
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-03/centenario-3102/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-03/centenario-3103/godot/.godot",
+      "bytes": 14446592
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-03/centenario-3103/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-03/centenario-3104/godot/.godot",
+      "bytes": 14475264
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-03/centenario-3104/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-03/joven-3100/godot/.godot",
+      "bytes": 14282752
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-03/joven-3100/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-03/maduro-3100/godot/.godot",
+      "bytes": 14385152
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-03/maduro-3100/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-03/maduro-3101/godot/.godot",
+      "bytes": 14438400
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-03/maduro-3101/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-03/maduro-3102/godot/.godot",
+      "bytes": 14360576
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-03/maduro-3102/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-03/maduro-3103/godot/.godot",
+      "bytes": 14442496
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-03/maduro-3103/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-03/maduro-3104/godot/.godot",
+      "bytes": 14434304
+    },
+    {
+      "path": "artifacts/oak-growth/o3-validacion-03/maduro-3104/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o4-validacion-01/before/centenario-3100/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o4-validacion-01/before/centenario-3101/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o4-validacion-01/before/centenario-3102/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o4-validacion-01/before/centenario-3103/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o4-validacion-01/before/centenario-3104/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o4-validacion-01/before/joven-3100/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o4-validacion-01/before/maduro-3100/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o4-validacion-01/before/maduro-3101/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o4-validacion-01/before/maduro-3102/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o4-validacion-01/before/maduro-3103/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o4-validacion-01/before/maduro-3104/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o4-validacion-01/centenario-3100/godot/.godot",
+      "bytes": 14483456
+    },
+    {
+      "path": "artifacts/oak-growth/o4-validacion-01/centenario-3100/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o4-validacion-01/centenario-3101/godot/.godot",
+      "bytes": 14557184
+    },
+    {
+      "path": "artifacts/oak-growth/o4-validacion-01/centenario-3101/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o4-validacion-01/centenario-3102/godot/.godot",
+      "bytes": 14458880
+    },
+    {
+      "path": "artifacts/oak-growth/o4-validacion-01/centenario-3102/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o4-validacion-01/centenario-3103/godot/.godot",
+      "bytes": 14471168
+    },
+    {
+      "path": "artifacts/oak-growth/o4-validacion-01/centenario-3103/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o4-validacion-01/centenario-3104/godot/.godot",
+      "bytes": 14495744
+    },
+    {
+      "path": "artifacts/oak-growth/o4-validacion-01/centenario-3104/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o4-validacion-01/joven-3100/godot/.godot",
+      "bytes": 14303232
+    },
+    {
+      "path": "artifacts/oak-growth/o4-validacion-01/joven-3100/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o4-validacion-01/maduro-3100/godot/.godot",
+      "bytes": 14413824
+    },
+    {
+      "path": "artifacts/oak-growth/o4-validacion-01/maduro-3100/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o4-validacion-01/maduro-3101/godot/.godot",
+      "bytes": 14462976
+    },
+    {
+      "path": "artifacts/oak-growth/o4-validacion-01/maduro-3101/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o4-validacion-01/maduro-3102/godot/.godot",
+      "bytes": 14389248
+    },
+    {
+      "path": "artifacts/oak-growth/o4-validacion-01/maduro-3102/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o4-validacion-01/maduro-3103/godot/.godot",
+      "bytes": 14462976
+    },
+    {
+      "path": "artifacts/oak-growth/o4-validacion-01/maduro-3103/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o4-validacion-01/maduro-3104/godot/.godot",
+      "bytes": 14454784
+    },
+    {
+      "path": "artifacts/oak-growth/o4-validacion-01/maduro-3104/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o5-validacion-02/before/centenario-3100/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o5-validacion-02/before/centenario-3101/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o5-validacion-02/before/centenario-3102/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o5-validacion-02/before/centenario-3103/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o5-validacion-02/before/centenario-3104/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o5-validacion-02/before/joven-3100/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o5-validacion-02/before/maduro-3100/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o5-validacion-02/before/maduro-3101/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o5-validacion-02/before/maduro-3102/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o5-validacion-02/before/maduro-3103/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o5-validacion-02/before/maduro-3104/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/o5-validacion-02/centenario-3100/godot/.godot",
+      "bytes": 14483456
+    },
+    {
+      "path": "artifacts/oak-growth/o5-validacion-02/centenario-3100/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o5-validacion-02/centenario-3101/godot/.godot",
+      "bytes": 14557184
+    },
+    {
+      "path": "artifacts/oak-growth/o5-validacion-02/centenario-3101/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o5-validacion-02/centenario-3102/godot/.godot",
+      "bytes": 14458880
+    },
+    {
+      "path": "artifacts/oak-growth/o5-validacion-02/centenario-3102/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o5-validacion-02/centenario-3103/godot/.godot",
+      "bytes": 14471168
+    },
+    {
+      "path": "artifacts/oak-growth/o5-validacion-02/centenario-3103/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o5-validacion-02/centenario-3104/godot/.godot",
+      "bytes": 14495744
+    },
+    {
+      "path": "artifacts/oak-growth/o5-validacion-02/centenario-3104/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o5-validacion-02/joven-3100/godot/.godot",
+      "bytes": 14299136
+    },
+    {
+      "path": "artifacts/oak-growth/o5-validacion-02/joven-3100/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o5-validacion-02/maduro-3100/godot/.godot",
+      "bytes": 14413824
+    },
+    {
+      "path": "artifacts/oak-growth/o5-validacion-02/maduro-3100/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o5-validacion-02/maduro-3101/godot/.godot",
+      "bytes": 14471168
+    },
+    {
+      "path": "artifacts/oak-growth/o5-validacion-02/maduro-3101/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o5-validacion-02/maduro-3102/godot/.godot",
+      "bytes": 14381056
+    },
+    {
+      "path": "artifacts/oak-growth/o5-validacion-02/maduro-3102/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o5-validacion-02/maduro-3103/godot/.godot",
+      "bytes": 14467072
+    },
+    {
+      "path": "artifacts/oak-growth/o5-validacion-02/maduro-3103/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/o5-validacion-02/maduro-3104/godot/.godot",
+      "bytes": 14450688
+    },
+    {
+      "path": "artifacts/oak-growth/o5-validacion-02/maduro-3104/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/r4-regression-01/xdg/cache",
+      "bytes": 45056
+    },
+    {
+      "path": "artifacts/oak-growth/repeat-03/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/oak-growth/validacion-01/centenario-3100/godot/.godot",
+      "bytes": 5758976
+    },
+    {
+      "path": "artifacts/oak-growth/validacion-01/centenario-3100/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/validacion-01/joven-3100/godot/.godot",
+      "bytes": 5701632
+    },
+    {
+      "path": "artifacts/oak-growth/validacion-01/joven-3100/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/validacion-01/maduro-3100/godot/.godot",
+      "bytes": 8704000
+    },
+    {
+      "path": "artifacts/oak-growth/validacion-01/maduro-3100/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/validacion-01/maduro-3101/godot/.godot",
+      "bytes": 8720384
+    },
+    {
+      "path": "artifacts/oak-growth/validacion-01/maduro-3101/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/validacion-01/maduro-3102/godot/.godot",
+      "bytes": 8691712
+    },
+    {
+      "path": "artifacts/oak-growth/validacion-01/maduro-3102/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/validacion-01/maduro-3103/godot/.godot",
+      "bytes": 8716288
+    },
+    {
+      "path": "artifacts/oak-growth/validacion-01/maduro-3103/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/validacion-01/maduro-3104/godot/.godot",
+      "bytes": 8720384
+    },
+    {
+      "path": "artifacts/oak-growth/validacion-01/maduro-3104/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/validacion-01/references/maduro-3100/xdg/cache",
+      "bytes": 45056
+    },
+    {
+      "path": "artifacts/oak-growth/validacion-01/references/maduro-3101/xdg/cache",
+      "bytes": 45056
+    },
+    {
+      "path": "artifacts/oak-growth/validacion-01/references/maduro-3102/xdg/cache",
+      "bytes": 45056
+    },
+    {
+      "path": "artifacts/oak-growth/validacion-01/references/maduro-3103/xdg/cache",
+      "bytes": 45056
+    },
+    {
+      "path": "artifacts/oak-growth/validacion-01/references/maduro-3104/xdg/cache",
+      "bytes": 45056
+    },
+    {
+      "path": "artifacts/oak-growth/validacion-03/centenario-3100/godot/.godot",
+      "bytes": 5763072
+    },
+    {
+      "path": "artifacts/oak-growth/validacion-03/centenario-3100/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/validacion-03/joven-3100/godot/.godot",
+      "bytes": 5701632
+    },
+    {
+      "path": "artifacts/oak-growth/validacion-03/joven-3100/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/validacion-03/maduro-3100/godot/.godot",
+      "bytes": 8704000
+    },
+    {
+      "path": "artifacts/oak-growth/validacion-03/maduro-3100/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/validacion-03/maduro-3101/godot/.godot",
+      "bytes": 8728576
+    },
+    {
+      "path": "artifacts/oak-growth/validacion-03/maduro-3101/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/validacion-03/maduro-3102/godot/.godot",
+      "bytes": 8691712
+    },
+    {
+      "path": "artifacts/oak-growth/validacion-03/maduro-3102/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/validacion-03/maduro-3103/godot/.godot",
+      "bytes": 8724480
+    },
+    {
+      "path": "artifacts/oak-growth/validacion-03/maduro-3103/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/oak-growth/validacion-03/maduro-3104/godot/.godot",
+      "bytes": 8720384
+    },
+    {
+      "path": "artifacts/oak-growth/validacion-03/maduro-3104/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/pino-pintado/performance-01/godot/.godot",
+      "bytes": 35893248
+    },
+    {
+      "path": "artifacts/pino-pintado/performance-01/xdg/cache",
+      "bytes": 8556544
+    },
+    {
+      "path": "artifacts/pino-pintado/performance-smoke-01/godot/.godot",
+      "bytes": 35893248
+    },
+    {
+      "path": "artifacts/pino-pintado/performance-smoke-01/xdg/cache",
+      "bytes": 8556544
+    },
+    {
+      "path": "artifacts/pino-pintado/performance-smoke-02/godot/.godot",
+      "bytes": 35893248
+    },
+    {
+      "path": "artifacts/pino-pintado/performance-smoke-02/xdg/cache",
+      "bytes": 8556544
+    },
+    {
+      "path": "artifacts/pino-pintado/performance-v11-01/godot/.godot",
+      "bytes": 19812352
+    },
+    {
+      "path": "artifacts/pino-pintado/performance-v11-01/xdg/cache",
+      "bytes": 8560640
+    },
+    {
+      "path": "artifacts/pino-pintado/pp3-review-02/godot/.godot",
+      "bytes": 8544256
+    },
+    {
+      "path": "artifacts/pino-pintado/pp3-review-02/xdg/cache",
+      "bytes": 9625600
+    },
+    {
+      "path": "artifacts/pino-pintado/pp4-cards-02/godot/.godot",
+      "bytes": 62910464
+    },
+    {
+      "path": "artifacts/pino-pintado/pp4-cards-02/xdg/cache",
+      "bytes": 7516160
+    },
+    {
+      "path": "artifacts/pino-pintado/pp4-full-05/godot/.godot",
+      "bytes": 28790784
+    },
+    {
+      "path": "artifacts/pino-pintado/pp4-full-05/xdg/cache",
+      "bytes": 7520256
+    },
+    {
+      "path": "artifacts/pino-pintado/pp4-volume-01/godot/.godot",
+      "bytes": 44924928
+    },
+    {
+      "path": "artifacts/pino-pintado/pp4-volume-01/xdg/cache",
+      "bytes": 7516160
+    },
+    {
+      "path": "artifacts/pino-pintado/pp4-wood-01/godot/.godot",
+      "bytes": 54140928
+    },
+    {
+      "path": "artifacts/pino-pintado/pp4-wood-01/xdg/cache",
+      "bytes": 7516160
+    },
+    {
+      "path": "artifacts/q1/acceptance/godot/xdg/cache",
+      "bytes": 5414912
+    },
+    {
+      "path": "artifacts/q1b/acceptance/godot/xdg/cache",
+      "bytes": 5414912
+    },
+    {
+      "path": "artifacts/q2/acceptance/godot/xdg/cache",
+      "bytes": 5414912
+    },
+    {
+      "path": "artifacts/q3/acceptance/godot/xdg/cache",
+      "bytes": 5414912
+    },
+    {
+      "path": "artifacts/q3-fusion/acceptance/verification/xdg/cache",
+      "bytes": 6803456
+    },
+    {
+      "path": "artifacts/q3b/acceptance/godot/xdg/cache",
+      "bytes": 5414912
+    },
+    {
+      "path": "artifacts/q3b/acceptance-final/godot/xdg/cache",
+      "bytes": 5414912
+    },
+    {
+      "path": "artifacts/rediseno-follaje/rf2-densidad-01/xdg/cache",
+      "bytes": 6828032
+    },
+    {
+      "path": "artifacts/rediseno-follaje/rf2-moldes-01/xdg/cache",
+      "bytes": 6819840
+    },
+    {
+      "path": "artifacts/rediseno-follaje/rf2-moldes-final/xdg/cache",
+      "bytes": 6836224
+    },
+    {
+      "path": "artifacts/rediseno-follaje/rf2-ramillas-final/xdg/cache",
+      "bytes": 6844416
+    },
+    {
+      "path": "artifacts/rediseno-follaje/rf3-acceptance-02/xdg/cache",
+      "bytes": 6815744
+    },
+    {
+      "path": "artifacts/rediseno-follaje/rf5-lote-01/godot/.godot",
+      "bytes": 13217792
+    },
+    {
+      "path": "artifacts/rediseno-follaje/rf5-lote-01/xdg/cache",
+      "bytes": 5554176
+    },
+    {
+      "path": "artifacts/roble-centenario/c1-madera-01/centenario-3100/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/roble-centenario/c1-madera-02/centenario-3100/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/roble-centenario/c1-madera-02/centenario-3101/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/roble-centenario/c1-madera-02/centenario-3102/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/roble-centenario/c1-madera-02/centenario-3103/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/roble-centenario/c1-madera-02/godot/.godot",
+      "bytes": 28798976
+    },
+    {
+      "path": "artifacts/roble-centenario/c1-madera-02/maduro-3100/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/roble-centenario/c1-madera-02/repeat-3100/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/roble-centenario/c1-madera-02/xdg/cache",
+      "bytes": 6393856
+    },
+    {
+      "path": "artifacts/roble-centenario/c2-rama-01/godot/.godot",
+      "bytes": 11677696
+    },
+    {
+      "path": "artifacts/roble-centenario/c2-rama-01/xdg/cache",
+      "bytes": 8589312
+    },
+    {
+      "path": "artifacts/roble-centenario/c2-repeticion-01/xdg/cache",
+      "bytes": 36864
+    },
+    {
+      "path": "artifacts/roble-centenario/c3-completo-01/godot/.godot",
+      "bytes": 24125440
+    },
+    {
+      "path": "artifacts/roble-centenario/c3-completo-01/review-clipped-01/godot/.godot",
+      "bytes": 24125440
+    },
+    {
+      "path": "artifacts/roble-centenario/c3-completo-01/xdg/cache",
+      "bytes": 8556544
+    },
+    {
+      "path": "artifacts/roble-centenario/c4-fatiga-01/godot/.godot",
+      "bytes": 48263168
+    },
+    {
+      "path": "artifacts/roble-centenario/c4-fatiga-01/xdg/cache",
+      "bytes": 8556544
+    },
+    {
+      "path": "artifacts/roble-centenario/c5-pintura-01/godot/.godot",
+      "bytes": 48484352
+    },
+    {
+      "path": "artifacts/roble-centenario/c5-pintura-01/xdg/cache",
+      "bytes": 8556544
+    },
+    {
+      "path": "artifacts/roble-centenario/c5-pintura-02/godot/.godot",
+      "bytes": 48467968
+    },
+    {
+      "path": "artifacts/roble-centenario/c5-pintura-02/xdg/cache",
+      "bytes": 8556544
+    },
+    {
+      "path": "artifacts/roble-centenario/c6-equilibrado-01/godot/.godot",
+      "bytes": 48644096
+    },
+    {
+      "path": "artifacts/roble-centenario/c6-equilibrado-01/xdg/cache",
+      "bytes": 8556544
+    },
+    {
+      "path": "artifacts/roble-central/familia-01/godot/.godot",
+      "bytes": 30162944
+    },
+    {
+      "path": "artifacts/roble-central/familia-01/xdg/cache",
+      "bytes": 8556544
+    },
+    {
+      "path": "artifacts/roble-central/performance-01/godot/.godot",
+      "bytes": 30158848
+    },
+    {
+      "path": "artifacts/roble-central/performance-01/xdg/cache",
+      "bytes": 8556544
+    },
+    {
+      "path": "artifacts/roble-central/performance-smoke-01/godot/.godot",
+      "bytes": 30158848
+    },
+    {
+      "path": "artifacts/roble-central/performance-smoke-01/xdg/cache",
+      "bytes": 8556544
+    },
+    {
+      "path": "artifacts/roble-central/performance-smoke-02/godot/.godot",
+      "bytes": 30158848
+    },
+    {
+      "path": "artifacts/roble-central/performance-smoke-02/xdg/cache",
+      "bytes": 8556544
+    },
+    {
+      "path": "artifacts/roble-joven/j1-madera-01/godot/.godot",
+      "bytes": 28549120
+    },
+    {
+      "path": "artifacts/roble-joven/j1-madera-01/joven-3100/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/roble-joven/j1-madera-01/joven-3101/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/roble-joven/j1-madera-01/joven-3102/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/roble-joven/j1-madera-01/joven-3103/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/roble-joven/j1-madera-01/maduro-3100/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/roble-joven/j1-madera-01/repeat-3100/xdg/cache",
+      "bytes": 28672
+    },
+    {
+      "path": "artifacts/roble-joven/j1-madera-01/xdg/cache",
+      "bytes": 6393856
+    },
+    {
+      "path": "artifacts/roble-joven/j1-rama-01/godot/.godot",
+      "bytes": 11702272
+    },
+    {
+      "path": "artifacts/roble-joven/j1-rama-01/xdg/cache",
+      "bytes": 8589312
+    },
+    {
+      "path": "artifacts/roble-joven/j1-rama-repeat-01/xdg/cache",
+      "bytes": 36864
+    },
+    {
+      "path": "artifacts/roble-joven/j2-completo-01/godot/.godot",
+      "bytes": 23785472
+    },
+    {
+      "path": "artifacts/roble-joven/j2-completo-01/xdg/cache",
+      "bytes": 8556544
+    },
+    {
+      "path": "artifacts/roble-joven/j3-volumen-01/godot/.godot",
+      "bytes": 47673344
+    },
+    {
+      "path": "artifacts/roble-joven/j3-volumen-01/xdg/cache",
+      "bytes": 8556544
+    },
+    {
+      "path": "artifacts/roble-pintado/cruzadas-01/godot/.godot",
+      "bytes": 32559104
+    },
+    {
+      "path": "artifacts/roble-pintado/cruzadas-01/xdg/cache",
+      "bytes": 9363456
+    },
+    {
+      "path": "artifacts/roble-pintado/implementacion-01/xdg/cache",
+      "bytes": 32768
+    },
+    {
+      "path": "artifacts/roble-pintado/implementacion-02/godot/.godot",
+      "bytes": 42217472
+    },
+    {
+      "path": "artifacts/roble-pintado/implementacion-02/xdg/cache",
+      "bytes": 9330688
+    },
+    {
+      "path": "artifacts/roble-pintado/integracion-madera-01/godot/.godot",
+      "bytes": 71770112
+    },
+    {
+      "path": "artifacts/roble-pintado/integracion-madera-01/xdg/cache",
+      "bytes": 9347072
+    },
+    {
+      "path": "artifacts/roble-pintado/madera-01/xdg/cache",
+      "bytes": 45056
+    },
+    {
+      "path": "artifacts/roble-pintado/madera-02/godot/.godot",
+      "bytes": 27193344
+    },
+    {
+      "path": "artifacts/roble-pintado/madera-02/xdg/cache",
+      "bytes": 9363456
+    },
+    {
+      "path": "artifacts/roble-pintado/madera-03/godot/.godot",
+      "bytes": 36212736
+    },
+    {
+      "path": "artifacts/roble-pintado/madera-03/xdg/cache",
+      "bytes": 9379840
+    },
+    {
+      "path": "artifacts/roble-pintado/piloto-completo-01/godot/.godot",
+      "bytes": 15581184
+    },
+    {
+      "path": "artifacts/roble-pintado/piloto-completo-01/xdg/cache",
+      "bytes": 9351168
+    },
+    {
+      "path": "artifacts/roble-pintado/rama-muestra-01/godot/.godot",
+      "bytes": 8548352
+    },
+    {
+      "path": "artifacts/roble-pintado/rama-muestra-01/xdg/cache",
+      "bytes": 7532544
+    },
+    {
+      "path": "artifacts/roble-pintado/rama-muestra-repeat-01/xdg/cache",
+      "bytes": 36864
+    },
+    {
+      "path": "artifacts/roble-pintado/rama-ramillas-03/godot/.godot",
+      "bytes": 8548352
+    },
+    {
+      "path": "artifacts/roble-pintado/rama-ramillas-03/xdg/cache",
+      "bytes": 7532544
+    },
+    {
+      "path": "artifacts/roble-pintado/rama-ramillas-03-repeat/xdg/cache",
+      "bytes": 36864
+    },
+    {
+      "path": "artifacts/roble-pintado/ramillas-comparacion-01/godot/.godot",
+      "bytes": 14098432
+    },
+    {
+      "path": "artifacts/roble-pintado/ramillas-comparacion-01/xdg/cache",
+      "bytes": 7499776
+    },
+    {
+      "path": "artifacts/roble-pintado/ramillas-jerarquia-01/godot/.godot",
+      "bytes": 5632000
+    },
+    {
+      "path": "artifacts/roble-pintado/ramillas-jerarquia-01/xdg/cache",
+      "bytes": 6418432
+    },
+    {
+      "path": "artifacts/roble-pintado/review-02/godot/.godot",
+      "bytes": 5578752
+    },
+    {
+      "path": "artifacts/roble-pintado/review-02/xdg/cache",
+      "bytes": 9302016
+    },
+    {
+      "path": "artifacts/sauce-pintado/arbol-05/godot/.godot",
+      "bytes": 24186880
+    },
+    {
+      "path": "artifacts/sauce-pintado/arbol-05/xdg/cache",
+      "bytes": 8556544
+    },
+    {
+      "path": "artifacts/sauce-pintado/rama-01/godot/.godot",
+      "bytes": 4558848
+    },
+    {
+      "path": "artifacts/sauce-pintado/rama-01/xdg/cache",
+      "bytes": 8589312
+    },
+    {
+      "path": "artifacts/sauce-pintado/rama-02/godot/.godot",
+      "bytes": 4558848
+    },
+    {
+      "path": "artifacts/sauce-pintado/rama-02/xdg/cache",
+      "bytes": 8589312
+    },
+    {
+      "path": "artifacts/sauce-pintado/rama-revision-05/godot/.godot",
+      "bytes": 4558848
+    },
+    {
+      "path": "artifacts/sauce-pintado/rama-revision-05/xdg/cache",
+      "bytes": 8589312
+    },
+    {
+      "path": "artifacts/sauce-pintado/revision-01/godot/.godot",
+      "bytes": 28807168
+    },
+    {
+      "path": "artifacts/sauce-pintado/revision-01/xdg/cache",
+      "bytes": 8556544
+    },
+    {
+      "path": "artifacts/sauce-pintado/revision-03/godot/.godot",
+      "bytes": 29052928
+    },
+    {
+      "path": "artifacts/sauce-pintado/revision-03/xdg/cache",
+      "bytes": 8556544
+    },
+    {
+      "path": "artifacts/visores/2026-10-29-pino-roble/pino/.godot",
+      "bytes": 6733824
+    },
+    {
+      "path": "artifacts/visores/2026-10-29-pino-roble/roble/.godot",
+      "bytes": 9052160
+    },
+    {
+      "path": "artifacts/visores/2026-10-29-pino-roble/xdg/cache",
+      "bytes": 11776000
+    },
+    {
+      "path": "blender/__pycache__",
+      "bytes": 851968
+    },
+    {
+      "path": "godot/.godot",
+      "bytes": 38895616
+    },
+    {
+      "path": "scripts/__pycache__",
+      "bytes": 1413120
+    },
+    {
+      "path": "src/treegen/__pycache__",
+      "bytes": 1929216
+    },
+    {
+      "path": "tests/__pycache__",
+      "bytes": 868352
+    }
+  ],
+  "protected_files_verified": 2357,
+  "after_bytes": 29868261376,
+  "freed_bytes": 16292061184
+}

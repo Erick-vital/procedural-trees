@@ -1,0 +1,59 @@
+{
+  "version": "1.0.0",
+  "request": "Aplicar la pintura centenaria aprobada a la geometría3.4.0, sin cambiar madera, distribución, silueta ni presupuesto. Semillas3100–3103,copa17/pintura2718.",
+  "origin": "codex-session",
+  "cases": [
+    {
+      "id": "centenario-3100",
+      "seeds": {
+        "base": 3100,
+        "canopy": 17,
+        "paint": 2718
+      },
+      "proposal": {
+        "profile": "centenario",
+        "changes": [],
+        "explanation": "Conservar toda la geometría C4 de esta semilla y aplicar atlas centenario oliva/salvia con desgaste sutil; sin modificar materiales ni presupuesto."
+      }
+    },
+    {
+      "id": "centenario-3101",
+      "seeds": {
+        "base": 3101,
+        "canopy": 17,
+        "paint": 2718
+      },
+      "proposal": {
+        "profile": "centenario",
+        "changes": [],
+        "explanation": "Conservar toda la geometría C4 de esta semilla y aplicar atlas centenario oliva/salvia con desgaste sutil; sin modificar materiales ni presupuesto."
+      }
+    },
+    {
+      "id": "centenario-3102",
+      "seeds": {
+        "base": 3102,
+        "canopy": 17,
+        "paint": 2718
+      },
+      "proposal": {
+        "profile": "centenario",
+        "changes": [],
+        "explanation": "Conservar toda la geometría C4 de esta semilla y aplicar atlas centenario oliva/salvia con desgaste sutil; sin modificar materiales ni presupuesto."
+      }
+    },
+    {
+      "id": "centenario-3103",
+      "seeds": {
+        "base": 3103,
+        "canopy": 17,
+        "paint": 2718
+      },
+      "proposal": {
+        "profile": "centenario",
+        "changes": [],
+        "explanation": "Conservar toda la geometría C4 de esta semilla y aplicar atlas centenario oliva/salvia con desgaste sutil; sin modificar materiales ni presupuesto."
+      }
+    }
+  ]
+}

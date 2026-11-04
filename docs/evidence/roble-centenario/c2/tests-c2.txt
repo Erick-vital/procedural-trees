@@ -1,0 +1,9 @@
+test_budget_and_sample_scope (test_oak_centenarian_sample.CentenarianSampleTests.test_budget_and_sample_scope) ... ok
+test_exact_bare_descendants_and_distal_coverage (test_oak_centenarian_sample.CentenarianSampleTests.test_exact_bare_descendants_and_distal_coverage) ... ok
+test_reject_wrong_profile_missing_roots_and_invalid_inputs (test_oak_centenarian_sample.CentenarianSampleTests.test_reject_wrong_profile_missing_roots_and_invalid_inputs) ... ok
+test_reproducible_immutable_and_seed_separation (test_oak_centenarian_sample.CentenarianSampleTests.test_reproducible_immutable_and_seed_separation) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 6.017s
+
+OK
