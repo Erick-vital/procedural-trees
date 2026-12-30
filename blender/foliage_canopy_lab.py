@@ -46,7 +46,8 @@ def export_tree(obj, output):
     obj.hide_set(False)
     obj.select_set(True)
     bpy.context.view_layer.objects.active = obj
-    bpy.ops.export_scene.gltf(filepath=str(output/'tree.glb'), export_format='GLB', use_selection=True, export_yup=True)
+    bpy.ops.export_scene.gltf(filepath=str(output/'tree.glb'), export_format='GLB', use_selection=True, export_yup=True,
+                              **({'export_vertex_color': 'ACTIVE'} if obj.data.color_attributes.get('Pigment') else {}))
     bpy.ops.wm.save_as_mainfile(filepath=str(output/'tree.blend'))
 
 

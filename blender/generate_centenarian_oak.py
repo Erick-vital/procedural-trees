@@ -5,7 +5,8 @@ import sys
 import bpy
 ROOT=Path(__file__).resolve().parents[1];sys.path[:0]=[str(ROOT/'src'),str(ROOT/'blender')]
 from treegen.pine_painted_sample import canonical_hash
-from treegen.oak_centenarian_resources import validate_resources
+from treegen.oak_bark import validate_recipe
+from oak_bark import apply_pigment, blend_collars
 from pine_painted_sample import create,render as render_painted
 from oak_painted_sample import painted
 from oak_crossed_trial import atlas_material
@@ -20,7 +21,8 @@ def generate(job):
     assert job['spec']==r['base_spec'] and job['seeds']==r['base_seeds']
     out=Path(job['output']);data=json.loads((out/'prepared-canopy.json').read_text())
     assert canonical_hash(data)==job['prepared_geometry_sha256'] and data['resolved_sha256']==r['resolved_sha256']
-    validate_resources(r['resources'])
+    validate_recipe(r['blueprint_definition'])
+    assert r['resources'] == r['blueprint_definition']['resources']
     from mathutils import Vector
     from mathutils.bvhtree import BVHTree
     index={b['id']:(b,m) for b,m in zip(data['structure']['branches'],data['wood'])}
@@ -36,11 +38,13 @@ def generate(job):
     write(out/'wood-joins.json',wood_joins)
     bpy.ops.object.select_all(action='SELECT');bpy.ops.object.delete(use_global=False)
     for mat in list(bpy.data.materials):bpy.data.materials.remove(mat)
-    bark=painted('Painted_Bark','bark.png');leaf=atlas_material(ROOT/r['resources']['foliage']['path']);leaf.name='Painted_Foliage'
+    bark=painted('Painted_Bark',ROOT/r['resources']['bark']['path']);leaf=atlas_material(ROOT/r['resources']['foliage']['path']);leaf.name='Painted_Foliage'
     pieces=[(m,0,m['uv']) for m in data['wood']]+[(m,1,m['uv']) for m in data['foliage']]
     obj=create('BranchSample',pieces,[bark,leaf])
+    apply_pigment(obj.data, data['wood'], data['foliage'])
     flags=[f for m,_,_ in pieces for f in m.get('smooth',[False]*len(m['polygons']))]
     for poly,flag in zip(obj.data.polygons,flags):poly.use_smooth=flag
+    blend_collars(obj.data, data['wood'], data['structure']['branches'])
     for im in bpy.data.images:
         if im.source=='FILE':im.pack()
     metrics=mesh_report(obj.data,triangle_limit=6999)

@@ -1,0 +1,144 @@
+{
+  "version": "oak-bark-study-0.1.0",
+  "blender": {
+    "version": "5.2.1 LTS",
+    "build": "9e2066aef7ef"
+  },
+  "instance": {
+    "schema_version": "1.7",
+    "blueprint_id": "roble_copa_ancha",
+    "blueprint_version": "3.8.0",
+    "profile": "hibrido",
+    "seeds": {
+      "base": 3100,
+      "canopy": 17,
+      "paint": 2718
+    },
+    "overrides": {}
+  },
+  "groups": 59,
+  "cases": {
+    "actual": {
+      "checks": {
+        "geometry": true,
+        "leaves": true,
+        "contacts": true,
+        "materials": true,
+        "textures": true,
+        "budget": true,
+        "repeat": true
+      },
+      "sha256": "c93a3cdeb27fb98ea7877a65eab01554ed8be01da756e86d6ef0938fdd3da508",
+      "triangles": {
+        "Painted_Bark": 1276,
+        "Painted_Foliage": 354
+      },
+      "contact_error_m": 5.676943663249949e-07
+    },
+    "a": {
+      "checks": {
+        "geometry": true,
+        "leaves": true,
+        "contacts": true,
+        "materials": true,
+        "textures": true,
+        "budget": true,
+        "repeat": true
+      },
+      "sha256": "b62b8ef0b5d96427c539b143f2c2672cc62fff9037cb0d3aed24d241b84467fd",
+      "triangles": {
+        "Painted_Bark": 1276,
+        "Painted_Foliage": 354
+      },
+      "contact_error_m": 5.676943663249949e-07
+    },
+    "b": {
+      "checks": {
+        "geometry": true,
+        "leaves": true,
+        "contacts": true,
+        "materials": true,
+        "textures": true,
+        "budget": true,
+        "repeat": true
+      },
+      "sha256": "b6d15a6c2ee8c4d7dde54f2248615e262a9d28b8cfa412b33067aeaa7b7ce5ee",
+      "triangles": {
+        "Painted_Bark": 1276,
+        "Painted_Foliage": 354
+      },
+      "contact_error_m": 5.676943663249949e-07
+    },
+    "c": {
+      "checks": {
+        "geometry": true,
+        "leaves": true,
+        "contacts": true,
+        "materials": true,
+        "textures": true,
+        "budget": true,
+        "repeat": true
+      },
+      "sha256": "f2af9d8fb8961b569759a3c44176cb934a9d7cf3474cfe65a545a5019bd436d1",
+      "triangles": {
+        "Painted_Bark": 1276,
+        "Painted_Foliage": 354
+      },
+      "contact_error_m": 5.676943663249949e-07
+    }
+  },
+  "sample_sha256": "450680d9b76d4f1c8c54f1a771ab5dce163c4b44b17a738ff0abcd75a53a97ef",
+  "artistic_acceptance": "pending-user",
+  "godot": {
+    "build": "official",
+    "hash": "ed1daf0bf001b61586d9930840f2f1394092c079",
+    "hex": 263938,
+    "major": 4,
+    "minor": 7,
+    "patch": 2,
+    "status": "stable",
+    "string": "4.7.2-stable (official)",
+    "timestamp": 0
+  },
+  "captures": {
+    "c--shadow.png": "538d39a58dfd17f08dd2dd8529fa9c98abf70a325e6de624b03c3d69db02b200",
+    "c--full.png": "bc9f8ebe28a318f2ed13f7ae282ef1f05638681c9411371168f9c79d731b24d9",
+    "c--context.png": "70e0c46c438a2da5cd32ff9772d709cf4e4a15daa8cdda69deb102210558773b",
+    "c--branch.png": "050d98b731db9841c997951a9e72549b217ad497869fda952d975ea73cf6077c",
+    "c--side.png": "dd14373abd706cbcc96e8c56fa2f9a37cf0ad0e855e3ce6b857ba50b370a7d69",
+    "c--back.png": "72da08d328df580f5ecdbb82777d29c7fcc6ad088312caede5628f24b873ba63",
+    "c--fork.png": "6b5cf842ad3d89ba4381ca87cac02966475633121b0866a6f89da45bc1dbd22a",
+    "c--base.png": "ec5975f540731f27c24c29469b72326893d193d1742b2ab22b25137d381647a2",
+    "b--shadow.png": "591671b6b92c4657f1e41f799549acb08f5df387f567082b75b513c918cfaf4d",
+    "b--full.png": "47b7c801cd8f973ddd2d5a407aaead0d48c0f738b3565391f119a06e83ca9fbe",
+    "b--context.png": "be770e0079ab74e828e0fa5b51c17524b1c0283c43c114908cff6e045612af29",
+    "b--branch.png": "c4a63e5c62d030a6e5c421b15b6b17a0cdf0a380d77fdc40c2a24e591211e618",
+    "b--side.png": "c51e62f0532831fb783eab25270067be5fd4d5e799cea3df80f5479ddf45d874",
+    "b--back.png": "2a008853d9a4f2f749517ef48be714882e41044f3f4650a603febc10e5507f7c",
+    "b--fork.png": "2bb12c22298f0cc7a84f3c19cad6cbc93d071cca0e3540d8571ac47b252267d2",
+    "b--base.png": "433ad27a706240e22c5347aedfbed9fa66115de5a1b25a86b9a78181a69f7f60",
+    "a--shadow.png": "5cb342828f573c1e3de61f687450ce693e656f592f3006be632adc6f39098b92",
+    "a--full.png": "666cd3a4a40d87a471d8fed219275792b02e03e0a7afd6ea00b1be541b3969dc",
+    "a--context.png": "631162dc041b11c5eb62c02604850b59fe27e99f0e4d99490bbe1a733d9c96a6",
+    "a--branch.png": "5361f46c42022762446f5ccf3442aac527308a797f28e9a0318c8c1e285b874e",
+    "a--side.png": "b0c2b7b04635cb815b58d8be7ed1f5db44f16ac418b4070cfa5aa34b08c97dca",
+    "a--back.png": "de3505cee81dc96f36a86d0795c84a37e942bd4a6e8110195711a342869beea3",
+    "a--fork.png": "82481370d0b33447a479d728815016b65e9e728ba79addba4957de2654b799fd",
+    "a--base.png": "3586c8762767cec28bdb286bf92ff0e0e386931495d44bbc9fe04b1a73a190df",
+    "actual--shadow.png": "06d442f083328dd65cdba307f8262fa211d6459773da1036c8e1768e6d650e77",
+    "actual--full.png": "21d52ce245fee67ee9149174762dee0dbdd3070fd725801e7d16540def361acc",
+    "actual--context.png": "10d2c82a73b8e5c5c9450c8f06c62554be839c6c68252db33853f472b4fe595d",
+    "actual--branch.png": "30d61088ba6701a67e5dcbc9c3db69aeca707d518cc7b994c6801a39f498ded4",
+    "actual--side.png": "f702e53cff87c8834266d797f2e6b12b42c9ec8677d512743c369d2e5078a775",
+    "actual--back.png": "6052567a8735b26ba0c99a252445aa7a18dec2bb1bbd779cc713f17965e891ad",
+    "actual--fork.png": "4e71959b04a13c086a3b8db74c63e6fb0b98c843003639885a0169ee1b4fd402",
+    "actual--base.png": "f106951d35dfa741c04b28535f4877e68428249b299e9f804e4fbbdf02c8da4c"
+  },
+  "sources": {
+    "scripts/review_bark.py": "978247c620a8ad0574b4720873af4b5af2308b537ef910dc67ffc1020054347d",
+    "src/treegen/bark_study.py": "c1a275b0308a82f7391ea85d00e34fd998c7951469dcb251366466551f1cc504",
+    "blender/generate_bark_study.py": "53bf263ab83315872ec1aa84317da975c984042daedbab741a85593788d8d395",
+    "godot/review_painted_pine.gd": "bed67a6165a424d698c6f74be08aa2d631294e22da9fd6da4916ff67bb746439",
+    "godot/verify_oak.gd": "6cc07d2c3fdd2df934f9c3b6b69263ec710eef528a96c9f98eef687050ba49a0"
+  }
+}

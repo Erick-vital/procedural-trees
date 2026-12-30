@@ -5,7 +5,9 @@ import json
 from pathlib import Path
 from .contracts import ROOT
 from .blueprints import canonical_hash
-from .oak_centenarian_resources import validate_resources
+from .oak_centenarian_resources import validate_resources  # API histórica
+from . import oak_fullness, oak_tones
+from .oak_bark import validate_recipe, wood_meshes, check_pigment
 
 def canopy_module(blueprint):
     version=blueprint['components']['distribution'].split('@')[1]
@@ -23,7 +25,7 @@ def canopy_module(blueprint):
 
 
 def check_parameters(parameters,blueprint):
-    validate_resources(blueprint['resources'])
+    validate_recipe(blueprint)
     module=canopy_module(blueprint)
     module.validate_canopy({'version':module.VERSION,'preset':parameters['base']['preset'],'seed':0,'layout_seed':0,'paint_seed':0,**parameters['canopy']})
     limits=blueprint['limits']
@@ -63,17 +65,18 @@ def prepare(resolved):
     from .oak_crown_contract import load_growth_preset
     from .oak_growth_v5 import generate
     from .oak_foliage_cards import prepare_templates
-    from .oak_growth_mesh import tube
     frozen=dict(resolved)
     if frozen.pop('resolved_sha256')!=canonical_hash(frozen):raise ValueError('Resolución centenario alterada')
-    templates=validate_resources(resolved['resources'])['templates']
+    templates=validate_recipe(resolved['blueprint_definition'])['templates']
     prepared=prepare_templates(templates,Image.open(ROOT/resolved['resources']['foliage']['path']).convert('RGBA'))
     spec=resolved['canopy_spec'];preset=ROOT/spec['preset']
     reserve=237 if resolved['blueprint_definition']['components']['base']=='oak-growth-centenarian@0.7.0' else 0
     structure=generate(load_growth_preset(preset),spec['seed'],reserve=reserve)
     result=canopy_module(resolved['blueprint_definition']).build(structure,spec,templates,prepared=prepared)
+    oak_fullness.apply(result, resolved, prepared)
+    oak_tones.apply(result, resolved)
     return {'version':'oak-centenarian-prepared-1.0','resolved_sha256':resolved['resolved_sha256'],
-            'wood':[tube(b) for b in result['wood']],'foliage':result['foliage'],'groups':result['groups'],
+            'wood':wood_meshes(result, resolved),'foliage':result['foliage'],'groups':result['groups'],
             'structure':result['structure'],'ledger':result['ledger'],'masses_by_primary':result['masses_by_primary'],
             'diagnostics':result['diagnostics'],'growth_preset_sha256':hashlib.sha256(preset.read_bytes()).hexdigest()}
 
@@ -87,9 +90,10 @@ def inspect_export(directory,manifest,resolved):
     if canonical_hash(data)!=manifest['prepared_geometry_sha256'] or data['resolved_sha256']!=resolved['resolved_sha256']:
         raise ValueError('Preparación centenario alterada')
     if data['growth_preset_sha256']!=hashlib.sha256((ROOT/resolved['canopy_spec']['preset']).read_bytes()).hexdigest():raise ValueError('Preset centenario alterado')
-    validate_resources(resolved['resources'])
+    validate_recipe(resolved['blueprint_definition'])
     report=validate_glb(directory/'tree.glb',resolved['base_spec'],triangle_limit=6999,height_materials={'Painted_Bark'})
-    doc,rows,_,images=channels(directory/'tree.glb')
+    doc,rows,_,images=channels(directory/'tree.glb', foliage=data['foliage'] if resolved['blueprint_version'] in oak_tones.VERSIONS else None)
+    check_pigment(doc, resolved)
     validate_wood_faces(rows['Painted_Bark'],[(m,0,m['uv']) for m in data['wood']])
     validate_wood_faces(rows['Painted_Foliage'],[(m,1,m['uv']) for m in data['foliage']])
     contacts=audit_contacts(directory/'tree.glb',data['groups'],Image.open(ROOT/resolved['resources']['foliage']['path']).convert('RGBA'))

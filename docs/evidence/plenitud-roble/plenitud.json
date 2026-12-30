@@ -1,0 +1,228 @@
+{
+  "trees": {
+    "joven": {
+      "instance": {
+        "schema_version": "1.8",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "3.18.0",
+        "profile": "joven",
+        "seeds": {
+          "base": 3100,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "sha256": "25af2d96b89458038db0b107b11420ff9fa272f063d11c15d931c1ab56d1b387",
+      "reference": "f6f6b46b20c79783ba7feab702f00e5cd3f8f2b3c5c993100192421f62604a63",
+      "triangles": {
+        "Painted_Bark": 3378,
+        "Painted_Foliage": 1584
+      },
+      "fullness": {
+        "adjusted": 264,
+        "groups": 264,
+        "mean_scale": 1.1388701919841926,
+        "max_scale": 1.18
+      },
+      "checks": {
+        "triangles": true,
+        "two-materials": true,
+        "textures": true,
+        "groups": true,
+        "contacts": true,
+        "joins": true,
+        "wood-faces-and-uv": true,
+        "foliage-faces-and-uv": true,
+        "Painted_Bark-settings": true,
+        "Painted_Foliage-settings": true
+      },
+      "views": {
+        "frente": {
+          "area_px": 192038,
+          "before": 0.0846134619189952,
+          "after": 0.0570616232204043
+        },
+        "lateral": {
+          "area_px": 207018,
+          "before": 0.15352288206822595,
+          "after": 0.11052179037571612
+        },
+        "arriba": {
+          "area_px": 224583,
+          "before": 0.16235868253607796,
+          "after": 0.10036378532658305
+        },
+        "oblicua": {
+          "area_px": 142843,
+          "before": 0.0857794921697248,
+          "after": 0.04434939058966838
+        }
+      }
+    },
+    "maduro": {
+      "instance": {
+        "schema_version": "1.7",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "3.19.0",
+        "profile": "hibrido",
+        "seeds": {
+          "base": 3100,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "sha256": "97734836c2a039b1f4acc7cb579d26fb2bae0117962c7edec8786b1aa1bb1af7",
+      "reference": "33d9dbeb9847f4e3c1516a5a519e23236a3b2d6bbbafae3a1200f4ef911b921f",
+      "triangles": {
+        "Painted_Bark": 4623,
+        "Painted_Foliage": 1536
+      },
+      "fullness": {
+        "adjusted": 214,
+        "groups": 216,
+        "mean_scale": 1.3583567993603638,
+        "max_scale": 1.4327272727272726
+      },
+      "checks": {
+        "triangles": true,
+        "two-materials": true,
+        "textures": true,
+        "alpha": true,
+        "double-sided": true,
+        "groups": true,
+        "central-groups": true,
+        "contacts": true,
+        "fan-contacts": true,
+        "lower-core": true
+      },
+      "views": {
+        "frente": {
+          "area_px": 175354,
+          "before": 0.20201991400253203,
+          "after": 0.12539206405328648
+        },
+        "lateral": {
+          "area_px": 159351,
+          "before": 0.16318065151771874,
+          "after": 0.10492560448318491
+        },
+        "arriba": {
+          "area_px": 239918,
+          "before": 0.2883026700789436,
+          "after": 0.1860844121741595
+        },
+        "oblicua": {
+          "area_px": 149261,
+          "before": 0.1443846684666457,
+          "after": 0.07171330756192174
+        }
+      }
+    },
+    "centenario": {
+      "instance": {
+        "schema_version": "1.9",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "3.20.0",
+        "profile": "centenario",
+        "seeds": {
+          "base": 3100,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "sha256": "14b2fc8920c8daf8b71f6a7c04aef13ddeb22c2ef6e57f7d775bd03ecc6d44ef",
+      "reference": "4c499c30e9682850c5b4feeb89f78d1f2d0fcb70dd6f32eea4334ad0325d3d28",
+      "triangles": {
+        "Painted_Bark": 4984,
+        "Painted_Foliage": 1584
+      },
+      "fullness": {
+        "adjusted": 264,
+        "groups": 264,
+        "mean_scale": 1.5116370006202462,
+        "max_scale": 1.635
+      },
+      "checks": {
+        "triangles": true,
+        "two-materials": true,
+        "textures": true,
+        "groups": true,
+        "contacts": true,
+        "joins": true,
+        "wood-faces-and-uv": true,
+        "foliage-faces-and-uv": true,
+        "Painted_Bark-settings": true,
+        "Painted_Foliage-settings": true
+      },
+      "views": {
+        "frente": {
+          "area_px": 158942,
+          "before": 0.26813554629990816,
+          "after": 0.11455121994186558
+        },
+        "lateral": {
+          "area_px": 139538,
+          "before": 0.22141638836732647,
+          "after": 0.10627212658917284
+        },
+        "arriba": {
+          "area_px": 224218,
+          "before": 0.3982240498086683,
+          "after": 0.21860421554023315
+        },
+        "oblicua": {
+          "area_px": 130102,
+          "before": 0.20674547662603188,
+          "after": 0.0655331970300226
+        }
+      }
+    }
+  },
+  "godot": {
+    "build": "official",
+    "hash": "ed1daf0bf001b61586d9930840f2f1394092c079",
+    "hex": 263938,
+    "major": 4,
+    "minor": 7,
+    "patch": 2,
+    "status": "stable",
+    "string": "4.7.2-stable (official)",
+    "timestamp": 0
+  },
+  "renderer": "gl_compatibility",
+  "captures": {
+    "centenario--arriba.png": "68efa8a2cfc9bc2a8cda26a377f0b7fc08bb6bbab207ce7957815b92ecb11c8d",
+    "centenario--frente.png": "38a0ec30cdc3eab048d371432b7aa9ecd728117809246f9a2c83b4e0d58b6fb9",
+    "centenario--lateral.png": "dcc5d615bf72e45b503b8cb54943ba9bab7c19d368a8738fec770328df29a2ef",
+    "centenario--oblicua.png": "0de77584965833334cfd97bd582e7ac29153849e87a4108a8c53f25a6e631854",
+    "centenario--sombra.png": "6b8206e6ac9eccd7c9d4fd3908b0b8f679064777a4739f67ed7c9ca8115b93ba",
+    "centenario-antes--arriba.png": "b6c2ae077bb13b10d7a78607a15a2fb39d83e39dbf8ca59367e3e2463e8908f9",
+    "centenario-antes--frente.png": "0071a38622f895bfa388e8d76f04090c8ec7288ef7a03d81885ec86da582674f",
+    "centenario-antes--lateral.png": "9bb24355af5350a9718cbd36d171e80fc5ce5fc4e9984dd84a7b5d0cb22dbf93",
+    "centenario-antes--oblicua.png": "8b058d906bec6232148783539035a22cdd85bf3d6ac4418426bd9dc44d45380a",
+    "centenario-antes--sombra.png": "4d0cd082d34af6eb518c556711ca17d580b0dfd9eb3a1d8615058a62a9626ef1",
+    "joven--arriba.png": "63087fcae086a5e89ab506ec7ee192c7fefffd07a28fbd4cc264dc1b16807c3d",
+    "joven--frente.png": "c4fae7dfd91d18522dbdb7051a662446315bd341bd106144f433e306255eee34",
+    "joven--lateral.png": "b02e1f571b764e3686907f787a338b8d2acc561f6738e8274606c2a42d7e14bb",
+    "joven--oblicua.png": "3238e4d45b9e56fea2165c2080011a0ea322619857e134a75acb915d51e9d174",
+    "joven--sombra.png": "79b5acea405710d41228b9a1a2900d5c1f2b96a0b99ebb4cba5b44a3d583933a",
+    "joven-antes--arriba.png": "1b504536f96441f5bf33ec1cba334051fe8100db445ac59405b0c68b5e33851c",
+    "joven-antes--frente.png": "81551ccfeddca86a8f0f5f312d08df2454c81279608a62394e75ea08354e157c",
+    "joven-antes--lateral.png": "ac6d9bb0d092ecf3eeb3f5d602fec9fc5fd131f700365e280470e7299722ac8b",
+    "joven-antes--oblicua.png": "480b6226737a8246c339d427ba21ab09f24bc336e1ab1a8be60a63dc36d3079e",
+    "joven-antes--sombra.png": "a9fc6fa68f9ba509fb6c4f1f5b3e4042ddb3ea05f92fbaa0ab4d6103c144b5bc",
+    "maduro--arriba.png": "55acbac893fb427402ca45a764aa57768bebbc01717021bffd983942f6a016f2",
+    "maduro--frente.png": "adaa611569e2860039aa2170684e89fb401cbbcc77765aaba19a8197f2d2e351",
+    "maduro--lateral.png": "430fef141d7e3d576e627ac6995a1cf4da7aaae3e1298693a913b114f0aa5008",
+    "maduro--oblicua.png": "22516d6cfede71549f849f31a655ce24ef6bade758462800d82bd5be991866da",
+    "maduro--sombra.png": "9d35fadaa20cde053b8d8a82acd894bcdc98508f1c171f44b7aba103fba647f1",
+    "maduro-antes--arriba.png": "723b8291aaa8b6ec605d8e8c6108fa76f6e074cd5a986b475f5d5d27d1035991",
+    "maduro-antes--frente.png": "e490ec5f097c2caff1bdd86fd911b5973547c8ecd506e7923d3b5e015f5d6168",
+    "maduro-antes--lateral.png": "21445b178a6c5a1685e830e067b4242a87374970f22902bda04c45e6ebfca634",
+    "maduro-antes--oblicua.png": "28b12428ec2c222107a4a195b4a72a139973b1f5ad853395ea1d24aabd4c4a23",
+    "maduro-antes--sombra.png": "5fe9825001d244ee0730d687b9ae77b519200fb837cc6878286bb42bfadbcf3b"
+  }
+}

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corteza de roble · Estudio 01</title>
+<style>
+body{margin:0 auto;padding:3vw;max-width:1530px;background:#f7f5ef;color:#343b2b;font:16px system-ui}
+h1{font:normal clamp(28px,4vw,48px) Georgia;margin:0 0 8px}
+p{line-height:1.5;margin:0 0 18px} button,select{font:inherit;background:transparent;border:1px solid #888e78;color:inherit;border-radius:5px;padding:8px 12px;cursor:pointer}
+nav{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:18px}
+button[aria-pressed=true]{background:#384b30;color:white}
+section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+figure{margin:0} img{width:100%;display:block;margin-top:12px;border-radius:4px}
+footer{margin:20px 0;color:#565d4b}
+</style>
+<h1>Corteza de roble</h1>
+<p>Misma rama, cámara y luz en las dos vistas. Pulsa una imagen para abrir la captura original.</p>
+<nav id="views"></nav>
+<section>
+<figure><select aria-label="Pintura izquierda"></select><a target="_blank"><img alt="Muestra izquierda"></a></figure>
+<figure><select aria-label="Pintura derecha"></select><a target="_blank"><img alt="Muestra derecha"></a></figure>
+</section>
+<footer>Roble híbrido 3100 · Muestra de dos brazos · Godot 4.7.2 · Pintura pendiente de aprobación</footer>
+<script>
+const views={fork:"Horquilla",base:"Base",branch:"Rama",context:"Tronco",side:"Perfil",back:"Reverso",full:"Conjunto",shadow:"Sombra"}
+const paints={actual:"Referencia",a:"A · Veta suave",b:"B · Surcos",c:"C · Liquen"}
+let view="fork"
+function refresh(){
+ for(const b of document.querySelectorAll("button")) b.setAttribute("aria-pressed",String(b.value===view))
+ for(const f of document.querySelectorAll("figure")){
+  const source="captures/"+f.querySelector("select").value+"--"+view+".png"
+  f.querySelector("a").href=source
+  f.querySelector("img").src=source
+ }
+}
+for(const [id,label] of Object.entries(views)){
+ const b=document.createElement("button")
+ b.value=id
+ b.textContent=label
+ b.onclick=()=>{view=id; refresh()}
+ document.getElementById("views").append(b)
+}
+document.querySelectorAll("select").forEach((s,i)=>{
+ for(const [id,label] of Object.entries(paints)) s.add(new Option(label,id))
+ s.value=i?"c":"b"
+ s.onchange=refresh
+})
+refresh()
+</script>
+</html>

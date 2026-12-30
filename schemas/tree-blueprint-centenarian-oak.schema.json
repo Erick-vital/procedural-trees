@@ -299,7 +299,7 @@
           ],
           "properties": {
             "path": {
-              "const": "assets/roble-pintado/v0.2.0/bark.png"
+              "enum": ["assets/roble-pintado/v0.2.0/bark.png", "assets/corteza-roble/v0.1.0/c.png"]
             },
             "sha256": {
               "type": "string",

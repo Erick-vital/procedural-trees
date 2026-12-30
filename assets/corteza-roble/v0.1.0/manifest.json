@@ -1,0 +1,20 @@
+{
+  "version": "oak-bark-study-0.1.0",
+  "date": "2026-12-29",
+  "status": "sample-approved",
+  "source": "image_gen.imagegen",
+  "size": [
+    1254,
+    1254
+  ],
+  "sha256": {
+    "a.png": "60d9c77686f266134dbadd593d4d49b7ed8365c23fcc53fe103526b400517b64",
+    "b.png": "808ae449fd8741d9d6accdaba248d83f11987560392be41a0cd421459ae75718",
+    "c.png": "b90bff2448f7b87d721de10b800eb2ac990e4f1f8cbb87090700aaf25aff0c7a"
+  },
+  "selection": {
+    "joven": "b",
+    "maduro": "b",
+    "centenario": "c"
+  }
+}

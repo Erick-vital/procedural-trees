@@ -2,6 +2,40 @@
 Última actualización: 2026-12-29.
 ## Situación actual
 
+[Color de las copas](docs/evidence/tonos-roble/informe.md). Robles 3.21.0–3.23.0
+en `presets/blueprints/tonos/` con pigmento por vértice y geometría de plenitud.
+56 pruebas dirigidas y 36 capturas Godot. [Comparador en el Toshiba](artifacts/produccion/tonos-01/index.html).
+Reimportar con `godot/oak_bark_import.gd` para reproducir el realce de puntas.
+
+[Copas más frondosas](docs/evidence/plenitud-roble/informe.md). Variantes
+3.18.0–3.20.0 en `presets/blueprints/plenitud/`. Menos fondo visible en las 12
+vistas medidas de los tres controles. Se conservan madera, anclajes, pinturas
+y triángulos. 53 pruebas dirigidas y 30 capturas Godot. [Comparador del Toshiba](artifacts/produccion/plenitud-01/index.html).
+
+[Raíces superficiales](docs/evidence/raices-roble/informe.md). Joven 3.15.0,
+maduro híbrido 3.16.0 y centenario 3.17.0 en `presets/blueprints/raices/`.
+Con 3100/17/2718 se verificaron 3, 5 y 6 raíces destacadas, 4962, 6159 y
+6568 triángulos, dos materiales y contacto sobre suelo plano. Se conservan
+las uniones y el follaje. Con presupuesto insuficiente se reduce la resolución
+o se mantiene la base anterior. Pasaron 50 pruebas dirigidas y la revisión
+técnica de 42 capturas Godot. [Comparador local](artifacts/produccion/raices-01/index.html)
+en el Toshiba. Sin aprobación artística de los árboles completos.
+
+[Uniones de roble](docs/evidence/uniones-roble/informe.md). Variantes
+3.12.0–3.14.0 en `presets/blueprints/uniones/` con ensanchamiento y sombreado
+en 19 ramas principales de los tres controles. 4656, 5869 y 6294 triángulos.
+Follaje exportado idéntico a las referencias de corteza B/B/C. Pasaron
+47 pruebas dirigidas y la revisión técnica de 36 capturas Godot. Modelos en
+`artifacts/produccion/uniones-01/` del Toshiba.
+
+[Corteza pintada de roble](docs/evidence/corteza-roble/informe.md). El usuario
+aprobó B para joven y maduro y C para centenario sobre la muestra de rama.
+Recetas nuevas 3.9.0, 3.10.0 y 3.11.0 con instancias en `presets/blueprints/corteza/`.
+44 pruebas dirigidas superadas. Control 3100/17/2718 con 4536, 5725 y 6102 triángulos, dos materiales y 12
+capturas Godot. Usar `godot/oak_bark_import.gd` para activar el pigmento.
+Árboles y proyecto en `artifacts/produccion/corteza-02/` del Toshiba.
+Comparativa inicial de ramas en `artifacts/produccion/corteza-01/index.html`.
+
 Fase activa de [consolidación](plans/consolidacion.md). El maduro experimental
 3.8.0 incorpora colonización espacial y silueta ajustable. El perfil híbrido
 protege las primarias. [Comparativa, controles y reproducción](docs/evidence/colonizacion/informe.md).
@@ -106,7 +140,10 @@ la familia ensayada**, como alternativa explícita a Q3.
 - Limpieza autorizada 2026-11-04: ~15,17 GiB recuperados; entregas y referencias conservadas; registros extensos locales en artifacts. [Inventario y alcance](docs/evidence/mantenimiento/limpieza-20261104/informe.md).
 ## Siguiente paso y pendientes
 
-Comparar primero las siluetas 3.6.0 y 3.8.0. Revisar con el usuario los ocho robles de control y las cuatro matas ajustadas
+Revisar con el usuario el color, las copas, raíces y uniones. Persisten huecos cenitales,
+cambios de dirección en la veta y algunas aristas bajo las ramas.
+
+Comparar las siluetas 3.6.0 y 3.8.0. Revisar con el usuario los ocho robles de control y las cuatro matas ajustadas
 antes de cambiar referencias o ampliar el catálogo. Valorar huecos y simetría
 desde arriba, sombras, anchura de hoja y repetición del pasto. Sin aceptación
 artística nueva, especies adicionales ni nuevas mediciones de rendimiento.

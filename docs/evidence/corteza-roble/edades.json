@@ -1,0 +1,129 @@
+{
+  "trees": {
+    "joven": {
+      "instance": {
+        "schema_version": "1.8",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "3.9.0",
+        "profile": "joven",
+        "seeds": {
+          "base": 3100,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "bark": "B",
+      "sha256": "1598466b9bd1caa8847c1d45acf14b3b0ab5f5a73b176db21452286039c32604",
+      "triangles": {
+        "Painted_Bark": 2952,
+        "Painted_Foliage": 1584
+      },
+      "checks": {
+        "triangles": true,
+        "two-materials": true,
+        "textures": true,
+        "groups": true,
+        "contacts": true,
+        "joins": true,
+        "wood-faces-and-uv": true,
+        "foliage-faces-and-uv": true,
+        "Painted_Bark-settings": true,
+        "Painted_Foliage-settings": true
+      },
+      "contact_error_m": 2.546157758805591e-07
+    },
+    "maduro": {
+      "instance": {
+        "schema_version": "1.7",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "3.10.0",
+        "profile": "hibrido",
+        "seeds": {
+          "base": 3100,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "bark": "B",
+      "sha256": "764978acffa6acbb7c0acb1a035ae64b9ac9b80e92bda8b07b8d7e00b1c04911",
+      "triangles": {
+        "Painted_Bark": 4189,
+        "Painted_Foliage": 1536
+      },
+      "checks": {
+        "triangles": true,
+        "two-materials": true,
+        "textures": true,
+        "alpha": true,
+        "double-sided": true,
+        "groups": true,
+        "central-groups": true,
+        "contacts": true,
+        "fan-contacts": true,
+        "lower-core": true
+      },
+      "contact_error_m": 5.676943663249949e-07
+    },
+    "centenario": {
+      "instance": {
+        "schema_version": "1.9",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "3.11.0",
+        "profile": "centenario",
+        "seeds": {
+          "base": 3100,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "bark": "C",
+      "sha256": "668e7b923653ee6d26ea77b6e6199949bec0fe943006bb9bbc60656fc166f709",
+      "triangles": {
+        "Painted_Bark": 4518,
+        "Painted_Foliage": 1584
+      },
+      "checks": {
+        "triangles": true,
+        "two-materials": true,
+        "textures": true,
+        "groups": true,
+        "contacts": true,
+        "joins": true,
+        "wood-faces-and-uv": true,
+        "foliage-faces-and-uv": true,
+        "Painted_Bark-settings": true,
+        "Painted_Foliage-settings": true
+      },
+      "contact_error_m": 6.69737166559919e-07
+    }
+  },
+  "godot": {
+    "build": "official",
+    "hash": "ed1daf0bf001b61586d9930840f2f1394092c079",
+    "hex": 263938,
+    "major": 4,
+    "minor": 7,
+    "patch": 2,
+    "status": "stable",
+    "string": "4.7.2-stable (official)",
+    "timestamp": 0
+  },
+  "renderer": "gl_compatibility",
+  "captures": {
+    "centenario--base.png": "01454b61dd84c17e62b94e9474203f623b7d6b24d6cae220c24b1e5959721ac4",
+    "centenario--fork.png": "b7b421188a621c4ff3e2c61d3629fb00313585c04b9fc02db773850251f5a85e",
+    "centenario--full.png": "0381567d0ffb2b02e614ef4a2adbbe48025111bf838e674471b01171173b5258",
+    "centenario--shadow.png": "aad2b19d74a538db45856d65e609fdece43797768497b1ae8662dc189276ec29",
+    "joven--base.png": "284adfc208c6b7047ebec56899b14d2844a4faa644ab426c499bb3fd445b47a7",
+    "joven--fork.png": "042ec8cc7d3321df994db6d6f1773991ba7bf352a19699a128e3b8d70f5b5133",
+    "joven--full.png": "d7c32b97c94f6020a298c6d62babd460bdb5f7f8b092a7e48170ad232429200a",
+    "joven--shadow.png": "e7a50def2b053ba05600bbbccab14583d9b1811f36d01975911257418b8a3424",
+    "maduro--base.png": "fefb2c3607b96259bb801ddf58c4bf889dac6a8f45a3b17fa44f5f35859744b8",
+    "maduro--fork.png": "7c17d8576d42df48c996e1ae6298570ee55f6e3128b89a99738eb0f2de626ad9",
+    "maduro--full.png": "7657b8613efbbe4207641b4ab538f1bf27fcbf32ae596c9b265da84744fc806f",
+    "maduro--shadow.png": "2bb41743bc4731a6554f70714242ab5cca3a5ecb96847ef7ffa8293227a245ca"
+  }
+}

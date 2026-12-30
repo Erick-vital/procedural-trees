@@ -5,11 +5,13 @@ import json
 from pathlib import Path
 from .contracts import ROOT
 from .blueprints import canonical_hash
-from .oak_crossed_production import validate_resources,PATHS
+from .oak_crossed_production import PATHS
+from . import oak_fullness, oak_tones
+from .oak_bark import validate_recipe, wood_meshes, check_pigment
 
 
 def check_parameters(parameters,blueprint):
-    validate_resources(blueprint['resources'])
+    validate_recipe(blueprint)
     parts=blueprint['components']
     guided = parts['base'] == 'oak-growth-central@0.3.0'
     controls = set(parameters['base']) - {'height_m', 'preset'}
@@ -62,10 +64,9 @@ def prepare(resolved):
     from .oak_foliage_central import build
     from .oak_foliage_cards import prepare_templates
     from .oak_foliage_top import prepare_opaque_samples
-    from .oak_growth_mesh import tube
     frozen=dict(resolved)
     if frozen.pop('resolved_sha256')!=canonical_hash(frozen):raise ValueError('Resolución central alterada')
-    templates=validate_resources(resolved['resources'])['templates']
+    templates=validate_recipe(resolved['blueprint_definition'])['templates']
     image=Image.open(ROOT/PATHS['foliage']).convert('RGBA')
     prepared=prepare_opaque_samples(prepare_templates(templates,image),image)
     spec=resolved['canopy_spec'];reserve=600 if resolved['blueprint_definition']['components']['base']!='oak-growth-central@0.1.0' else 0
@@ -75,10 +76,12 @@ def prepare(resolved):
         from .oak_colonization import colonize
         colonize(structure, {k:v for k,v in base.items() if k not in ('height_m','preset')})
     result=build(structure,spec,templates,prepared=prepared)
+    oak_fullness.apply(result, resolved, prepared)
+    oak_tones.apply(result, resolved)
     if result['ledger']['tree_projected_triangles']>resolved['limits']['triangles']:
         raise ValueError('Presupuesto central excedido antes de Blender')
     return {'version':'oak-central-prepared-1.0','resolved_sha256':resolved['resolved_sha256'],
-            'wood':[tube(b) for b in result['wood']], 'foliage':result['foliage'],
+            'wood':wood_meshes(result, resolved), 'foliage':result['foliage'],
             'structure':result['structure'],'groups':result['groups'],'gap_fans':result['gap_fans'],
             'ledger':result['ledger'],'central_protection':result['central_protection'],
             'central_changes':result['central_changes'],'central_extension':result['central_extension']}
@@ -95,9 +98,13 @@ def inspect_export(directory,manifest,resolved):
     data=json.loads((directory/'prepared-canopy.json').read_text())
     if canonical_hash(data)!=manifest['prepared_geometry_sha256'] or data['resolved_sha256']!=resolved['resolved_sha256']:
         raise ValueError('Geometría preparada alterada o de otro blueprint')
-    validate_resources(resolved['resources'])
+    validate_recipe(resolved['blueprint_definition'])
     report=validate_glb(directory/'tree.glb',resolved['base_spec'],triangle_limit=6999,height_materials={'Painted_Bark'})
-    doc,rows,_,images=channels(directory/'tree.glb')
+    doc,rows,_,images=channels(directory/'tree.glb', foliage=data['foliage'] if resolved['blueprint_version'] in oak_tones.VERSIONS else None)
+    check_pigment(doc, resolved)
+    if 'colors' in data['wood'][0]:
+        from .oak_crossed_evaluation import validate_wood_faces
+        validate_wood_faces(rows['Painted_Bark'],[(m,0,m['uv']) for m in data['wood']])
     image=Image.open(ROOT/PATHS['foliage']).convert('RGBA')
     contacts=audit_contacts(directory/'tree.glb',data['groups'],image)
     fans=audit_fans(directory/'tree.glb',data['gap_fans'],image)

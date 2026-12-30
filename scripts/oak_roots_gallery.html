@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raíces del roble · Comparación en Godot</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;max-width:1220px;padding:clamp(12px,3vw,44px);background:#f6f4ec;color:#283529;font:16px system-ui}
+main{display:grid;grid-template-columns:minmax(250px,1fr) minmax(0,2fr);gap:3vw}
+h1{font:normal clamp(32px,4vw,50px)/1.04 Georgia;margin:0 0 20px}
+p{line-height:1.5}nav{display:flex;gap:6px;flex-wrap:wrap}
+button{font:inherit;font-size:15px;color:inherit;background:none;border:1px solid #90937f;border-radius:6px;padding:8px 10px;cursor:pointer}
+button[aria-pressed=true]{background:#364c38;color:white;border-color:#364c38}
+figure{position:relative;aspect-ratio:1;margin:0;overflow:hidden;background:#e7e4db;border-radius:8px;--cut:50%}
+img{width:100%;position:absolute;inset:0}#old{clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
+figure:after{content:"";position:absolute;left:var(--cut);height:100%;border-left:2px solid white;pointer-events:none}
+span{position:absolute;top:12px;padding:6px 10px;background:#242f24df;color:white;border-radius:5px;font-size:14px}
+#range{width:100%;accent-color:#364c38;cursor:ew-resize;margin:14px 0}
+footer{font-size:14px;line-height:1.6;color:#525b50}
+a{color:inherit}
+@media(max-width:760px){main{grid-template-columns:1fr}h1{margin:0}p{margin:10px 0}}
+</style>
+<main>
+<section>
+<h1>Raíces del roble</h1>
+<nav aria-label="Edad" id="ages"></nav>
+<p id="info"></p>
+<nav aria-label="Cámara" id="views"></nav>
+<p>Mueve el deslizador para comparar el mismo árbol con la misma luz y cámara.</p>
+<footer>Godot 4.7.2 · Semillas 3100 / 17 / 2718<br>
+<a id="a" target="_blank">Ver original</a> · <a id="b" target="_blank">Ver con raíces</a></footer>
+</section>
+<section>
+<figure><img id="new" alt="Con raíces"><img id="old" alt="Antes"><span style="left:12px">Antes</span><span style="right:12px">Con raíces</span></figure>
+<input type="range" value="50" id="range" aria-label="Proporción de la imagen anterior">
+</section>
+</main>
+<script>
+const get=id=>document.getElementById(id)
+const selection={ages:'centenario',views:'ground'}
+const details={joven:[3,4962],maduro:[5,6159],centenario:[6,6568]}
+function refresh(){
+ const age=selection.ages
+ const [roots,triangles]=details[age]
+ const metric=details[age][2]?.[selection.views]
+ get('info').textContent=(metric ? 'Fondo visible '+metric+' · ' : roots ? roots+' raíces principales · ' : '')+triangles+' triángulos'
+ for(const nav of document.querySelectorAll('nav')){
+  for(const button of nav.children) button.setAttribute('aria-pressed',String(button.value===selection[nav.id]))
+ }
+ for(const [key,link,suffix] of [['old','a','-antes'],['new','b','']]){
+  const src='captures/'+age+suffix+'--'+selection.views+'.png'
+  get(key).src=src
+  get(link).href=src
+ }
+}
+function buttons(group,labels){
+ for(const [key,label] of Object.entries(labels)){
+  const button=document.createElement('button')
+  button.textContent=label
+  button.value=key
+  button.onclick=()=>{selection[group]=key;refresh()}
+  get(group).append(button)
+ }
+}
+buttons('ages',{joven:'Joven',maduro:'Maduro',centenario:'Centenario'})
+buttons('views',{ground:'Frente',above:'Oblicua',side:'Perfil',base:'Tronco',fork:'Horquilla',full:'Conjunto',shadow:'Sombra'})
+get('range').oninput=e=>document.querySelector('figure').style.setProperty('--cut',e.target.value+'%')
+refresh()
+</script>
+</html>

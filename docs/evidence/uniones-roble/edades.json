@@ -1,0 +1,184 @@
+{
+  "trees": {
+    "joven": {
+      "instance": {
+        "schema_version": "1.8",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "3.12.0",
+        "profile": "joven",
+        "seeds": {
+          "base": 3100,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "bark": "B",
+      "sha256": "8ae177c6085462d39bc7b4ea82341dc73000fffb47174b0b26bd9c95e15a5f2d",
+      "triangles": {
+        "Painted_Bark": 3072,
+        "Painted_Foliage": 1584
+      },
+      "checks": {
+        "triangles": true,
+        "two-materials": true,
+        "textures": true,
+        "groups": true,
+        "contacts": true,
+        "joins": true,
+        "wood-faces-and-uv": true,
+        "foliage-faces-and-uv": true,
+        "Painted_Bark-settings": true,
+        "Painted_Foliage-settings": true
+      },
+      "contact_error_m": 2.546157758805591e-07,
+      "reference": "1598466b9bd1caa8847c1d45acf14b3b0ab5f5a73b176db21452286039c32604",
+      "added": 120,
+      "branches": [
+        "p:0",
+        "p:1",
+        "p:2",
+        "p:3",
+        "p:4"
+      ]
+    },
+    "maduro": {
+      "instance": {
+        "schema_version": "1.7",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "3.13.0",
+        "profile": "hibrido",
+        "seeds": {
+          "base": 3100,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "bark": "B",
+      "sha256": "05b67b3de038ec419202d8fcdc2cca6c71ef7484c5e22e5922ae88ff3e4ee0e4",
+      "triangles": {
+        "Painted_Bark": 4333,
+        "Painted_Foliage": 1536
+      },
+      "checks": {
+        "triangles": true,
+        "two-materials": true,
+        "textures": true,
+        "alpha": true,
+        "double-sided": true,
+        "groups": true,
+        "central-groups": true,
+        "contacts": true,
+        "fan-contacts": true,
+        "lower-core": true
+      },
+      "contact_error_m": 5.676943663249949e-07,
+      "reference": "764978acffa6acbb7c0acb1a035ae64b9ac9b80e92bda8b07b8d7e00b1c04911",
+      "added": 144,
+      "branches": [
+        "p:0",
+        "p:1",
+        "p:2",
+        "p:3",
+        "p:4",
+        "p:5"
+      ]
+    },
+    "centenario": {
+      "instance": {
+        "schema_version": "1.9",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "3.14.0",
+        "profile": "centenario",
+        "seeds": {
+          "base": 3100,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "bark": "C",
+      "sha256": "5b8ce4c1908e1887a81305a0bd8ed20bcf45f624657eb6e0decc8833c9e58069",
+      "triangles": {
+        "Painted_Bark": 4710,
+        "Painted_Foliage": 1584
+      },
+      "checks": {
+        "triangles": true,
+        "two-materials": true,
+        "textures": true,
+        "groups": true,
+        "contacts": true,
+        "joins": true,
+        "wood-faces-and-uv": true,
+        "foliage-faces-and-uv": true,
+        "Painted_Bark-settings": true,
+        "Painted_Foliage-settings": true
+      },
+      "contact_error_m": 6.69737166559919e-07,
+      "reference": "668e7b923653ee6d26ea77b6e6199949bec0fe943006bb9bbc60656fc166f709",
+      "added": 192,
+      "branches": [
+        "p:0",
+        "p:1",
+        "p:2",
+        "p:3",
+        "p:4",
+        "p:5",
+        "p:6",
+        "p:7"
+      ]
+    }
+  },
+  "godot": {
+    "build": "official",
+    "hash": "ed1daf0bf001b61586d9930840f2f1394092c079",
+    "hex": 263938,
+    "major": 4,
+    "minor": 7,
+    "patch": 2,
+    "status": "stable",
+    "string": "4.7.2-stable (official)",
+    "timestamp": 0
+  },
+  "renderer": "gl_compatibility",
+  "captures": {
+    "centenario--base.png": "626aa48fc01398d47840b94666436312f275de03db3c4199990cfce8b689df5d",
+    "centenario--fork.png": "0453d3b99c00a7ea6fd42c35107a1714ced2ccf95c1a70bfef9d24ba894fe4e0",
+    "centenario--full.png": "8b964ce113fdc68b744e78e0ac115b4f94410a8db9ac7a744850ce07f14b11f7",
+    "centenario--join0.png": "355438dd517734e5d1fcc3aa5f95260e9a11862a2325604a751a77b2419f3fe2",
+    "centenario--join1.png": "468f2132a082288d612fd3a313702d8b09bbf86061c26ac65b8d8d64c98b040e",
+    "centenario--shadow.png": "5e805d44950369c9b5a8a0c5d88e9406ee3348af8ddc62769d68bd1901b68fd8",
+    "centenario-antes--base.png": "01454b61dd84c17e62b94e9474203f623b7d6b24d6cae220c24b1e5959721ac4",
+    "centenario-antes--fork.png": "b7b421188a621c4ff3e2c61d3629fb00313585c04b9fc02db773850251f5a85e",
+    "centenario-antes--full.png": "0381567d0ffb2b02e614ef4a2adbbe48025111bf838e674471b01171173b5258",
+    "centenario-antes--join0.png": "c0987a4e288959fbb24dc8ddf1cc6d70b34cca756d00237239db7d45a0d5bafe",
+    "centenario-antes--join1.png": "3a338b49ad4416070059da4c099b174c10ba85b73332fe57a458376eddd12c0f",
+    "centenario-antes--shadow.png": "aad2b19d74a538db45856d65e609fdece43797768497b1ae8662dc189276ec29",
+    "joven--base.png": "284adfc208c6b7047ebec56899b14d2844a4faa644ab426c499bb3fd445b47a7",
+    "joven--fork.png": "1c55b926b1ed76dc8aae7e391081b49aa36d1e20253ce6fe0375127f04114791",
+    "joven--full.png": "0cde00badc3b78cce32502bb377201e2fef5a946da69bc9e98eb683d3fcc669c",
+    "joven--join0.png": "af9a3e1915929fbd659dce50fa17b7a0753d33b52de2397b6e36af1df46156ca",
+    "joven--join1.png": "02aa262eebab1670a2b039a5344f23c2cd9336d515b24a232ff9353f9ac451b3",
+    "joven--shadow.png": "332107af71d56528cdd45bf0aa37b3a3676686a543ed70dac182aaea50198fb4",
+    "joven-antes--base.png": "284adfc208c6b7047ebec56899b14d2844a4faa644ab426c499bb3fd445b47a7",
+    "joven-antes--fork.png": "a4557cf22673241652a7155553f7fb38198b2bdc0e977a6f23ace6ea041bb44a",
+    "joven-antes--full.png": "d8ab0c4517b4b88647bb10e8f154d89cbf86e4924a5c7fd679caac7a4536bcfa",
+    "joven-antes--join0.png": "ada5b9e2d11bd53cdd157dac26ab86dfb61733225b66d6a66311e891afb584cd",
+    "joven-antes--join1.png": "1c595dca8b004a00ad66ffe76eb091015d148cedeefb053c41022bf0ade9905a",
+    "joven-antes--shadow.png": "e7a50def2b053ba05600bbbccab14583d9b1811f36d01975911257418b8a3424",
+    "maduro--base.png": "d2acb3b3a6b10553f88ff5b417cb04a7fa5aee1789a674166295a637bf737ccf",
+    "maduro--fork.png": "fed0c9eaa32f3c20724efd73fccfcf9eaec3a1175cadf43a528a2329a05986f1",
+    "maduro--full.png": "b8a9be6fb44021434ce11c6e5c7cdffd3fabc22c18c2488c286679d6ed916d6f",
+    "maduro--join0.png": "8de3b751152232a46c0e26d99a17d79538b7306fc976427988b2e731f36c6ef1",
+    "maduro--join1.png": "c915ef5d661ce6d7146e2b9412cd6caf1fef311b65bd95fc77c274e836e6f3a2",
+    "maduro--shadow.png": "c6a8fe6338b394adb3313d7eff158fb9133a5d6568612aee8952c1b45ce3ba6c",
+    "maduro-antes--base.png": "fefb2c3607b96259bb801ddf58c4bf889dac6a8f45a3b17fa44f5f35859744b8",
+    "maduro-antes--fork.png": "7c17d8576d42df48c996e1ae6298570ee55f6e3128b89a99738eb0f2de626ad9",
+    "maduro-antes--full.png": "7657b8613efbbe4207641b4ab538f1bf27fcbf32ae596c9b265da84744fc806f",
+    "maduro-antes--join0.png": "9745d419f577f77373758ffa446620029116b09648f7cad65d3c76927b305a0a",
+    "maduro-antes--join1.png": "ebc26c84a313c4e756d87e9e40f0ebdf6202d1d6152d8abf027ba7b7c0430060",
+    "maduro-antes--shadow.png": "2bb41743bc4731a6554f70714242ab5cca3a5ecb96847ef7ffa8293227a245ca"
+  }
+}
