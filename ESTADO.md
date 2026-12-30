@@ -2,10 +2,16 @@
 Última actualización: 2026-12-30.
 ## Situación actual
 
-Fase activa de [consolidación](plans/consolidacion.md) · [Viento V1–V6](docs/evidence/viento/informe.md).
-Piloto GPU con shader 0.1.1 del maduro 3100 E/D, 6998/11 999 tris, dos materiales.
-51 pruebas del piloto y 6 de viento repetidas, 2601 tallos, 30 capturas Godot y [vídeo](artifacts/produccion/viento-02/viento.mp4).
-Visor local con `./scripts/ver-viento.sh`. Viento 0.1.1 aprobado por el usuario.
+Fase activa de [consolidación](plans/consolidacion.md). El usuario prefiere conservar las texturas actuales de madera.
+[Madera estilizada M1](docs/evidence/madera/m1/informe.md) queda como estudio sin integrar.
+Muestra de E 3100 con corteza actual, Miel, Siena y Bosque. [Galería local](artifacts/produccion/madera-02/index.html).
+Misma horquilla de 2032 tris y dos materiales. No se han cambiado los árboles completos.
+18 pruebas y 32 capturas Godot revisadas. Tres pinturas reproducibles y cuatro GLB repetidos idénticos.
+
+[LOD automático 0.1.0](docs/evidence/lod/informe.md) valorado positivamente por el usuario.
+Maduro D 3100/5/11/22, cinco niveles hasta impostor, 15/35/65/120 m. 12 GLB derivados repetidos idénticos,
+132 capturas Godot y 22 pruebas. `./scripts/ver-lod.sh` · [Vídeo](artifacts/produccion/lod-01/3100/lod.mp4).
+[Viento 0.1.1 aprobado](docs/evidence/viento/informe.md) en 3100 E/D · `./scripts/ver-viento.sh`.
 
 [Ramillas optimizadas E](docs/evidence/follaje-detalle/optimizadas/informe.md)
 4.9.0/4.10.0/4.11.0, [comparador B/E/D](artifacts/produccion/ramillas-opt-01/index.html). 12 GLB, 6998–6999 tris,
@@ -27,29 +33,18 @@ Dos materiales, mismas pinturas. Usar `godot/oak_bark_import.gd` y reimportar.
 Se conservan las [copas de plenitud](docs/evidence/plenitud-roble/informe.md)
 3.18.0–3.20.0, las recetas anteriores y sus aprobaciones.
 
-[Raíces superficiales](docs/evidence/raices-roble/informe.md). Joven 3.15.0,
-maduro híbrido 3.16.0 y centenario 3.17.0 en `presets/blueprints/raices/`.
-Con 3100/17/2718 se verificaron 3, 5 y 6 raíces destacadas, 4962, 6159 y
-6568 triángulos, dos materiales y contacto sobre suelo plano. Se conservan
-las uniones y el follaje. Con presupuesto insuficiente se reduce la resolución
-o se mantiene la base anterior. Pasaron 50 pruebas dirigidas y la revisión
-técnica de 42 capturas Godot. [Comparador local](artifacts/produccion/raices-01/index.html)
-en el Toshiba. Sin aprobación artística de los árboles completos.
+[Raíces superficiales](docs/evidence/raices-roble/informe.md). 3.15.0–3.17.0, 3/5/6 raíces
+en 3100/17/2718, 4962/6159/6568 tris. Dos materiales, contacto en plano, misma copa y uniones.
+Con presupuesto insuficiente baja la resolución o se conserva la base anterior. 50 pruebas y 42 vistas
+Godot. [Comparador](artifacts/produccion/raices-01/index.html). Árboles completos sin aprobación artística.
 
-[Uniones de roble](docs/evidence/uniones-roble/informe.md). Variantes
-3.12.0–3.14.0 en `presets/blueprints/uniones/` con ensanchamiento y sombreado
-en 19 ramas principales de los tres controles. 4656, 5869 y 6294 triángulos.
-Follaje exportado idéntico a las referencias de corteza B/B/C. Pasaron
-47 pruebas dirigidas y la revisión técnica de 36 capturas Godot. Modelos en
-`artifacts/produccion/uniones-01/` del Toshiba.
+[Uniones de roble](docs/evidence/uniones-roble/informe.md). 3.12.0–3.14.0, 19 ramas principales
+con ensanchamiento y sombreado. 4656/5869/6294 tris, follaje exacto. 47 pruebas y 36 vistas Godot.
+Modelos en `artifacts/produccion/uniones-01/` del Toshiba.
 
-[Corteza pintada de roble](docs/evidence/corteza-roble/informe.md). El usuario
-aprobó B para joven y maduro y C para centenario sobre la muestra de rama.
-Recetas nuevas 3.9.0, 3.10.0 y 3.11.0 con instancias en `presets/blueprints/corteza/`.
-44 pruebas dirigidas superadas. Control 3100/17/2718 con 4536, 5725 y 6102 triángulos, dos materiales y 12
-capturas Godot. Usar `godot/oak_bark_import.gd` para activar el pigmento.
-Árboles y proyecto en `artifacts/produccion/corteza-02/` del Toshiba.
-Comparativa inicial de ramas en `artifacts/produccion/corteza-01/index.html`.
+[Corteza pintada de roble](docs/evidence/corteza-roble/informe.md). B aprobada en la muestra de
+joven y maduro, C en centenario. Recetas 3.9.0–3.11.0 en `presets/blueprints/corteza/`.
+Control 3100/17/2718 con 4536, 5725 y 6102 tris. Entrega local en `artifacts/produccion/corteza-02/`.
 
 El maduro experimental 3.8.0 incorpora colonización espacial y silueta ajustable. El perfil híbrido
 protege las primarias. [Comparativa, controles y reproducción](docs/evidence/colonizacion/informe.md).
@@ -152,7 +147,8 @@ la familia ensayada**, como alternativa explícita a Q3.
 - Limpieza autorizada 2026-11-04: ~15,17 GiB recuperados; entregas y referencias conservadas; registros extensos locales en artifacts. [Inventario y alcance](docs/evidence/mantenimiento/limpieza-20261104/informe.md).
 ## Siguiente paso y pendientes
 
-Revisar el arte de D. El centenario E deja más huecos que B en 20/20 vistas medidas. Persisten huecos cenitales,
+Por definir el siguiente trabajo. Se aplazan los cambios de textura. Sigue pendiente el arte de D.
+El centenario E deja más huecos que B en 20/20 vistas medidas. Persisten huecos cenitales,
 cambios de dirección en la veta y algunas aristas bajo las ramas.
 
 Revisar siluetas 3.6.0 y 3.8.0, ocho robles de control y cuatro matas antes
@@ -194,7 +190,7 @@ Límites: B4 solo ensaya columna de 12 m/cuatro semillas; intervalos completos y
 edades no garantizados. Caso 2 m/moldes 3 m técnicamente válido pero visualmente
 inadecuado. Extremo de 20 m completa 2021/2048 intentos, cerca del límite de trabajo.
 Conexiones superpuestas a Q3, sin soldar ni resolver todas las intersecciones;
-hojas angulosas/solapadas. FPS medidos para pino2.3.0 y roble3.0.0 sin viento. Sin LOD ni bosque.
+hojas angulosas/solapadas. FPS medidos para pino2.3.0 y roble3.0.0 sin viento. Sin benchmark de LOD ni bosque.
 Sin bloqueos técnicos fuera del sandbox. Dentro pueden fallar audio al cerrar
 Blender y sockets loopback; ejecución autorizada fuera. T5 captura por lotes acotados,
 bucle automático desactivado y dos dibujos explícitos por vista.

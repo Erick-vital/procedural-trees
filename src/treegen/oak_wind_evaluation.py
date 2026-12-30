@@ -34,7 +34,8 @@ def audit(path, model, rows):
         if set(table) != {v[:3] for tri in rows[key] for v in tri}:
             raise ValueError('Los atributos no cubren el GLB')
     trunk = model['wood'][0]
-    roots = trunk['vertices'][trunk['roots']['start']:]
+    roots = (trunk['vertices'][trunk['roots']['start']:] if 'roots' in trunk
+             else trunk['vertices'][:trunk['sides']])
     if not roots or any(any(wood[xyz(p)]) for p in roots):
         raise ValueError('Movimiento de raíces')
     # En el shader la madera se desplaza linealmente con los siete coeficientes.

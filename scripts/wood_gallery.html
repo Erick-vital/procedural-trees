@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Madera · Roble maduro 3100</title>
+<style>
+*{box-sizing:border-box}
+body{background:#f6f3ec;color:#2e3028;font:16px/1.5 system-ui;margin:0 auto;padding:3vh 4vw;max-width:1500px}
+header,nav,.line{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+header,.line{justify-content:space-between}
+h1{font:normal clamp(30px,4vw,50px) Georgia;margin:0}
+small{font-weight:600;letter-spacing:.14em;color:#716552}
+button,select{font:inherit;background:#fffcf6;color:inherit;border-radius:9px;border:1px solid #d9d2c1;padding:7px 12px;cursor:pointer}
+button{display:flex;align-items:center;gap:10px}
+button[aria-pressed=true]{background:#354c3a;color:white}
+button img{width:35px;height:35px;border-radius:6px;object-fit:cover}
+main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+figure{margin:0}
+figure img{width:100%;display:block;border-radius:10px;aspect-ratio:1}
+figcaption{padding:9px 2px;font-weight:600}
+p{color:#675f51;margin:12px 0}
+a{color:#405b38}
+@media(max-width:700px){main{grid-template-columns:1fr}header{margin-bottom:10px}}
+</style>
+<header><div><small>ROBLE MADURO　/　3100　 ·　M1</small><h1>Madera estilizada</h1></div>
+<nav aria-label="Pintura">
+<button data-id="miel"><img src="miel.png" alt="">Miel</button>
+<button data-id="siena"><img src="siena.png" alt="">Siena</button>
+<button data-id="bosque"><img src="bosque.png" alt="">Bosque</button>
+</nav></header>
+<div class="line"><p>Horquilla de E　·　2 032 triángulos　·　64 grupos de follaje</p>
+<label>Vista　<select id="view">
+<option value="base">Tronco</option><option value="veta">Veta</option>
+<option value="cruz">Horquilla</option><option value="cuello">Unión</option>
+<option value="dorso">Reverso</option><option value="raices">Raíces</option>
+<option value="rama">Rama y hojas</option><option value="conjunto">Muestra completa</option>
+<option value="atlas">Pintura plana</option></select></label></div>
+<main>
+<figure><figcaption>Actual · Corteza B</figcaption><a><img alt="Referencia"></a></figure>
+<figure><figcaption aria-live="polite"></figcaption><a><img alt="Propuesta"></a></figure>
+</main>
+<div class="line"><p>Godot · Misma cámara, iluminación, malla y follaje. Pulsa una imagen para verla a tamaño original.</p>
+<a href="verification.json">Verificación técnica</a></div>
+<script>
+const buttons = document.querySelectorAll('button'), view = document.querySelector('#view')
+let selected = buttons[2]
+function display() {
+  for (const b of buttons) b.setAttribute('aria-pressed',String(b===selected))
+  document.querySelectorAll('figure').forEach((figure,i)=>{
+    const id=i?selected.dataset.id:'actual'
+    const url=view.value==='atlas'?id+'.png':'captures/'+id+'--'+view.value+'.png'
+    figure.querySelector('a').href=url
+    figure.querySelector('img').src=url
+    if(i) figure.querySelector('figcaption').textContent=selected.textContent
+  })
+}
+for (const b of buttons) b.onclick=()=>{selected=b;display()}
+view.onchange=display
+display()
+</script>
+</html>

@@ -1,0 +1,1194 @@
+{
+  "3100": {
+    "version": "oak-lod-0.1.0",
+    "master": "4.7.0",
+    "seeds": {
+      "base": 3100,
+      "canopy": 17,
+      "paint": 2718
+    },
+    "distances": [
+      15,
+      35,
+      65,
+      120
+    ],
+    "limits": [
+      12000,
+      6999,
+      3500,
+      1200
+    ],
+    "cases": {
+      "lod0": {
+        "triangles": 11999,
+        "materials": {
+          "Painted_Bark": 7937,
+          "Painted_Foliage": 4062
+        },
+        "groups": 560,
+        "branches": 218,
+        "glb": "0b70a627f33343afc8250a703b2f97f1d474018eeee133ec46624926a72bc838",
+        "attributes": "5e2610b89e8afbd43fc156d8d9720c57b420ce5b7045e7c01270c74a0b8b3d18",
+        "contacts": {
+          "maximum_error_m": 4.775599936478889e-07,
+          "minimum_alpha": 244,
+          "passed": true
+        },
+        "wind": {
+          "cards": 1680,
+          "fixed_roots": 161,
+          "max_basis_distance_m": 6.499799880747678e-07,
+          "max_pivot_residual_m": 9.843919517419115e-07,
+          "max_wave_residual": 4.879735339066715e-08
+        }
+      },
+      "lod1": {
+        "triangles": 6998,
+        "materials": {
+          "Painted_Bark": 3938,
+          "Painted_Foliage": 3060
+        },
+        "groups": 510,
+        "branches": 191,
+        "glb": "18ec6305f81c40655ad11f57dc0abec9e4f1d4be969a667da320d074f640867f",
+        "attributes": "dbe0cb5d8201c5725ea33e4cd2cf9cf79f35b2e9a89553fcc74bd6a706ba2850",
+        "contacts": {
+          "maximum_error_m": 4.788089666708277e-07,
+          "minimum_alpha": 244,
+          "passed": true
+        },
+        "wind": {
+          "cards": 1530,
+          "fixed_roots": 161,
+          "max_basis_distance_m": 7.25305223471138e-07,
+          "max_pivot_residual_m": 9.416538924097112e-07,
+          "max_wave_residual": 3.1888745501834626e-08
+        }
+      },
+      "lod2": {
+        "triangles": 3499,
+        "materials": {
+          "Painted_Bark": 2035,
+          "Painted_Foliage": 1464
+        },
+        "groups": 244,
+        "branches": 173,
+        "glb": "88e3d83aa7a1e40e62e1e9a33f2474aad0a9e0a10e5ed46931d3aac63b3ccdeb",
+        "attributes": "8017176dab28960d63422ceb3f5deeb4436df5b6459acd30389082fe744e09b3",
+        "contacts": {
+          "maximum_error_m": 4.708690623330152e-07,
+          "minimum_alpha": 244,
+          "passed": true
+        },
+        "wind": {
+          "cards": 732,
+          "fixed_roots": 6,
+          "max_basis_distance_m": 6.984623952152705e-07,
+          "max_pivot_residual_m": 8.780917478717922e-07,
+          "max_wave_residual": 3.1888745501834626e-08
+        }
+      },
+      "lod3": {
+        "triangles": 1199,
+        "materials": {
+          "Painted_Bark": 683,
+          "Painted_Foliage": 516
+        },
+        "groups": 86,
+        "branches": 83,
+        "glb": "9ffb4797a87b01529b5812db978289b2f8a0750c87e069411bc4ee70f41bdb0d",
+        "attributes": "1a19e3a40b694782a8c3bf7f3f842b183ea8311d308b1f74e145153034f7d55e",
+        "contacts": {
+          "maximum_error_m": 4.4271420819986763e-07,
+          "minimum_alpha": 244,
+          "passed": true
+        },
+        "wind": {
+          "cards": 258,
+          "fixed_roots": 5,
+          "max_basis_distance_m": 5.890847918177831e-07,
+          "max_pivot_residual_m": 8.1192309700499e-07,
+          "max_wave_residual": 3.1888745501834626e-08
+        }
+      }
+    },
+    "impostor_sha256": "6d2efbe585e535d7e6f385ac2f51faa7a610812923a280b988009cf71f8b14dc",
+    "renderer": [
+      "Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org",
+      "OpenGL API 3.3.0 NVIDIA 595.112.07 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 5060"
+    ],
+    "views": [
+      {
+        "angle": 0,
+        "level": 1,
+        "area_ratio": 1.0060505932006965,
+        "iou": 0.9320868441135701,
+        "rgb_delta": [
+          -1.1979404894679249,
+          -1.3215399653072524,
+          -0.7211536453918015
+        ]
+      },
+      {
+        "angle": 0,
+        "level": 2,
+        "area_ratio": 1.0178499237274887,
+        "iou": 0.8569384161313525,
+        "rgb_delta": [
+          -0.7845242917323532,
+          -0.6688592426173159,
+          -0.2186447541280927
+        ]
+      },
+      {
+        "angle": 0,
+        "level": 3,
+        "area_ratio": 1.0345436316495884,
+        "iou": 0.7426170662172924,
+        "rgb_delta": [
+          -3.681305493052548,
+          -3.1532791733771433,
+          -1.2124013667109637
+        ]
+      },
+      {
+        "angle": 0,
+        "level": 4,
+        "area_ratio": 1.005808030444321,
+        "iou": 0.8665598242366785,
+        "rgb_delta": [
+          1.9605536581022847,
+          2.8009016857582765,
+          -0.8373051966018537
+        ]
+      },
+      {
+        "angle": 45,
+        "level": 1,
+        "area_ratio": 1.007886363705168,
+        "iou": 0.9453532198219602,
+        "rgb_delta": [
+          -0.8473096080021563,
+          -0.9742297254698968,
+          -0.7256915013569767
+        ]
+      },
+      {
+        "angle": 45,
+        "level": 2,
+        "area_ratio": 1.0265744724007544,
+        "iou": 0.8831584958632582,
+        "rgb_delta": [
+          -0.7925704283263997,
+          -0.7551527509676816,
+          -0.3325019011200965
+        ]
+      },
+      {
+        "angle": 45,
+        "level": 3,
+        "area_ratio": 1.0469851687924026,
+        "iou": 0.7768696899858356,
+        "rgb_delta": [
+          -1.9563147739130926,
+          -1.5502206587965475,
+          -0.4871558588243907
+        ]
+      },
+      {
+        "angle": 45,
+        "level": 4,
+        "area_ratio": 1.0035026958951552,
+        "iou": 0.886476363138811,
+        "rgb_delta": [
+          0.7638970421412239,
+          1.5555807412484342,
+          -1.9551300875042052
+        ]
+      },
+      {
+        "angle": 90,
+        "level": 1,
+        "area_ratio": 1.0103637346513243,
+        "iou": 0.919484326887911,
+        "rgb_delta": [
+          -0.6752503673525752,
+          -0.7652380054722698,
+          -0.5703696542440859
+        ]
+      },
+      {
+        "angle": 90,
+        "level": 2,
+        "area_ratio": 1.0340813962468145,
+        "iou": 0.8545734652550703,
+        "rgb_delta": [
+          -0.9983506639260611,
+          -0.859724847186996,
+          -0.37249521802523233
+        ]
+      },
+      {
+        "angle": 90,
+        "level": 3,
+        "area_ratio": 1.082749247046104,
+        "iou": 0.7442362217761129,
+        "rgb_delta": [
+          -1.976936893927686,
+          -1.4669468581960743,
+          -0.735558016145692
+        ]
+      },
+      {
+        "angle": 90,
+        "level": 4,
+        "area_ratio": 0.9987551162251911,
+        "iou": 0.8608062716407265,
+        "rgb_delta": [
+          -0.5884766335316698,
+          0.16516610878219495,
+          -2.794323027657441
+        ]
+      },
+      {
+        "angle": 135,
+        "level": 1,
+        "area_ratio": 1.0048285523020852,
+        "iou": 0.9264829385382357,
+        "rgb_delta": [
+          -0.2748362603519183,
+          -0.3761575455836734,
+          -0.41549122802596017
+        ]
+      },
+      {
+        "angle": 135,
+        "level": 2,
+        "area_ratio": 1.023451640096199,
+        "iou": 0.853014968411373,
+        "rgb_delta": [
+          -1.046458791490167,
+          -1.051078072416999,
+          -0.36476235723618444
+        ]
+      },
+      {
+        "angle": 135,
+        "level": 3,
+        "area_ratio": 1.0559436441623484,
+        "iou": 0.7357036703680834,
+        "rgb_delta": [
+          -1.6777885355206692,
+          -1.4176733744735301,
+          -0.14555673036179329
+        ]
+      },
+      {
+        "angle": 135,
+        "level": 4,
+        "area_ratio": 1.0176251456623608,
+        "iou": 0.853729583817399,
+        "rgb_delta": [
+          -2.2591126230957315,
+          -1.6286467705113736,
+          -4.015506308137191
+        ]
+      }
+    ]
+  },
+  "5": {
+    "version": "oak-lod-0.1.0",
+    "master": "4.7.0",
+    "seeds": {
+      "base": 5,
+      "canopy": 17,
+      "paint": 2718
+    },
+    "distances": [
+      15,
+      35,
+      65,
+      120
+    ],
+    "limits": [
+      12000,
+      6999,
+      3500,
+      1200
+    ],
+    "cases": {
+      "lod0": {
+        "triangles": 12000,
+        "materials": {
+          "Painted_Bark": 8340,
+          "Painted_Foliage": 3660
+        },
+        "groups": 494,
+        "branches": 242,
+        "glb": "f19510b5f684479aae2b43e147fc14acd190afb9bf185ae5eff0ad1d5b0ce409",
+        "attributes": "5ec69252f50e8e0913f52526f7144b8c3a72429b810a12e55c677e72df7fbb0e",
+        "contacts": {
+          "maximum_error_m": 4.780965338815843e-07,
+          "minimum_alpha": 244,
+          "passed": true
+        },
+        "wind": {
+          "cards": 1482,
+          "fixed_roots": 8,
+          "max_basis_distance_m": 7.250371908162537e-07,
+          "max_pivot_residual_m": 8.825027279395715e-07,
+          "max_wave_residual": 4.879735339066715e-08
+        }
+      },
+      "lod1": {
+        "triangles": 6998,
+        "materials": {
+          "Painted_Bark": 4034,
+          "Painted_Foliage": 2964
+        },
+        "groups": 494,
+        "branches": 191,
+        "glb": "77c5a939eb04e3027e336f35c66ab5e853ec5aa4524ed7c81c9999d67ed521a5",
+        "attributes": "a4a293af6b492c904124577bfe964f0afbe33feb276024f5bac05a0f7eae9abd",
+        "contacts": {
+          "maximum_error_m": 4.6680021684230826e-07,
+          "minimum_alpha": 244,
+          "passed": true
+        },
+        "wind": {
+          "cards": 1482,
+          "fixed_roots": 8,
+          "max_basis_distance_m": 7.830918672665194e-07,
+          "max_pivot_residual_m": 8.144755928952959e-07,
+          "max_wave_residual": 3.1888745501834626e-08
+        }
+      },
+      "lod2": {
+        "triangles": 3500,
+        "materials": {
+          "Painted_Bark": 2036,
+          "Painted_Foliage": 1464
+        },
+        "groups": 244,
+        "branches": 185,
+        "glb": "8d160e92a060c065a04310cef181c3d9f9b579c379c9e1da976c82d3059306a5",
+        "attributes": "ae9638223e31cb2a68ea6439fcbcbb35bc3fd9732abcfd76b94ed9d9a7820f00",
+        "contacts": {
+          "maximum_error_m": 4.896110662305968e-07,
+          "minimum_alpha": 244,
+          "passed": true
+        },
+        "wind": {
+          "cards": 732,
+          "fixed_roots": 6,
+          "max_basis_distance_m": 7.803928474912644e-07,
+          "max_pivot_residual_m": 8.545732532669039e-07,
+          "max_wave_residual": 3.1888745501834626e-08
+        }
+      },
+      "lod3": {
+        "triangles": 1200,
+        "materials": {
+          "Painted_Bark": 714,
+          "Painted_Foliage": 486
+        },
+        "groups": 81,
+        "branches": 87,
+        "glb": "de13cd789e4296d3d76f69eb873c83432366ac2d0113f9b24be194a5c1324a06",
+        "attributes": "4f24900654c354a55d34f54405388d14debe362833ff3138ee12d361b6e60d55",
+        "contacts": {
+          "maximum_error_m": 4.64825771237934e-07,
+          "minimum_alpha": 244,
+          "passed": true
+        },
+        "wind": {
+          "cards": 243,
+          "fixed_roots": 5,
+          "max_basis_distance_m": 6.893329647845638e-07,
+          "max_pivot_residual_m": 8.485186440051221e-07,
+          "max_wave_residual": 3.1888745501834626e-08
+        }
+      }
+    },
+    "impostor_sha256": "4c5640d680f4c1341284766c2048dcf64dfa8dbf1c9f0fec947e6d95ff9c7bcf",
+    "renderer": [
+      "Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org",
+      "OpenGL API 3.3.0 NVIDIA 595.112.07 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 5060"
+    ],
+    "views": [
+      {
+        "angle": 0,
+        "level": 1,
+        "area_ratio": 0.9999376068836624,
+        "iou": 0.927980686947559,
+        "rgb_delta": [
+          -0.6315497907956313,
+          -0.7767998558825582,
+          -0.5677063457575784
+        ]
+      },
+      {
+        "angle": 0,
+        "level": 2,
+        "area_ratio": 1.0234966804026058,
+        "iou": 0.8744066055605032,
+        "rgb_delta": [
+          -0.7025776452390886,
+          -0.7804242160146089,
+          -0.03534941965311589
+        ]
+      },
+      {
+        "angle": 0,
+        "level": 3,
+        "area_ratio": 1.0290184711984867,
+        "iou": 0.7570385869778773,
+        "rgb_delta": [
+          -1.5712263575775722,
+          -1.4946180512523455,
+          -0.0006972579281239177
+        ]
+      },
+      {
+        "angle": 0,
+        "level": 4,
+        "area_ratio": 1.0151615272700458,
+        "iou": 0.8676767066109077,
+        "rgb_delta": [
+          2.369250925714624,
+          3.0066082230233064,
+          -0.5309514044365784
+        ]
+      },
+      {
+        "angle": 45,
+        "level": 1,
+        "area_ratio": 1.0003967547084258,
+        "iou": 0.9252783391607483,
+        "rgb_delta": [
+          -0.9622249999256525,
+          -1.1051841004491223,
+          -0.6865048919256544
+        ]
+      },
+      {
+        "angle": 45,
+        "level": 2,
+        "area_ratio": 1.024067086632875,
+        "iou": 0.8732817257805455,
+        "rgb_delta": [
+          -1.101868547885104,
+          -1.1835248702474104,
+          -0.31627451379500116
+        ]
+      },
+      {
+        "angle": 45,
+        "level": 3,
+        "area_ratio": 1.0223559132645625,
+        "iou": 0.7471581966353048,
+        "rgb_delta": [
+          -1.5988066039156692,
+          -1.5900887032838398,
+          0.17681160337956925
+        ]
+      },
+      {
+        "angle": 45,
+        "level": 4,
+        "area_ratio": 1.0142642764219743,
+        "iou": 0.8678858990691819,
+        "rgb_delta": [
+          0.09999972279811686,
+          0.8628083923872936,
+          -2.2621558220145914
+        ]
+      },
+      {
+        "angle": 90,
+        "level": 1,
+        "area_ratio": 1.0021058086960666,
+        "iou": 0.934434202536527,
+        "rgb_delta": [
+          -0.7285802700585293,
+          -0.8836241789631742,
+          -0.6799872106283793
+        ]
+      },
+      {
+        "angle": 90,
+        "level": 2,
+        "area_ratio": 1.026473023607694,
+        "iou": 0.8804611298288867,
+        "rgb_delta": [
+          -1.111211503180769,
+          -1.1666417036901464,
+          -0.5911974732974272
+        ]
+      },
+      {
+        "angle": 90,
+        "level": 3,
+        "area_ratio": 1.0444989843270645,
+        "iou": 0.7515572011462429,
+        "rgb_delta": [
+          -1.0971574581577102,
+          -0.866591464955178,
+          -0.013107655167193144
+        ]
+      },
+      {
+        "angle": 90,
+        "level": 4,
+        "area_ratio": 1.0056532176876016,
+        "iou": 0.8570557882863628,
+        "rgb_delta": [
+          -0.7129441359577626,
+          -0.011971108695391308,
+          -2.8236856025544697
+        ]
+      },
+      {
+        "angle": 135,
+        "level": 1,
+        "area_ratio": 1.0008995564154595,
+        "iou": 0.9060672894570485,
+        "rgb_delta": [
+          -0.18191788427244404,
+          -0.28926813861935585,
+          -0.38946174525062816
+        ]
+      },
+      {
+        "angle": 135,
+        "level": 2,
+        "area_ratio": 1.0246566938794772,
+        "iou": 0.8439173762389535,
+        "rgb_delta": [
+          -0.5876891920141318,
+          -0.7414035617756412,
+          -0.17862725235517019
+        ]
+      },
+      {
+        "angle": 135,
+        "level": 3,
+        "area_ratio": 0.9986344438676796,
+        "iou": 0.7171016123269656,
+        "rgb_delta": [
+          0.43161766547303415,
+          0.23337748142007797,
+          1.054740346696903
+        ]
+      },
+      {
+        "angle": 135,
+        "level": 4,
+        "area_ratio": 1.0108094238119956,
+        "iou": 0.8507086297833528,
+        "rgb_delta": [
+          -2.1923029656593513,
+          -1.6305075122317234,
+          -3.7163640076439854
+        ]
+      }
+    ]
+  },
+  "11": {
+    "version": "oak-lod-0.1.0",
+    "master": "4.7.0",
+    "seeds": {
+      "base": 11,
+      "canopy": 17,
+      "paint": 2718
+    },
+    "distances": [
+      15,
+      35,
+      65,
+      120
+    ],
+    "limits": [
+      12000,
+      6999,
+      3500,
+      1200
+    ],
+    "cases": {
+      "lod0": {
+        "triangles": 12000,
+        "materials": {
+          "Painted_Bark": 8324,
+          "Painted_Foliage": 3676
+        },
+        "groups": 500,
+        "branches": 242,
+        "glb": "f1f001c4737c5134f51c83da9ba3e1347df24ec394f6146cd452b9ac79cef009",
+        "attributes": "60bfcf78c31a75861e077da17fcb7627ab7bfcc4063622e14ffcab57b696046a",
+        "contacts": {
+          "maximum_error_m": 4.82384755175892e-07,
+          "minimum_alpha": 244,
+          "passed": true
+        },
+        "wind": {
+          "cards": 1500,
+          "fixed_roots": 8,
+          "max_basis_distance_m": 8.033394502569208e-07,
+          "max_pivot_residual_m": 8.835980392756773e-07,
+          "max_wave_residual": 4.879735339066715e-08
+        }
+      },
+      "lod1": {
+        "triangles": 6997,
+        "materials": {
+          "Painted_Bark": 3997,
+          "Painted_Foliage": 3000
+        },
+        "groups": 500,
+        "branches": 194,
+        "glb": "28565820eb795f62ce84d38ab08f96d8e361bc68a45f71e75a61f0e02ea4d73b",
+        "attributes": "0911cd47b223ef9cc6f24a51a493bacfa4bbd4e6907a3c4744dc809467a0cf0b",
+        "contacts": {
+          "maximum_error_m": 4.747158117502558e-07,
+          "minimum_alpha": 244,
+          "passed": true
+        },
+        "wind": {
+          "cards": 1500,
+          "fixed_roots": 8,
+          "max_basis_distance_m": 7.30985524506048e-07,
+          "max_pivot_residual_m": 8.530838983158635e-07,
+          "max_wave_residual": 3.1888745501834626e-08
+        }
+      },
+      "lod2": {
+        "triangles": 3498,
+        "materials": {
+          "Painted_Bark": 2034,
+          "Painted_Foliage": 1464
+        },
+        "groups": 244,
+        "branches": 181,
+        "glb": "71afe78fe1afd311e49154e0555574db99b50cd08f1f299b5a344265e50f9293",
+        "attributes": "57928924ba78d9dc6c0ac3ddfc97a82d7a089bde7e827ea0c69076ad182ebdd6",
+        "contacts": {
+          "maximum_error_m": 5.149710835326186e-07,
+          "minimum_alpha": 244,
+          "passed": true
+        },
+        "wind": {
+          "cards": 732,
+          "fixed_roots": 6,
+          "max_basis_distance_m": 7.490301510548288e-07,
+          "max_pivot_residual_m": 8.215966688696056e-07,
+          "max_wave_residual": 3.1888745501834626e-08
+        }
+      },
+      "lod3": {
+        "triangles": 1199,
+        "materials": {
+          "Painted_Bark": 677,
+          "Painted_Foliage": 522
+        },
+        "groups": 87,
+        "branches": 83,
+        "glb": "26e63fc5f1b4af3022b4170068fbc70774b5bfc612f0deb6b45dcc9fa07bbea5",
+        "attributes": "192413ff7a254652ae6c2ee7b06a6776ffdbae7dae427a2c71d0182e9d84acc0",
+        "contacts": {
+          "maximum_error_m": 4.6732676866022334e-07,
+          "minimum_alpha": 244,
+          "passed": true
+        },
+        "wind": {
+          "cards": 261,
+          "fixed_roots": 5,
+          "max_basis_distance_m": 5.419836130292386e-07,
+          "max_pivot_residual_m": 6.982846564451266e-07,
+          "max_wave_residual": 3.1888745501834626e-08
+        }
+      }
+    },
+    "impostor_sha256": "a0dba35d64406276158b716550c9871e2002ea00550cf9a3ea601a5318affac3",
+    "renderer": [
+      "Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org",
+      "OpenGL API 3.3.0 NVIDIA 595.112.07 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 5060"
+    ],
+    "views": [
+      {
+        "angle": 0,
+        "level": 1,
+        "area_ratio": 1.0038189441143248,
+        "iou": 0.9303407556894883,
+        "rgb_delta": [
+          -0.42882923937597184,
+          -0.610379641956257,
+          -0.5870151558354166
+        ]
+      },
+      {
+        "angle": 0,
+        "level": 2,
+        "area_ratio": 1.0146444758364732,
+        "iou": 0.8753419170544801,
+        "rgb_delta": [
+          0.3127212318029251,
+          -0.013227762070570748,
+          0.1257397912020366
+        ]
+      },
+      {
+        "angle": 0,
+        "level": 3,
+        "area_ratio": 0.9775534411545724,
+        "iou": 0.7427171507762468,
+        "rgb_delta": [
+          3.6607897554203674,
+          3.5060846365455944,
+          3.02234386824637
+        ]
+      },
+      {
+        "angle": 0,
+        "level": 4,
+        "area_ratio": 1.0185313626185104,
+        "iou": 0.8738492508797334,
+        "rgb_delta": [
+          2.323030418959064,
+          3.166541673138724,
+          -0.8145747324540586
+        ]
+      },
+      {
+        "angle": 45,
+        "level": 1,
+        "area_ratio": 1.0012334061195216,
+        "iou": 0.9489136173014526,
+        "rgb_delta": [
+          0.07167003925017923,
+          -0.08406448763288665,
+          -0.29828911710758277
+        ]
+      },
+      {
+        "angle": 45,
+        "level": 2,
+        "area_ratio": 1.0242996232781802,
+        "iou": 0.896690264830176,
+        "rgb_delta": [
+          0.4012932476133457,
+          0.28343743734246374,
+          0.18472353035788558
+        ]
+      },
+      {
+        "angle": 45,
+        "level": 3,
+        "area_ratio": 1.021714038597998,
+        "iou": 0.7854159438648582,
+        "rgb_delta": [
+          2.7628241512526373,
+          2.889642905091776,
+          1.9583850343099236
+        ]
+      },
+      {
+        "angle": 45,
+        "level": 4,
+        "area_ratio": 1.0168139140392072,
+        "iou": 0.8827996394972294,
+        "rgb_delta": [
+          1.426515887401763,
+          2.0448843260888623,
+          -1.802191364099162
+        ]
+      },
+      {
+        "angle": 90,
+        "level": 1,
+        "area_ratio": 0.9985808488353224,
+        "iou": 0.9387927999610747,
+        "rgb_delta": [
+          -0.26908734385826705,
+          -0.37692918645193885,
+          -0.38035994984447186
+        ]
+      },
+      {
+        "angle": 90,
+        "level": 2,
+        "area_ratio": 1.0113886143360822,
+        "iou": 0.8889563123609391,
+        "rgb_delta": [
+          -0.17551369727937072,
+          -0.19184389302803595,
+          0.06780049957786005
+        ]
+      },
+      {
+        "angle": 90,
+        "level": 3,
+        "area_ratio": 0.9932140380898993,
+        "iou": 0.7818060973390408,
+        "rgb_delta": [
+          2.257699000012721,
+          2.1307738965861205,
+          1.794119439043257
+        ]
+      },
+      {
+        "angle": 90,
+        "level": 4,
+        "area_ratio": 1.0158525971056398,
+        "iou": 0.8833898884426349,
+        "rgb_delta": [
+          -0.4063005391995489,
+          0.17925170291290726,
+          -2.7521536973566363
+        ]
+      },
+      {
+        "angle": 135,
+        "level": 1,
+        "area_ratio": 0.9983266010886495,
+        "iou": 0.9424592356125243,
+        "rgb_delta": [
+          -0.4094430188712792,
+          -0.5102308940192302,
+          -0.4369311613767408
+        ]
+      },
+      {
+        "angle": 135,
+        "level": 2,
+        "area_ratio": 1.0085612843179959,
+        "iou": 0.8934062785249868,
+        "rgb_delta": [
+          -0.4436328767720923,
+          -0.6476308725988318,
+          -0.11592356753521571
+        ]
+      },
+      {
+        "angle": 135,
+        "level": 3,
+        "area_ratio": 0.9909937294546411,
+        "iou": 0.7625837809046119,
+        "rgb_delta": [
+          0.9283450365434618,
+          0.7574156040635884,
+          1.8743231117267065
+        ]
+      },
+      {
+        "angle": 135,
+        "level": 4,
+        "area_ratio": 1.0119268843756561,
+        "iou": 0.8863757896283238,
+        "rgb_delta": [
+          -2.0652541172645087,
+          -1.3605132774044293,
+          -3.5727104491416704
+        ]
+      }
+    ]
+  },
+  "22": {
+    "version": "oak-lod-0.1.0",
+    "master": "4.7.0",
+    "seeds": {
+      "base": 22,
+      "canopy": 17,
+      "paint": 2718
+    },
+    "distances": [
+      15,
+      35,
+      65,
+      120
+    ],
+    "limits": [
+      12000,
+      6999,
+      3500,
+      1200
+    ],
+    "cases": {
+      "lod0": {
+        "triangles": 11999,
+        "materials": {
+          "Painted_Bark": 8329,
+          "Painted_Foliage": 3670
+        },
+        "groups": 497,
+        "branches": 243,
+        "glb": "56a90443c12a026d98993c094c2e1ffff28589f4bd18da1a56e2948010acc466",
+        "attributes": "e5e72d25c29ab687ad4dd03a34dd9df9c3d3451dcdb203816c9e35be6347a574",
+        "contacts": {
+          "maximum_error_m": 5.439785916279638e-07,
+          "minimum_alpha": 244,
+          "passed": true
+        },
+        "wind": {
+          "cards": 1491,
+          "fixed_roots": 8,
+          "max_basis_distance_m": 7.927751126263802e-07,
+          "max_pivot_residual_m": 8.991300971475176e-07,
+          "max_wave_residual": 4.879735339066715e-08
+        }
+      },
+      "lod1": {
+        "triangles": 6997,
+        "materials": {
+          "Painted_Bark": 4015,
+          "Painted_Foliage": 2982
+        },
+        "groups": 497,
+        "branches": 200,
+        "glb": "afec0e59c80f4aad58a0bfa407f205130450474a58865b9aef5eceeab7f362da",
+        "attributes": "1095fccc98c9a160a4c812b4682cec247ea31626cd0faa47df57942df28ef467",
+        "contacts": {
+          "maximum_error_m": 4.727608029457489e-07,
+          "minimum_alpha": 244,
+          "passed": true
+        },
+        "wind": {
+          "cards": 1491,
+          "fixed_roots": 8,
+          "max_basis_distance_m": 7.332882961786822e-07,
+          "max_pivot_residual_m": 8.744266625148048e-07,
+          "max_wave_residual": 3.1888745501834626e-08
+        }
+      },
+      "lod2": {
+        "triangles": 3500,
+        "materials": {
+          "Painted_Bark": 2036,
+          "Painted_Foliage": 1464
+        },
+        "groups": 244,
+        "branches": 187,
+        "glb": "439d887452131e6e1adae45d6c3470c941447f561f127f26710c080c8e0b6acd",
+        "attributes": "962517701ed788e054f109f112e3617f8529b3adc585785e9087e05592d5af26",
+        "contacts": {
+          "maximum_error_m": 4.6753758161906793e-07,
+          "minimum_alpha": 244,
+          "passed": true
+        },
+        "wind": {
+          "cards": 732,
+          "fixed_roots": 6,
+          "max_basis_distance_m": 6.597904453669752e-07,
+          "max_pivot_residual_m": 8.409211572856878e-07,
+          "max_wave_residual": 3.1888745501834626e-08
+        }
+      },
+      "lod3": {
+        "triangles": 1200,
+        "materials": {
+          "Painted_Bark": 684,
+          "Painted_Foliage": 516
+        },
+        "groups": 86,
+        "branches": 84,
+        "glb": "c9891aa7548006ce2e9af012794d9c77b391236ae224f8e1a3daba72e01c8c5a",
+        "attributes": "8097dd34c3a8c835ebd823518e7f0aab60d7b3d355a24c90a6364d2dc4255035",
+        "contacts": {
+          "maximum_error_m": 4.4514026629683755e-07,
+          "minimum_alpha": 244,
+          "passed": true
+        },
+        "wind": {
+          "cards": 258,
+          "fixed_roots": 5,
+          "max_basis_distance_m": 5.071867125519925e-07,
+          "max_pivot_residual_m": 8.820282994430676e-07,
+          "max_wave_residual": 3.1888745501834626e-08
+        }
+      }
+    },
+    "impostor_sha256": "2edfa68cc5530d4da2d75d4be59461480d18481611f1ac7c34c5614c46e0fca3",
+    "renderer": [
+      "Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org",
+      "OpenGL API 3.3.0 NVIDIA 595.112.07 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 5060"
+    ],
+    "views": [
+      {
+        "angle": 0,
+        "level": 1,
+        "area_ratio": 1.0006175029967057,
+        "iou": 0.9262309194703455,
+        "rgb_delta": [
+          0.18348042391117758,
+          0.017545881636380045,
+          -0.14834894702177337
+        ]
+      },
+      {
+        "angle": 0,
+        "level": 2,
+        "area_ratio": 1.0091144559966247,
+        "iou": 0.8739946520440555,
+        "rgb_delta": [
+          0.21861689999053624,
+          -0.056585095877309755,
+          0.24106888886747413
+        ]
+      },
+      {
+        "angle": 0,
+        "level": 3,
+        "area_ratio": 0.9782588650797864,
+        "iou": 0.7409944745946929,
+        "rgb_delta": [
+          0.9842366763196111,
+          0.8203101499037473,
+          1.109537368027297
+        ]
+      },
+      {
+        "angle": 0,
+        "level": 4,
+        "area_ratio": 1.0007152975889442,
+        "iou": 0.871966076526504,
+        "rgb_delta": [
+          3.2088724641918276,
+          3.9606057184650467,
+          -0.36370051591335795
+        ]
+      },
+      {
+        "angle": 45,
+        "level": 1,
+        "area_ratio": 0.9984278465857245,
+        "iou": 0.9348845715571937,
+        "rgb_delta": [
+          0.009033718118239165,
+          -0.1893065286947433,
+          -0.354894939887636
+        ]
+      },
+      {
+        "angle": 45,
+        "level": 2,
+        "area_ratio": 1.025750187437884,
+        "iou": 0.8960875407321173,
+        "rgb_delta": [
+          -0.10410812884820331,
+          -0.2750670644466737,
+          0.011869493628623218
+        ]
+      },
+      {
+        "angle": 45,
+        "level": 3,
+        "area_ratio": 1.0004882103023998,
+        "iou": 0.7477391476548576,
+        "rgb_delta": [
+          -1.066182723778006,
+          -0.9655381332917301,
+          0.22236973118068448
+        ]
+      },
+      {
+        "angle": 45,
+        "level": 4,
+        "area_ratio": 1.0093777062252625,
+        "iou": 0.8672126897713832,
+        "rgb_delta": [
+          1.4122842113288812,
+          2.136028521162629,
+          -1.5666767960795163
+        ]
+      },
+      {
+        "angle": 90,
+        "level": 1,
+        "area_ratio": 0.9986205384467811,
+        "iou": 0.9384177820832398,
+        "rgb_delta": [
+          -0.06838326183965648,
+          -0.18629159191160483,
+          -0.21078670543897005
+        ]
+      },
+      {
+        "angle": 90,
+        "level": 2,
+        "area_ratio": 1.0220226621476358,
+        "iou": 0.8934656458074911,
+        "rgb_delta": [
+          -0.4571971643325412,
+          -0.5501539272633593,
+          0.25387924672914863
+        ]
+      },
+      {
+        "angle": 90,
+        "level": 3,
+        "area_ratio": 0.9904625307181422,
+        "iou": 0.7569853800933803,
+        "rgb_delta": [
+          -0.6590645075071109,
+          -1.068012445919095,
+          0.9098086370627634
+        ]
+      },
+      {
+        "angle": 90,
+        "level": 4,
+        "area_ratio": 1.0023386897855897,
+        "iou": 0.8790894126791797,
+        "rgb_delta": [
+          -0.08968500772422061,
+          0.6760138876981401,
+          -2.3998707645256125
+        ]
+      },
+      {
+        "angle": 135,
+        "level": 1,
+        "area_ratio": 1.0006879818176233,
+        "iou": 0.9422747792069938,
+        "rgb_delta": [
+          -0.21675913309186967,
+          -0.32757606330540767,
+          -0.3255982911801105
+        ]
+      },
+      {
+        "angle": 135,
+        "level": 2,
+        "area_ratio": 1.0176633188980007,
+        "iou": 0.8897419670339154,
+        "rgb_delta": [
+          -0.6999349834684239,
+          -0.8601230887429736,
+          0.026804429813473973
+        ]
+      },
+      {
+        "angle": 135,
+        "level": 3,
+        "area_ratio": 0.9865198562609416,
+        "iou": 0.7416631660580993,
+        "rgb_delta": [
+          -0.9946771610080916,
+          -1.1816992206499108,
+          -0.010322489861977147
+        ]
+      },
+      {
+        "angle": 135,
+        "level": 4,
+        "area_ratio": 0.9926041954605486,
+        "iou": 0.8516662290365669,
+        "rgb_delta": [
+          -2.3031752324267885,
+          -1.6009073045057676,
+          -3.809475999104272
+        ]
+      }
+    ]
+  }
+}

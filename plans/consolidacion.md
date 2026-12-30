@@ -182,3 +182,38 @@ Se compara con el piloto a igual cámara, tiempo e intensidad en sentidos opuest
 El usuario aprobó el viento del maduro 3100 con el ajuste 0.1.1 el 2026-12-30.
 La aceptación comprende el movimiento de E y D. La evaluación de la geometría
 de D como referencia de detalle sigue separada.
+
+## LOD automático solicitado el 2026-12-30
+
+El usuario activa la segunda prioridad tras aprobar el viento. Derivar del
+mismo maduro D 3100/17/2718 cuatro mallas y un impostor en Godot. D conserva
+la excepción existente de 12 000 triángulos. Para LOD1 rige el máximo de
+6999, LOD2 y LOD3 apuntan a 3500 y 1200. Probar cambios a 15, 35, 65 y
+120 m, conservando el origen, el movimiento y las pinturas. Comparar
+silueta, color, contactos, sombras y transiciones con controles reproducibles.
+Mantener E como referencia independiente. Sin otras especies ni benchmark.
+
+[Resultados LOD 0.1.0, integración y reproducción](../docs/evidence/lod/informe.md).
+Piloto 3100 y controles 5, 11 y 22. La prueba de distancia incluye una banda
+de retorno y fundido temporal. El impostor utiliza 16 vistas y viento reducido.
+
+## Madera estilizada solicitada el 2026-12-30
+
+El usuario dio una valoración positiva del LOD y activó la tercera prioridad.
+[Shadeland](https://github.com/xikhar/shadeland) es una referencia opcional de
+pintura generada por código. Mantener los atlas y contratos anteriores.
+
+1. M1. Proponer pinturas repetibles sobre la horquilla con raíces y follaje
+   del maduro optimizado E 3100/17/2718. Comparar con la corteza B a igualdad
+   de malla, luz y cámara en Godot. Revisar veta, nudos, cicatrices, líquenes,
+   costuras y contacto. Obtener aprobación de pintura y rama antes de integrarlas.
+2. M2. Tras la elección, estudiar edad, musgo localizado, continuidad en los
+   cuellos, silueta de las raíces y reparto por curvatura. Preservar anclajes,
+   dos materiales y el máximo de 6999 triángulos en el árbol optimizado completo.
+3. M3. Validar las recetas nuevas en Godot, incluyendo sombras, viento y LOD
+   sobre las calidades correspondientes. No ampliar excepciones de presupuesto.
+
+[M1, resultados y reproducción](../docs/evidence/madera/m1/informe.md).
+El 2026-12-30 el usuario eligió conservar la corteza actual y aplazar los
+cambios de textura. Miel, Siena y Bosque quedan como estudios sin integrar.
+M2 y M3 siguen sin iniciar.

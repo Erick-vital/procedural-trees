@@ -34,17 +34,21 @@ def prepare(project, source, key):
     seeds = resolved['instance_request']['seeds']
     wood, leaves = attributes(model, rows['Painted_Bark'], seeds['base'])
     binary = project/(key+'.wind')
+    write_attributes(binary, wood, leaves)
+    shutil.copyfile(path, project/(key+'.glb'))
+    return dict(recipe=resolved['blueprint_version'], seeds=seeds, glb=sha(path), attributes=sha(binary),
+                geometry=manifest['prepared_geometry_sha256'], triangles=manifest['metrics']['triangles_by_material'],
+                contacts=audit(binary, model, rows),
+                branches=len(model['wood']), groups=len(model['groups']), cards=len(model['foliage']))
+
+
+def write_attributes(binary, wood, leaves):
     with binary.open('xb') as stream:
         stream.write(b'OW01')
         for table in (wood, leaves):
             stream.write(struct.pack('<I', len(table)))
             for point, values in sorted(table.items()):
                 stream.write(struct.pack('<15f', *point, *values))
-    shutil.copyfile(path, project/(key+'.glb'))
-    return dict(recipe=resolved['blueprint_version'], seeds=seeds, glb=sha(path), attributes=sha(binary),
-                geometry=manifest['prepared_geometry_sha256'], triangles=manifest['metrics']['triangles_by_material'],
-                contacts=audit(binary, model, rows),
-                branches=len(model['wood']), groups=len(model['groups']), cards=len(model['foliage']))
 
 
 def build(out, optimized, detail, video):
@@ -55,6 +59,20 @@ def build(out, optimized, detail, video):
     cases = {key: prepare(project, source, key) for key, source in [('e', optimized), ('d', detail)]}
     write(out/'wind.json', dict(version=VERSION, shader_version="0.1.1", cases=cases, sources={
         p.name:sha(p) for p in sorted((project/'wind').iterdir()) if p.is_file()}))
+    base, env = bake_models(out, cases)
+    shots = out/'shots'
+    shots.mkdir()
+    if video:
+        (shots/'movie').mkdir()
+    run([*base, '--fixed-fps', '60', '--disable-render-loop', '--', '--review', shots,
+         *(['--video'] if video else [])], out/'review.log', env)
+    evaluate(out)
+    if video:
+        movie(out)
+
+
+def bake_models(out, cases, *, lod=False):
+    project = out/'godot'
     godot = os.environ.get('GODOT_BIN', GODOT)
     env = dict(os.environ, XDG_DATA_HOME=str(out/'data'), XDG_CONFIG_HOME=str(out/'config'),
                XDG_CACHE_HOME=str(out/'cache'))
@@ -73,18 +91,9 @@ def build(out, optimized, detail, video):
                     data = data.replace(original, f'meshes/{field}={new}')
                 settings.write_text(data)
                 (project/(key+'.glb')).touch()
-    run([*base, '--headless', '--script', 'res://wind/bake.gd'], out/'bake.log', env)
-
-
-    shots = out/'shots'
-    shots.mkdir()
-    if video:
-        (shots/'movie').mkdir()
-    run([*base, '--fixed-fps', '60', '--disable-render-loop', '--', '--review', shots,
-         *(['--video'] if video else [])], out/'review.log', env)
-    evaluate(out)
-    if video:
-        movie(out)
+    script = 'res://lod/bake.gd' if lod else 'res://wind/bake.gd'
+    run([*base, '--headless', '--script', script], out/'bake.log', env)
+    return base, env
 
 
 def evaluate(out):

@@ -59,7 +59,7 @@ func bake(key: String) -> bool:
 		var paint := ShaderMaterial.new()
 		paint.shader = load("res://wind/leaves.gdshader" if leaf else "res://wind/bark.gdshader")
 		paint.resource_name = mat.resource_name
-		if key == "e":
+		if shared_atlases.size() == surface:
 			shared_atlases.append(mat.albedo_texture)
 		elif mat.albedo_texture.get_image().get_data() != shared_atlases[surface].get_image().get_data():
 			return false

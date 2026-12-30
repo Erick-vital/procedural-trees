@@ -11,6 +11,11 @@ float response(vec3 weights, float angle) {
 }
 
 void vertex() {
+#ifdef LOD_IMPOSTOR
+	if (is_impostor) {
+		billboard(VERTEX, UV, MODEL_MATRIX, INV_VIEW_MATRIX, direction, seconds, strength, turbulence);
+	} else {
+#endif
 	// El frente de viento se desplaza entre árboles. Un mismo origen para todo
 	// el ejemplar mantiene la interpolación de los tallos y el pase de sombras.
 	vec2 origin = MODEL_MATRIX[3].xz;
@@ -52,5 +57,8 @@ void vertex() {
 	VERTEX += local * vec3(direction.x, 0.0, direction.y) * (0.085*gust*amount*CUSTOM2.w);
 	VERTEX.y += amount * CUSTOM2.w * (0.046*wave + 0.024*flutter);
 	NORMAL = c*NORMAL + s*cross(axis, NORMAL) + (1.0-c)*axis*dot(axis, NORMAL);
+#endif
+#ifdef LOD_IMPOSTOR
+	}
 #endif
 }
