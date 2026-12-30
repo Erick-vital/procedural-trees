@@ -12,7 +12,7 @@ func _initialize() -> void:
 	quit()
 
 
-func bake(key: String) -> bool:
+func bake(key: String, leaves := "res://wind/leaves.gdshader") -> bool:
 	var scene = load("res://" + key + ".glb").instantiate()
 	var source: ArrayMesh = scene.find_children("*", "MeshInstance3D")[0].mesh
 	scene.free()
@@ -57,7 +57,7 @@ func bake(key: String) -> bool:
 			if mesh.surface_get_arrays(surface)[Mesh.ARRAY_CUSTOM0+i] != channels[i]:
 				return false
 		var paint := ShaderMaterial.new()
-		paint.shader = load("res://wind/leaves.gdshader" if leaf else "res://wind/bark.gdshader")
+		paint.shader = load(leaves if leaf else "res://wind/bark.gdshader")
 		paint.resource_name = mat.resource_name
 		if shared_atlases.size() == surface:
 			shared_atlases.append(mat.albedo_texture)

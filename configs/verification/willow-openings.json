@@ -1,0 +1,7 @@
+{
+  "version": "willow-openings-0.1.0",
+  "source": "willow-layers-0.1.0",
+  "half_angle_deg": 26,
+  "clearance_m": 3.85,
+  "spread_m": 0.55
+}

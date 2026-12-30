@@ -217,3 +217,84 @@ pintura generada por código. Mantener los atlas y contratos anteriores.
 El 2026-12-30 el usuario eligió conservar la corteza actual y aplazar los
 cambios de textura. Miel, Siena y Bosque quedan como estudios sin integrar.
 M2 y M3 siguen sin iniciar.
+
+## Actualización de especies · 2026-12-30
+
+El usuario prioriza la actualización de las especies existentes y mantiene la
+corteza actual. Empezar por el sauce, seguido del abedul y el pino. Conservar
+las recetas aprobadas y distinguir la revisión de rama de la integración.
+
+1. S1. Usar la primera rama real del sauce adulto 1.1.0, piloto 7100/17/2718
+   y controles 7101–7103. Revisar profundidad, continuidad de las cortinas y
+   movimiento con las pinturas actuales. Comparar en Godot con la rama 0.2.0.
+   Presupuestar el árbol antes de integrar, con dos materiales y ≤6999 tris.
+2. S2. Tras aprobación de la muestra, validar el sauce completo en una receta
+   aparte, revisar anclajes, suelo, sombras y viento en los cuatro casos.
+3. Estudiar a continuación la transparencia de las ramillas de abedul y los
+   pisos de acículas del pino con sus propias muestras.
+
+[S1, rama Cascada y visor de viento](../docs/evidence/sauce-pintado/cascada-01/informe.md).
+Se verificaron las primeras ramas de las cuatro semillas. La aceptación
+artística y la integración en los árboles completos quedan pendientes.
+
+## S2 · Replanteamiento del sauce adulto · 2026-12-30
+
+El usuario valora positivamente el follaje de la muestra Cascada y solicita
+un cambio fundamental del sauce inspirado en ProcThreeTree. Se conserva S1
+para el follaje y se amplía S2 a una arquitectura propia, con tronco sinuoso,
+brazos que se bifurcan en profundidad, copa escalonada y hebras que descienden
+hasta un contorno irregular. Referencia de diseño en la
+[guía de sauce de TreeGen](https://github.com/SamG-Coder/ProcThreeTree/blob/0a246aff3b4439c457edbe6ea6d10490749690b3/docs/trees/weeping-willow.md).
+Sin importar modelos, código ni pinturas externas.
+
+Ensayar una receta experimental separada con las semillas 7100–7103/17/2718,
+el mismo atlas y la misma corteza. Comparar frente, perfil, estructura, copa
+y movimiento en Godot con 1.1.0. Mantener dos materiales y ≤6999 tris.
+La valoración del follaje no supone aprobación de la silueta ni reemplaza
+la receta anterior en el catálogo.
+
+[Resultados del ensayo S2 y reproducción](../docs/evidence/sauce-pintado/boveda-01/informe.md).
+Bóveda 0.1.0 se verificó en cuatro adultos. Pendiente de valoración artística
+antes de decidir su incorporación al catálogo.
+
+## S3 y S4 · Sauce adulto en dos calidades · 2026-12-30
+
+El usuario valoró positivamente Bóveda y pidió continuar con S3 y S4.
+Autoriza expresamente una excepción al límite de 6999 triángulos solo
+para una variante de detalle del sauce, de 10 000 a 12 000 triángulos
+incluida la madera. La variante optimizada conserva el máximo de 6999.
+Ambas mantienen las dos pinturas aprobadas, dos materiales y viento GPU.
+
+- S3. Redistribuir la geometría entre madera fina, copa y cortinas según
+  curvatura y recorrido. Derivar ambas calidades de la misma estructura
+  S2 con las semillas 7100–7103/17/2718.
+- S4. Enlazar los abanicos de copa con las caídas, agrupar las hebras por
+  rama, variar su recorrido y afinar los remates. Reservar curvas más
+  resueltas y ramillas finas adicionales para la variante de detalle.
+- Verificar presupuesto, contactos, movimiento y repetibilidad. Comparar
+  con Bóveda en Godot desde varias orientaciones. Mantener el catálogo
+  y las recetas anteriores hasta valoración artística.
+
+[Resultados de S3 y S4](../docs/evidence/sauce-pintado/capas-01/informe.md).
+Verificados cuatro adultos en ambas calidades, con 6994 y 11 806
+triángulos. El usuario valoró positivamente S4.
+
+## S5 · Separación de las cortinas del sauce · 2026-12-30
+
+El usuario valoró positivamente S4 y pidió continuar. Como siguiente
+ajuste del sauce se ensayarán claros laterales en las cortinas bajas,
+el punto pendiente de la última comparación. Mantener S4 como referencia
+artística y conservar sus presupuestos, materiales, copa superior y viento.
+La excepción de detalle sigue limitada a la variante de 10–12 mil tris.
+
+- Derivar ambas calidades de los mismos claros, determinados por las hebras
+  del árbol y su horquilla, independientemente de la cámara.
+- Comparar con S4 en 7100–7103/17/2718 desde varias orientaciones. Medir
+  la visibilidad de la madera baja y el volumen aparente de la copa.
+- Verificar GLB, viento y contactos. Mantener el catálogo histórico.
+  Después de esta revisión del sauce, continuar con la muestra de abedul.
+
+[Resultados y reproducción de S5](../docs/evidence/sauce-pintado/claros-01/informe.md).
+En 96 comparaciones la superficie proyectada de madera baja aumentó
+un 3,43 % en conjunto y la de follaje disminuyó un 2,51 %. S5 pendiente
+de valoración artística. S4 se conserva como referencia.

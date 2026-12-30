@@ -1,0 +1,738 @@
+{
+  "version": "willow-layers-0.1.0",
+  "recipe": {
+    "version": "willow-layers-0.1.0",
+    "source": "willow-dome-0.1.0",
+    "optimized": {
+      "triangles_min": 1,
+      "triangles_max": 6999,
+      "materials": 2
+    },
+    "detail": {
+      "triangles_min": 10000,
+      "triangles_max": 12000,
+      "materials": 2
+    }
+  },
+  "master": {
+    "version": "willow-dome-0.1.0",
+    "source": "sauce_colgante@1.1.0",
+    "foliage": "willow-cascade-0.1.0",
+    "structure": {
+      "height_m": 10.0,
+      "radius_m": 5.35,
+      "trunk_radius_m": 0.54,
+      "lean_m": 0.82,
+      "skirt_min_m": 0.62,
+      "skirt_variation_m": 1.9,
+      "skirt_clearance_m": 3.55
+    },
+    "limits": {
+      "triangles": 6999,
+      "materials": 2
+    }
+  },
+  "cases": {
+    "7100": {
+      "request": {
+        "schema_version": "1.6",
+        "blueprint_id": "sauce_colgante",
+        "blueprint_version": "1.1.0",
+        "profile": "adulto",
+        "seeds": {
+          "base": 7100,
+          "canopy": 17,
+          "paint": 2718
+        }
+      },
+      "source": "1bae24e5cbd7e3536d69cd72d80a6d3a55693437599b7eb632971b6e39cb2a44",
+      "blender": {
+        "version": "5.2.1 LTS",
+        "build": "9e2066aef7ef"
+      },
+      "dome": {
+        "geometry": "f54e072c94c7d11af38529f1646e238fc42e2d3f3ff88301f7527b9e11db00ab",
+        "glb": "4e14a3d0312a3213d4d3b1d84186a5ad7342c467ae7ac8462810c1b1d204659e",
+        "attributes": "ea00e1d8c547c5a64d3680044bc6b62cf26218d6c0ebbe1d7aab5ff383a1cf42",
+        "repeat": true,
+        "triangles": {
+          "Painted_Bark": 2782,
+          "Painted_Foliage": 4200
+        },
+        "budget": {
+          "wood": 2782,
+          "crown": 224,
+          "hanging": 420,
+          "triangles": 6982
+        },
+        "height_m": 10.0,
+        "lowest_card_m": 0.39280834940779974,
+        "static_roots": 75,
+        "contact": {
+          "maximum_error_m": 4.597165960310903e-07,
+          "minimum_alpha": 240,
+          "passed": true
+        },
+        "wind": {
+          "cards": 1932,
+          "fixed_roots": 8,
+          "max_basis_distance_m": 5.372948210717928e-07,
+          "max_pivot_residual_m": 8.414186154393143e-07,
+          "max_wave_residual": 3.2482938634899317e-08,
+          "rest_identical": true,
+          "motion_mae": {
+            "apagado": 23.627050130208335,
+            "inverso": 28.4446123046875,
+            "tarde": 19.07496028645833
+          }
+        }
+      },
+      "optimized": {
+        "geometry": "b803794f356d9be6e8d2ea9db3d79604e8dcab7cce3e6f082669db4f5584952c",
+        "glb": "9149c4938561dbd5ffa95b20f5c3b6e3fd901c2c33e7312ad3997f43aa16f546",
+        "attributes": "1f326a82b9bd3d49e50ab06fe0f12902831225fe4ce9a5e9fe1942ab35de6e84",
+        "repeat": true,
+        "triangles": {
+          "Painted_Bark": 2350,
+          "Painted_Foliage": 4644
+        },
+        "budget": {
+          "wood": 2350,
+          "crown": 272,
+          "hanging": 446,
+          "folds": 168,
+          "triangles": 6994
+        },
+        "height_m": 10.0,
+        "lowest_card_m": 0.378458167010547,
+        "static_roots": 75,
+        "contact": {
+          "maximum_error_m": 4.597165960310903e-07,
+          "minimum_alpha": 240,
+          "passed": true
+        },
+        "wind": {
+          "cards": 2154,
+          "fixed_roots": 8,
+          "max_basis_distance_m": 5.166472582239517e-07,
+          "max_pivot_residual_m": 8.696266301748362e-07,
+          "max_wave_residual": 3.2482938634899317e-08,
+          "rest_identical": true,
+          "motion_mae": {
+            "apagado": 22.151956054687503,
+            "inverso": 26.77592252604167,
+            "tarde": 18.074184895833334
+          }
+        }
+      },
+      "detail": {
+        "geometry": "df3ef192b40a701ae88500dbe920f2ee75570e6dd8ec369adbc6fa57f701c6c4",
+        "glb": "0a434c0447bac994c1195cea8ca072489613630261c8d97712f79ec718380e6b",
+        "attributes": "60603b26fadb0befdfc93434b5bdcbe9ff98cbdbb1083006fbef270277569a76",
+        "repeat": true,
+        "triangles": {
+          "Painted_Bark": 4294,
+          "Painted_Foliage": 7512
+        },
+        "budget": {
+          "wood": 4294,
+          "crown": 320,
+          "hanging": 600,
+          "folds": 996,
+          "triangles": 11806
+        },
+        "height_m": 10.0,
+        "lowest_card_m": 0.3691751350352216,
+        "static_roots": 75,
+        "contact": {
+          "maximum_error_m": 4.597165960310903e-07,
+          "minimum_alpha": 240,
+          "passed": true
+        },
+        "wind": {
+          "cards": 2760,
+          "fixed_roots": 8,
+          "max_basis_distance_m": 6.146957135148665e-07,
+          "max_pivot_residual_m": 8.244005967071177e-07,
+          "max_wave_residual": 3.2482938634899317e-08,
+          "rest_identical": true,
+          "motion_mae": {
+            "apagado": 22.677303059895834,
+            "inverso": 27.36088736979167,
+            "tarde": 18.4957802734375
+          }
+        }
+      }
+    },
+    "7101": {
+      "request": {
+        "schema_version": "1.6",
+        "blueprint_id": "sauce_colgante",
+        "blueprint_version": "1.1.0",
+        "profile": "adulto",
+        "seeds": {
+          "base": 7101,
+          "canopy": 17,
+          "paint": 2718
+        }
+      },
+      "source": "f2a095739814bec937ec4784eb7c199fe7aa882459f2e16deba482edfd369c49",
+      "blender": {
+        "version": "5.2.1 LTS",
+        "build": "9e2066aef7ef"
+      },
+      "dome": {
+        "geometry": "cd418fb2fa8bf9167d2cc93c16a90ec128970bb9de91199bcd2e4950be81559a",
+        "glb": "6b8d071ff0e4468db3c2e066e3264e6fb4f57d3071b2fbf2b6d43329baae69cd",
+        "attributes": "c2002fb782f463290f08f853e0f6d07a79e154545f23f96a1fe4bdb90dc80ace",
+        "repeat": true,
+        "triangles": {
+          "Painted_Bark": 2782,
+          "Painted_Foliage": 4200
+        },
+        "budget": {
+          "wood": 2782,
+          "crown": 224,
+          "hanging": 420,
+          "triangles": 6982
+        },
+        "height_m": 10.0,
+        "lowest_card_m": 0.3830858746107383,
+        "static_roots": 75,
+        "contact": {
+          "maximum_error_m": 4.7042163552214753e-07,
+          "minimum_alpha": 240,
+          "passed": true
+        },
+        "wind": {
+          "cards": 1932,
+          "fixed_roots": 8,
+          "max_basis_distance_m": 6.380098120556988e-07,
+          "max_pivot_residual_m": 8.498439033930249e-07,
+          "max_wave_residual": 3.2482938634899317e-08,
+          "rest_identical": true,
+          "motion_mae": {
+            "apagado": 25.084197916666668,
+            "inverso": 28.793222981770835,
+            "tarde": 20.4478310546875
+          }
+        }
+      },
+      "optimized": {
+        "geometry": "c6e66f418266253800940367e745289b8ea3aab37470d3bb1a5c85802f07e69d",
+        "glb": "ad1783e54eb24eb52e409413643f83dd2127cdcefb6de2b1e13f7929f4c61816",
+        "attributes": "9ebfa5fe454aebe4d4e3dbfc1ca90394d98cf86dc3f4152c1c31614ad2022d6a",
+        "repeat": true,
+        "triangles": {
+          "Painted_Bark": 2350,
+          "Painted_Foliage": 4644
+        },
+        "budget": {
+          "wood": 2350,
+          "crown": 272,
+          "hanging": 446,
+          "folds": 168,
+          "triangles": 6994
+        },
+        "height_m": 10.0,
+        "lowest_card_m": 0.40009803713886716,
+        "static_roots": 75,
+        "contact": {
+          "maximum_error_m": 4.585188162614022e-07,
+          "minimum_alpha": 240,
+          "passed": true
+        },
+        "wind": {
+          "cards": 2154,
+          "fixed_roots": 8,
+          "max_basis_distance_m": 5.219881605582257e-07,
+          "max_pivot_residual_m": 8.499808828401817e-07,
+          "max_wave_residual": 3.2482938634899317e-08,
+          "rest_identical": true,
+          "motion_mae": {
+            "apagado": 24.129098958333334,
+            "inverso": 27.16591959635417,
+            "tarde": 19.336040364583333
+          }
+        }
+      },
+      "detail": {
+        "geometry": "d1f3859659020d10a7cc024d5d0a8c40f0df01bdcd5e7da0a36ee556a87776da",
+        "glb": "fe0e5fe1e2f1dd29211705f22f5935d17b6a5beeef44ee29740fa6d11a7ca5c5",
+        "attributes": "dd9593aa2176fcfaf0687b2abfd16add986945acb8e03e69d26d3974d69c43a3",
+        "repeat": true,
+        "triangles": {
+          "Painted_Bark": 4294,
+          "Painted_Foliage": 7512
+        },
+        "budget": {
+          "wood": 4294,
+          "crown": 320,
+          "hanging": 600,
+          "folds": 996,
+          "triangles": 11806
+        },
+        "height_m": 10.0,
+        "lowest_card_m": 0.38727529627522417,
+        "static_roots": 75,
+        "contact": {
+          "maximum_error_m": 4.929453701726626e-07,
+          "minimum_alpha": 240,
+          "passed": true
+        },
+        "wind": {
+          "cards": 2760,
+          "fixed_roots": 8,
+          "max_basis_distance_m": 4.952498267524562e-07,
+          "max_pivot_residual_m": 8.31338501535799e-07,
+          "max_wave_residual": 3.2482938634899317e-08,
+          "rest_identical": true,
+          "motion_mae": {
+            "apagado": 24.346811848958335,
+            "inverso": 27.97647265625,
+            "tarde": 19.430189778645836
+          }
+        }
+      }
+    },
+    "7102": {
+      "request": {
+        "schema_version": "1.6",
+        "blueprint_id": "sauce_colgante",
+        "blueprint_version": "1.1.0",
+        "profile": "adulto",
+        "seeds": {
+          "base": 7102,
+          "canopy": 17,
+          "paint": 2718
+        }
+      },
+      "source": "4e957cea1faaa04bc2b69516a3c791abcd801ef535bf4c0c703db6eb0f2ab24e",
+      "blender": {
+        "version": "5.2.1 LTS",
+        "build": "9e2066aef7ef"
+      },
+      "dome": {
+        "geometry": "027003093501a7d43641aa290c0ddac6217aa53d4506b14203c9a7611bc73fa7",
+        "glb": "83fc2c088d56a7c6c841b7267342886d488383a11c5422764e33c678e90ce73d",
+        "attributes": "5776675d2f033e52347b57c15c060f7b98c1355d0055c89075deb1cb2c5e1a0d",
+        "repeat": true,
+        "triangles": {
+          "Painted_Bark": 2782,
+          "Painted_Foliage": 4200
+        },
+        "budget": {
+          "wood": 2782,
+          "crown": 224,
+          "hanging": 420,
+          "triangles": 6982
+        },
+        "height_m": 10.0,
+        "lowest_card_m": 0.38820980528753984,
+        "static_roots": 75,
+        "contact": {
+          "maximum_error_m": 4.817505007560496e-07,
+          "minimum_alpha": 240,
+          "passed": true
+        },
+        "wind": {
+          "cards": 1932,
+          "fixed_roots": 8,
+          "max_basis_distance_m": 5.893021143779288e-07,
+          "max_pivot_residual_m": 8.031938202763794e-07,
+          "max_wave_residual": 3.2482938634899317e-08,
+          "rest_identical": true,
+          "motion_mae": {
+            "apagado": 22.01109049479167,
+            "inverso": 25.772523763020832,
+            "tarde": 17.940336588541665
+          }
+        }
+      },
+      "optimized": {
+        "geometry": "3d9b1a4f5ce72bea99624bd946a540f3ed792cebe237fbe1e854584dd4564d67",
+        "glb": "bc490bd0f09b70aea1dc664e29be240c47d53334b82155378d51563084562d7b",
+        "attributes": "ef503d71788cdf7b60729b3894e2ff9012535da6722fdd4303a5faf2801d781a",
+        "repeat": true,
+        "triangles": {
+          "Painted_Bark": 2350,
+          "Painted_Foliage": 4644
+        },
+        "budget": {
+          "wood": 2350,
+          "crown": 272,
+          "hanging": 446,
+          "folds": 168,
+          "triangles": 6994
+        },
+        "height_m": 10.0,
+        "lowest_card_m": 0.3911534321750093,
+        "static_roots": 75,
+        "contact": {
+          "maximum_error_m": 4.764916875320101e-07,
+          "minimum_alpha": 240,
+          "passed": true
+        },
+        "wind": {
+          "cards": 2154,
+          "fixed_roots": 8,
+          "max_basis_distance_m": 5.90850600232821e-07,
+          "max_pivot_residual_m": 8.333302642966807e-07,
+          "max_wave_residual": 3.2482938634899317e-08,
+          "rest_identical": true,
+          "motion_mae": {
+            "apagado": 20.662382161458332,
+            "inverso": 24.122731770833337,
+            "tarde": 16.9969169921875
+          }
+        }
+      },
+      "detail": {
+        "geometry": "2dd39c9d57db1c5505953ebd2b36a5aae2e470db31d3edbc912172f2e5c864a3",
+        "glb": "6afda18e12feee73336f0cc6b239679bbfc5f6474988f5b0dfce60c2e32df2e0",
+        "attributes": "1e384d7061c3f614dec3c16b9021120de597b0abef037ae9e93ef83c35b481d3",
+        "repeat": true,
+        "triangles": {
+          "Painted_Bark": 4294,
+          "Painted_Foliage": 7512
+        },
+        "budget": {
+          "wood": 4294,
+          "crown": 320,
+          "hanging": 600,
+          "folds": 996,
+          "triangles": 11806
+        },
+        "height_m": 10.0,
+        "lowest_card_m": 0.3923065401079353,
+        "static_roots": 75,
+        "contact": {
+          "maximum_error_m": 4.4524659497337667e-07,
+          "minimum_alpha": 240,
+          "passed": true
+        },
+        "wind": {
+          "cards": 2760,
+          "fixed_roots": 8,
+          "max_basis_distance_m": 6.065334645107632e-07,
+          "max_pivot_residual_m": 8.857521860150097e-07,
+          "max_wave_residual": 3.2482938634899317e-08,
+          "rest_identical": true,
+          "motion_mae": {
+            "apagado": 20.90805436197917,
+            "inverso": 24.70715397135417,
+            "tarde": 16.9460048828125
+          }
+        }
+      }
+    },
+    "7103": {
+      "request": {
+        "schema_version": "1.6",
+        "blueprint_id": "sauce_colgante",
+        "blueprint_version": "1.1.0",
+        "profile": "adulto",
+        "seeds": {
+          "base": 7103,
+          "canopy": 17,
+          "paint": 2718
+        }
+      },
+      "source": "85bf10b15959fb61b3588d449cf67f9d7a453e1a50047ee554bdfe51ca1d6c71",
+      "blender": {
+        "version": "5.2.1 LTS",
+        "build": "9e2066aef7ef"
+      },
+      "dome": {
+        "geometry": "c0780c4a1a3c25b1229e3c2561c6861b82b78673f18a288e333dd0dc4bfcf0d9",
+        "glb": "052d67935d69595401b63266650cc963d0f1a01222ff0cbcafebb0dfcca0edaf",
+        "attributes": "86917c568d57d4fc5866e6ac70c634c693737f84700c98135b83aaf027b1a208",
+        "repeat": true,
+        "triangles": {
+          "Painted_Bark": 2782,
+          "Painted_Foliage": 4200
+        },
+        "budget": {
+          "wood": 2782,
+          "crown": 224,
+          "hanging": 420,
+          "triangles": 6982
+        },
+        "height_m": 10.0,
+        "lowest_card_m": 0.40323246843638555,
+        "static_roots": 75,
+        "contact": {
+          "maximum_error_m": 5.020328420452747e-07,
+          "minimum_alpha": 240,
+          "passed": true
+        },
+        "wind": {
+          "cards": 1932,
+          "fixed_roots": 8,
+          "max_basis_distance_m": 7.821796752094143e-07,
+          "max_pivot_residual_m": 8.811558184205354e-07,
+          "max_wave_residual": 3.2482938634899317e-08,
+          "rest_identical": true,
+          "motion_mae": {
+            "apagado": 20.625586263020832,
+            "inverso": 25.5356591796875,
+            "tarde": 17.424055338541667
+          }
+        }
+      },
+      "optimized": {
+        "geometry": "69fa87b6340483d94e47fcf60eaa8591e587430c13f394a7b21c2cb8400ccafa",
+        "glb": "e41ba6ce8c3a679dda2280033db970c9ab91fdadde75c2e5c6a36cc5de89f918",
+        "attributes": "99a2b11767fa106228918e6c7586b8df4e3d3eb529a70fd0cf16a575e0091f92",
+        "repeat": true,
+        "triangles": {
+          "Painted_Bark": 2350,
+          "Painted_Foliage": 4644
+        },
+        "budget": {
+          "wood": 2350,
+          "crown": 272,
+          "hanging": 446,
+          "folds": 168,
+          "triangles": 6994
+        },
+        "height_m": 10.0,
+        "lowest_card_m": 0.39779163450968996,
+        "static_roots": 75,
+        "contact": {
+          "maximum_error_m": 4.5157975608343707e-07,
+          "minimum_alpha": 240,
+          "passed": true
+        },
+        "wind": {
+          "cards": 2154,
+          "fixed_roots": 8,
+          "max_basis_distance_m": 5.885871814532718e-07,
+          "max_pivot_residual_m": 8.61619808966868e-07,
+          "max_wave_residual": 3.2482938634899317e-08,
+          "rest_identical": true,
+          "motion_mae": {
+            "apagado": 19.461900390625,
+            "inverso": 24.221275390625,
+            "tarde": 16.35001171875
+          }
+        }
+      },
+      "detail": {
+        "geometry": "b7d37e4402fd9dda6dfe5531f52998a05ee2383af7d3ce5065a379aa6bb53cf1",
+        "glb": "77b711f6900d09ca0ed2cc9b61a945c9216cd7814c184a16ab1ee567fcce9f03",
+        "attributes": "d27070e687ab354722807e38c412c9bf3d3320f2743c17329c9f96256ec3c140",
+        "repeat": true,
+        "triangles": {
+          "Painted_Bark": 4294,
+          "Painted_Foliage": 7512
+        },
+        "budget": {
+          "wood": 4294,
+          "crown": 320,
+          "hanging": 600,
+          "folds": 996,
+          "triangles": 11806
+        },
+        "height_m": 10.0,
+        "lowest_card_m": 0.3926507236457221,
+        "static_roots": 75,
+        "contact": {
+          "maximum_error_m": 4.789799175288888e-07,
+          "minimum_alpha": 240,
+          "passed": true
+        },
+        "wind": {
+          "cards": 2760,
+          "fixed_roots": 8,
+          "max_basis_distance_m": 4.98620929943336e-07,
+          "max_pivot_residual_m": 8.549502251282529e-07,
+          "max_wave_residual": 3.2482938634899317e-08,
+          "rest_identical": true,
+          "motion_mae": {
+            "apagado": 20.510552408854167,
+            "inverso": 24.84112337239584,
+            "tarde": 16.622167643229165
+          }
+        }
+      }
+    }
+  },
+  "sources": {
+    "blender/export_willow_cascade.py": "5bdf2e32cc8a9c3fb1ff096832e298bfbaf63b2b38fc449130f325561f5e45c0",
+    "configs/verification/willow-dome.json": "3d3371e82fd6462ef07e119e289b32992112fa0a1547cc158f14ce02e5bec048",
+    "configs/verification/willow-layers.json": "43bf7cea87baedb9d6817c39b65ba635cd0018cb4f0fc438f74b1a69c9372101",
+    "godot/willow/bake.gd": "25492ef8ad2b3cfabe6b1823095496831cdce847d5a765dcb7fb24dc81840bee",
+    "godot/willow/dome_review.gd": "a083c0e8dbbd023811ef5ebe619905dbb6c02efc79e7c2583b57d9de2a912532",
+    "godot/willow/layers_review.gd": "43569967a306492b5ee09c8b5a00dd11c449d4b8892f73f01fb73a9c64784e4c",
+    "godot/willow/leaves.gdshader": "0cde1adb18585332e4b566f41cf886f8685aca8dadedfa308390140a11131e9f",
+    "godot/willow/project.template": "eec7d5cced8966d1ed173a7272883cc71ff3f16ca812d50798ae9bad729a2048",
+    "godot/willow/review.gd": "4d89f83179d09655327de42118a795797d0036770b1d54146017c851c6a867e6",
+    "godot/willow/viewer.gd": "fdb8322ecd7ebdb818c8e05359211c7dce0a685dbfe803ef323719bb78802370",
+    "godot/willow/viewer.tscn": "9f659b4c91799626792fe0276459799e14ab11a1e2e113aa6ac2d2ec7a201da1",
+    "godot/wind/bake.gd": "0b6a8b9550de78786eb5cb182d17effb364995460a532153c17e5b70e7dbf042",
+    "godot/wind/bark.gdshader": "f7d09522e844228adecb466a9000767b1c302f54b8c93682fa68c090e3628aaf",
+    "godot/wind/environment.gd": "d33b19a873ccaf0902a3e18b7c960f69a211f2de2bafd6dcdddd401cc9f2e5e1",
+    "godot/wind/leaves.gdshader": "18c197896e2573001a0bf2da07c4209e3b43d2f66659af82b1e6b6350aff6467",
+    "godot/wind/motion.gdshaderinc": "3d2876c30489dc65d4345c1f253cfc4967bc3241362ca280a732056fd8683047",
+    "godot/wind/project.template": "e45abdd4e116ec44e67d6de4750cd5ff1706f3cecb2390fcb7214ee9ae7726f4",
+    "godot/wind/review.gd": "9d563a9ccc992c231ceaad2464417d45d185ef58ca2801ab4e0c3214c6f4e3b1",
+    "godot/wind/viewer.gd": "4416b967936ce663a448827d8f4f53581b3b1669fa5b8b527e8f7ae076f5aa6d",
+    "godot/wind/viewer.tscn": "15546304e6b75580ba439466b1bae01b7d9a30ff82dbb6a9710125e95a40cfa4",
+    "scripts/oak_wind.py": "1af197cdf32462da9ac4f252cebdb38e36ec2d0eb56bac9e516c2f5d500cc33c",
+    "scripts/willow_cascade.py": "996b43f236b435a8344aaad65c7c6231a5e3f7da2b0911da36a08568778bdfc9",
+    "scripts/willow_layers.py": "78254e6c6f8cbe530b2230359cc7243314bda42aa30b361a948ea40421b49a83",
+    "src/treegen/oak_wind.py": "632854b7dcf4f9be70d9d9b9a316341956c79ceaf31f8d00cc717c0524ff95c7",
+    "src/treegen/oak_wind_evaluation.py": "fea8a6982eac624f1ee079a8b6d3ec1f526b2d2380e2bbb4d013e469b1ddc4db",
+    "src/treegen/willow.py": "ebf75f3fcede8c42efd0b4270995bf0d168a022d5d02d894163393bafd277e9b",
+    "src/treegen/willow_cascade.py": "b3b17e9784b607e82403050bdb9535509987a562f8014a2dc088f932ccbccf01",
+    "src/treegen/willow_dome.py": "2dbf4ed41b25a465af74eaf6f55bd0f1591486cd348a7bbc753503e4b6f83f33",
+    "src/treegen/willow_layers.py": "5708c30b19bee02c3910a084de952a1418845a41aff743008fa24d0a2230030f",
+    "src/treegen/willow_v2.py": "5734c5e48e69e7550474cca4188fb65f51e6d6faeaf6d819c0416737c1c41a38",
+    "src/treegen/willow_wind.py": "94755d301081ad9af783499f76900fbc131181534748970667a5b25cc873adfd"
+  },
+  "godot": [
+    "Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org",
+    "OpenGL API 3.3.0 NVIDIA 595.112.07 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 5060"
+  ],
+  "captures": {
+    "7100-detail-apagado.png": "6d50bfa44558f0ecf40896bd5cf908c607a3506c402373271b71c86ea0c96b83",
+    "7100-detail-cerca.png": "abc650f92f3806c494d8cf28962d19154e18c82a68342a6bc15f2a10a1376cfd",
+    "7100-detail-copa.png": "19641d38bf0f9bf38d2fd49a8eb0704d29367b6780f4933bf935e8696c6a7d3f",
+    "7100-detail-dorso.png": "3f171170c542fde174803034f73707a4a29e3d04b62bf29db3921dd31149fc92",
+    "7100-detail-frente.png": "6d50bfa44558f0ecf40896bd5cf908c607a3506c402373271b71c86ea0c96b83",
+    "7100-detail-inverso.png": "42573102f9b3a59a5e5a07dc49adafc92676175214bde88acad5759d5a7b2dbc",
+    "7100-detail-madera.png": "1a41b5813c49d1b6cc1b64f901c904517a1f305d163a3bfdeb4fb3a0ed2b3d65",
+    "7100-detail-perfil.png": "82bf03b30b3315cf963e959762df03f59b3d56a6f529c20ca66d1f36e622f468",
+    "7100-detail-sombra.png": "393cd9b7abf8c7cab8e20ee98ecf2360a910b5efb682c6f803a689a918b354f6",
+    "7100-detail-tarde.png": "233ad908aad5ff0a33667bf976858237faf9c81a57f1f3f48ad13cee9257f06a",
+    "7100-detail-viento.png": "c0315fe7f5b7a128cf9b39ea217935572615fe450be0e7719693441a4d6b4a2b",
+    "7100-dome-apagado.png": "63f54058908af597384b5b3d7d63a0e51140a0e921fb8e225c4513173ffd5004",
+    "7100-dome-cerca.png": "a126eacc9ca300781db7a4611ea1e2ea585424f57a188797bea8d206d08afc4f",
+    "7100-dome-copa.png": "4fe751756df29efc9067e724bfb7ec7fb6d36cc256e8559b57d6f41895402861",
+    "7100-dome-dorso.png": "b28d9b8b3775172121cf43443eb98ae97c1c2e3a61d13293df14c26e14534ea6",
+    "7100-dome-frente.png": "63f54058908af597384b5b3d7d63a0e51140a0e921fb8e225c4513173ffd5004",
+    "7100-dome-inverso.png": "d79cfc6c0887dcd1cfc3483a4b9f4e7b9d721dc08c687336a472d3a29d50cf7f",
+    "7100-dome-madera.png": "0890622af1631a9b5ef47e2f899b82cab33f9e081daccaa011d033b857470005",
+    "7100-dome-perfil.png": "e03244fdcfb4230bd1508ed1dacff81b6c9fb41d5e950c76726170b84b1969d1",
+    "7100-dome-sombra.png": "c1db1fa8d05949684121f4ebd39e014f58887ba596c8a0116396d4f48f991e50",
+    "7100-dome-tarde.png": "0a72db9b535be582365d1a0205f44dd4dbd681df6d7815829244ba8f26154e15",
+    "7100-dome-viento.png": "fe4f71c9bb55e40a69affb20c0b871264a990d4873291c7d0a2982f15bcbcdb9",
+    "7100-optimized-apagado.png": "8041d2799d69f54556cbcef71460338711b786bde73f9b9276cfcf49fe6f01d6",
+    "7100-optimized-cerca.png": "51db1fb50a48758d0198bce1878f1644d9ed2a7d1aac1b33ec6feb7eecdc5901",
+    "7100-optimized-copa.png": "5fa0839e6d631c605c02194f9dd427fb73a056f0011bcd3b01ef826180111a08",
+    "7100-optimized-dorso.png": "f0385e9899db9a6b95ec65033e6ff9dea370af4cbf12946d2d7d309af5a9d6c6",
+    "7100-optimized-frente.png": "8041d2799d69f54556cbcef71460338711b786bde73f9b9276cfcf49fe6f01d6",
+    "7100-optimized-inverso.png": "849ddc4240d5560ed364f6f7fe7cca7ef017773d4cd5e7870821d4ef46ca3c62",
+    "7100-optimized-madera.png": "84e91876d9210e48c0f0a14e8c35b2b23911012d4f473d9e2ac9addafbebec61",
+    "7100-optimized-perfil.png": "1853abbd929dfcb4626bc82336b786a6e5243ce94a6bae14554be22a224fa1f9",
+    "7100-optimized-sombra.png": "0dbcae9a2c7d930aaee5174334803a6624005885155b82890b6020454d5c8232",
+    "7100-optimized-tarde.png": "410e3c5122bdc3966133d6c61ca302fb2b0b688a45507b0ae22944def9d61241",
+    "7100-optimized-viento.png": "53023b1d4d29161fd8edae11c579aa9b25adde48fcb81a8a8e6e5333a2905427",
+    "7101-detail-apagado.png": "a901f83fe140efcb22c7f1fcec4255a732ab225888905f5583f6ac8f9c73e539",
+    "7101-detail-cerca.png": "d8ca57c923b6377182e1bf43bb2623519a2666314a4befea839fd025322849af",
+    "7101-detail-copa.png": "6731fddd85d3ba4c2ee5e247d7a73c5775e44e5587164b9c272f6cdd751f3b9f",
+    "7101-detail-dorso.png": "b6d0f8b35720850a6badcdc8e36764f36c56eae88ae383a736379acd4f2c3553",
+    "7101-detail-frente.png": "a901f83fe140efcb22c7f1fcec4255a732ab225888905f5583f6ac8f9c73e539",
+    "7101-detail-inverso.png": "e6ae59482d8482b8a670fa68059af4b3b8b6cd9c1526385ca553111e66ebe3ce",
+    "7101-detail-madera.png": "0e447e8dd6f8a77c26474485fe2d48ff6772e13be12c423b5550b63e9298ea46",
+    "7101-detail-perfil.png": "5d8951b9c676c02816cd487ce40cb7c9591732b6702069ebfe36c02973877c1e",
+    "7101-detail-sombra.png": "b094da2bc5d77f08725e1113f3befa77505eaaceba789818d0ffdd2d152cf2d5",
+    "7101-detail-tarde.png": "f93a1437a3350443631caf77b3d1cdbc9472df4aa129721b426730d8c0fb030d",
+    "7101-detail-viento.png": "df6e1d23875b26ed5bb2ac83397d42a968b1fcd31032326db9e6145dc1608d34",
+    "7101-dome-apagado.png": "d215449a497f2a5e4266490b3669b753b8dd6fbe6a6722f5f35def6545fc2cc4",
+    "7101-dome-cerca.png": "f8808fdc76b07f1272fd0d5ec0bd78f018d18c8c70d61c2b9887e320d9fab2ae",
+    "7101-dome-copa.png": "651ce3e5fa25821c683195d72e469982b43e260bbbcecf5071754e4f5352b1e2",
+    "7101-dome-dorso.png": "004a5600b4e945e6ff385093b3c158bd5eb34a68ced4c21d88977907930b28c2",
+    "7101-dome-frente.png": "d215449a497f2a5e4266490b3669b753b8dd6fbe6a6722f5f35def6545fc2cc4",
+    "7101-dome-inverso.png": "1cee3c408e9680455d7ba5bc6ee167ac2868efc43cf1127d4a93be0b1b502104",
+    "7101-dome-madera.png": "3ffd10f01563109b119434a5686d128c71d787d2590062e0afcccf87823d4349",
+    "7101-dome-perfil.png": "35eae394fc8ed65742f1764899b6cc8752948c6f5faa94da91bf84551c04dc44",
+    "7101-dome-sombra.png": "a6a44cd54b00df39ea6faa7021f3466ce0c2e8eddbcb2560b713f04eb6837e3a",
+    "7101-dome-tarde.png": "5b8314d3938bac356c9313dcac7ac2f21bdd7465c24c8a7accb0cf310c1d76f7",
+    "7101-dome-viento.png": "b481d1ffb6dc1eaac02028432cceea3c2dde4bfcb67f419c1f620cddb6523950",
+    "7101-optimized-apagado.png": "5f820e60a667949b9df5fc5258f9eab508ea7f8209a698579025e6b80ea32cdf",
+    "7101-optimized-cerca.png": "cfa0360fd51bc3c80d1839d2ae2074062b7ea6449a357aece29ec00698caa6c7",
+    "7101-optimized-copa.png": "016daee8b2a2f7ede5f5a72780d65fec0d3135ebbb2e5034fba4af183a67de9c",
+    "7101-optimized-dorso.png": "a4d9865226f136296a9e3d909d9d18e29c1f3762a55b6e94be0f93f4ed791e65",
+    "7101-optimized-frente.png": "5f820e60a667949b9df5fc5258f9eab508ea7f8209a698579025e6b80ea32cdf",
+    "7101-optimized-inverso.png": "cef25af2a8b7087e06d0b0bbed27038668205f34e2666d4b86e0f7312d2b39e5",
+    "7101-optimized-madera.png": "e81bf49e163866d4dec49491b833a8e7cc4d01f328f6701af5d3249e5cbc3a8c",
+    "7101-optimized-perfil.png": "9bb68142d30c523f4221700c0d3cd17e7d074cd983766a3f962d3797fe21eb2b",
+    "7101-optimized-sombra.png": "c9cd4f1628cb0798f337a194e0576f7113e958eed06bdbfda7829a51ca9413d5",
+    "7101-optimized-tarde.png": "7594dc62760cdf1e41fe079ccb10359ac134e65c3bef609a59574daeb6772059",
+    "7101-optimized-viento.png": "e3e78c82eccd091773d40c69b89eb6252fd84a48d297291ff304c99e5b602c0a",
+    "7102-detail-apagado.png": "ab0e7f097ec68c828be3903ba269ba47a228071deb4d8bf44116cfa33024c670",
+    "7102-detail-cerca.png": "e270794af2f723dca447984a5f3f9728ece550fb532de871f590baa86ec4fda4",
+    "7102-detail-copa.png": "f0f1fa1d13e576b305dff8f9fa9d6789e4ae66e718a4be5539a0d2d20d58b81b",
+    "7102-detail-dorso.png": "a53fb929d67abe38cdfe0e47756a15db7abcdafb5e4bcfa4be47fb0272676aa9",
+    "7102-detail-frente.png": "ab0e7f097ec68c828be3903ba269ba47a228071deb4d8bf44116cfa33024c670",
+    "7102-detail-inverso.png": "203f6c32de0a7aca622d992912e9a19ffb780c35ae940ab2afdd92eb99767e26",
+    "7102-detail-madera.png": "76d415592501eaa6308ef9e11ba8957ed7e19e15b11e5bdc0704f09c0e9710e2",
+    "7102-detail-perfil.png": "0ec77e5f186320cee19ad615331003499380326f6f10a79bad8c4421d36df5d6",
+    "7102-detail-sombra.png": "7afa3291aa733ac6d62907cb1422c5100531f8143c94347118965f1e507cf6cb",
+    "7102-detail-tarde.png": "7213ba55a83a99291298ab727fc691335606aa5f243afc10ccf952a20bd8eb6f",
+    "7102-detail-viento.png": "09264de13471377dc79511428132f17a6251e6457e69945f2d834102a5b58098",
+    "7102-dome-apagado.png": "d6fb73cf2690537414d9238b0448b5f36acb266722426a0bc067f63a290ffa37",
+    "7102-dome-cerca.png": "6725b933b49c304aced943dbae75bf6f8bf5d98e6d12be30fb9f35bbc048d4c1",
+    "7102-dome-copa.png": "b80fb572844907058bf9020190ff77f3f61e7e6dca353cb639e62d452aceffe4",
+    "7102-dome-dorso.png": "2cacb7f4cdfa0c88309d7c53203fc0da245e821d0220d6935868b38eca34acfe",
+    "7102-dome-frente.png": "d6fb73cf2690537414d9238b0448b5f36acb266722426a0bc067f63a290ffa37",
+    "7102-dome-inverso.png": "fd249b4bdd4661856fdfc6088645c292d9f9be39c73a3dd38a6941d971d6c935",
+    "7102-dome-madera.png": "ee01a25a175b8c4ac9375841261f7bd7a3e56cdcff26b394b4e887fb6850d33e",
+    "7102-dome-perfil.png": "4a618afb4306a08eac8c445b37e2055fb9821ca11bdd1fbb1dab0134809c480a",
+    "7102-dome-sombra.png": "49100cc979e7bd78645eb86a46b9a44939584c423139d68bc2a59066649d3138",
+    "7102-dome-tarde.png": "f7139e52522f1c993ca91cdb5bb693fcaffa8df2dd98c5eb976ec78e61b97980",
+    "7102-dome-viento.png": "65fb955975901bc273e677e49f9bde332c90092fc8962a84aa0bf686b567c1cf",
+    "7102-optimized-apagado.png": "6d27df944fb899522f7b95f8f0820b4089e4624551507551ca5910db77aec5b1",
+    "7102-optimized-cerca.png": "4a6906230d3e52a2a7149b76421f70b00b5af53ecc1c7cd403fbb6eaf3ddea8a",
+    "7102-optimized-copa.png": "7931608fa5f9e7bff76bcf8c5d30e03102da53111dcd1b42748a488ab5b11614",
+    "7102-optimized-dorso.png": "b7743ecc9a197bca6a253bdd706590582b9d2153cef014e1b1c0d712bbb4c42f",
+    "7102-optimized-frente.png": "6d27df944fb899522f7b95f8f0820b4089e4624551507551ca5910db77aec5b1",
+    "7102-optimized-inverso.png": "8a4595ebbe0d5905e88102c29afe285c337d1d3dc83ae46c14184b6871b83648",
+    "7102-optimized-madera.png": "007c87806ffcaa192be3d50c022cd51b7c7d115dad8be280a0e15e804832a1a6",
+    "7102-optimized-perfil.png": "281812f9652817e37dbcc29c2266b2cff44ca4df7f8109394c95a0513136c774",
+    "7102-optimized-sombra.png": "4702a3b30f01f945a052121b63e1b0e66f907b3e2857d61eacdadea9b0f0138f",
+    "7102-optimized-tarde.png": "0db46fdb8c6399cf6e25fe0e9d4934d79ada362b030fc193c36797c7d949e562",
+    "7102-optimized-viento.png": "44d8a1c60b31f5b216ca92ad9c219b5cf93660bdd85ef7ed9d8d73b3eb8ca21f",
+    "7103-detail-apagado.png": "9a58b3b822ab4ef3c86912b6991cc223a035151ff81f01500b4bc674864adb3a",
+    "7103-detail-cerca.png": "971d4ec53f5320cf89dff9742468576f7b0266c2902e16f90711f04e2a9ec303",
+    "7103-detail-copa.png": "ec9ea2e5aa04a4f5f8851b5b4ec2f0ccf809e8f96344fce287560b76aaa2960b",
+    "7103-detail-dorso.png": "40daa7150820bf0e065e44cef845ca3b206fa428dea582c80a05cae869965d97",
+    "7103-detail-frente.png": "9a58b3b822ab4ef3c86912b6991cc223a035151ff81f01500b4bc674864adb3a",
+    "7103-detail-inverso.png": "4fa05d1716ad98600affbf23a38e3496e5cea50ec339d3ffff4e60db7c04edc9",
+    "7103-detail-madera.png": "5e0188f3838be02579b3f87331b3e566f5752ac4118d0e8ecf0fae6340fc2f21",
+    "7103-detail-perfil.png": "87cc077d0f3eea7deb63ed2fb7e3039d6957a51e84b16cf55876552c7a716678",
+    "7103-detail-sombra.png": "36a1c0c595728b5563a93dc35d62da36e3e2e03da8fa3f8278b8c461fb6754ca",
+    "7103-detail-tarde.png": "cea0faa0e4ac21b067f221cbb574f2869c85907c83c023152c419e27992c7533",
+    "7103-detail-viento.png": "b2028c0031f7af23d7061459e30e628f0ae02927811bea12d6cd59e26349f4fe",
+    "7103-dome-apagado.png": "315d7911a4f92bbb3c15c73ff0989701367f3374e7f03430388ded3aac8cd49d",
+    "7103-dome-cerca.png": "3966d94eab3f6b9c334084a3c17ab802eaa079aa5f45ea4e81aef51d3309a8ec",
+    "7103-dome-copa.png": "5984bb8326150dde36b5eb6226ab864b98f79c91ffbd01359b65ba2766aebee7",
+    "7103-dome-dorso.png": "8ba7b69029b90f8d67f18685f0109902af092012daa18445b0f09301c143a33e",
+    "7103-dome-frente.png": "315d7911a4f92bbb3c15c73ff0989701367f3374e7f03430388ded3aac8cd49d",
+    "7103-dome-inverso.png": "06e0926098f8f8b898f6c786e87bea71ef3d90fea38d33d82239f78debffc471",
+    "7103-dome-madera.png": "3ded65e640f0adf05f676bf0d9e40331ac771ac70d50e329aa40c577a5e7226c",
+    "7103-dome-perfil.png": "3c9162b8706f97c7c88dc9404a790e71fea5f9ad07740736fa917b0c0308ed03",
+    "7103-dome-sombra.png": "e6684cb61a1bbeddb455544b74cec91bbfbe77c3a33631c6d2a8c96ff2c08b32",
+    "7103-dome-tarde.png": "fccb644aa648c6eac0d58b0439aab9378d4533fb54f7d076c7b5447bb6e4b2d4",
+    "7103-dome-viento.png": "4e2ee93653c28647b789719febfdb491bba900ee8a5c07717a510af092c66495",
+    "7103-optimized-apagado.png": "ef0b5994a96c097cbf7e3d65bc83290b177ae963cec81f9494e1e851ae0131fa",
+    "7103-optimized-cerca.png": "652a403c2852e29cbb8bf435e7ac01d623a0d7ff951ba0c143b73a281f2d965a",
+    "7103-optimized-copa.png": "d2312444e80e91523ce972b37fbe3b4193e287b11ae41ad0f0e5a051e3175a4a",
+    "7103-optimized-dorso.png": "74832eff1b8eefe7269e3d25e9a3c28b0b4e03a05762f10b83822205955e30c4",
+    "7103-optimized-frente.png": "ef0b5994a96c097cbf7e3d65bc83290b177ae963cec81f9494e1e851ae0131fa",
+    "7103-optimized-inverso.png": "7b31e6728fe84687b50921d30e10502a3ce254653dac2dc5280addd3befaa4fd",
+    "7103-optimized-madera.png": "98f9e8321e9146957aedcca67592445f9f648ff7889178d621636b8b6255807d",
+    "7103-optimized-perfil.png": "d4c023e6bc09e29fc14b58cf08168c39b2a0a2511688e953f30a3d7b3dec17a8",
+    "7103-optimized-sombra.png": "4abb572b22ebb6e6fc01bce87144f13bbc4e9554cbdee69f995c551abfeb1db5",
+    "7103-optimized-tarde.png": "ee0a0f6aa496134339cee417d59e84f164efa5b26437c5328d2b4803a2c879b8",
+    "7103-optimized-viento.png": "642a3467b503d878240b30c5e1de549131e54c232f70449d9d58231012bce517",
+    "anterior.png": "7e38d3da210fee6e5536bbdbf03b944a88302d34751496dd6cf8b11b4890852c",
+    "calidades.png": "1af5e166b4dbfc945f3c1f9b2c1131d6e7d1b36da9aefe15557c05b7f595d62f",
+    "detalle.png": "f15ea2370adc7127463e2a3633c23c5dd06045649861fb6cefd0b000b404f6bf",
+    "panel.png": "3a44da2057baeecfbbd1d2ba2a578fafa91f77fb7c37407c3139195800abaa3a"
+  },
+  "video": "38ca22aaec9f95e7c043b715ce2ffbbaff071144b8ffc29e21bf087088aa97a1",
+  "artistic_acceptance": "pending-user"
+}

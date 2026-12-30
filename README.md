@@ -9,6 +9,10 @@ revisados de cada versión.
 | --- | --- |
 | Robles aprobados joven, maduro y centenario | 3.2.0, 3.0.0 y 3.5.0 de `roble_copa_ancha` |
 | Robles adaptativos experimentales | 4.0.0–4.5.0, [comparación de dos presupuestos](docs/evidence/roble-adaptativo/informe.md) |
+| Sauce adulto S5 | [Claros entre cortinas frente a S4 en ambas calidades](docs/evidence/sauce-pintado/claros-01/informe.md) · `./scripts/ver-sauce.sh --s5` |
+| Sauce adulto S3 y S4 | [Bóveda, optimizado y detalle con viento](docs/evidence/sauce-pintado/capas-01/informe.md) · `./scripts/ver-sauce.sh --s4` |
+| Sauce adulto con viento, ensayo S2 | [Bóveda frente a 1.1.0](docs/evidence/sauce-pintado/boveda-01/informe.md) · `./scripts/ver-sauce.sh --adulto` |
+| Sauce con viento, muestra de rama | [Comparativa Cascada y visor interactivo](docs/evidence/sauce-pintado/cascada-01/informe.md) |
 | Madera estilizada del roble | [Pinturas y rama de muestra en Godot](docs/evidence/madera/m1/informe.md) |
 | LOD automático en Godot | [Cinco niveles, visor y reproducción](docs/evidence/lod/informe.md) a partir del maduro D |
 | Viento procedural en Godot | Maduro 3100 en E y D · [visor, vídeo y reproducción](docs/evidence/viento/informe.md) |

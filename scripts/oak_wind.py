@@ -71,7 +71,7 @@ def build(out, optimized, detail, video):
         movie(out)
 
 
-def bake_models(out, cases, *, lod=False):
+def bake_models(out, cases, *, lod=False, script=None):
     project = out/'godot'
     godot = os.environ.get('GODOT_BIN', GODOT)
     env = dict(os.environ, XDG_DATA_HOME=str(out/'data'), XDG_CONFIG_HOME=str(out/'config'),
@@ -91,7 +91,8 @@ def bake_models(out, cases, *, lod=False):
                     data = data.replace(original, f'meshes/{field}={new}')
                 settings.write_text(data)
                 (project/(key+'.glb')).touch()
-    script = 'res://lod/bake.gd' if lod else 'res://wind/bake.gd'
+    if script is None:
+        script = 'res://lod/bake.gd' if lod else 'res://wind/bake.gd'
     run([*base, '--headless', '--script', script], out/'bake.log', env)
     return base, env
 

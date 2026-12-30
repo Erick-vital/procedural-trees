@@ -1,0 +1,6 @@
+{
+  "version": "willow-layers-0.1.0",
+  "source": "willow-dome-0.1.0",
+  "optimized": {"triangles_min": 1, "triangles_max": 6999, "materials": 2},
+  "detail": {"triangles_min": 10000, "triangles_max": 12000, "materials": 2}
+}

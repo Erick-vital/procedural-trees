@@ -1,0 +1,15 @@
+{
+  "version": "willow-dome-0.1.0",
+  "source": "sauce_colgante@1.1.0",
+  "foliage": "willow-cascade-0.1.0",
+  "structure": {
+    "height_m": 10.0,
+    "radius_m": 5.35,
+    "trunk_radius_m": 0.54,
+    "lean_m": 0.82,
+    "skirt_min_m": 0.62,
+    "skirt_variation_m": 1.9,
+    "skirt_clearance_m": 3.55
+  },
+  "limits": {"triangles": 6999, "materials": 2}
+}

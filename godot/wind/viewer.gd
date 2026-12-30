@@ -137,6 +137,12 @@ func toggle_pause() -> void:
 
 
 func controls() -> void:
+	wind_controls("ROBLE MADURO     /     3100",
+			["E   ·   Optimizado", "D   ·   Alta calidad", "Comparar ambos"],
+			["Tronco", "Primarias", "Secundarias", "Follaje"])
+
+
+func wind_controls(title: String, choices: Array, layers: Array) -> void:
 	add_child(panel)
 	panel.set_anchors_preset(Control.PRESET_CENTER_RIGHT)
 	panel.grow_vertical = Control.GROW_DIRECTION_BOTH
@@ -152,10 +158,10 @@ func controls() -> void:
 	panel.add_theme_stylebox_override("panel", bg)
 	panel.add_child(column)
 	column.add_theme_constant_override("separation", 8)
-	label(column, "ROBLE MADURO     /     3100", 13, MINT)
+	label(column, title, 13, MINT)
 	label(column, "Viento procedural", 24, INK)
 	column.add_child(selector)
-	for item in ["E   ·   Optimizado", "D   ·   Alta calidad", "Comparar ambos"]:
+	for item in choices:
 		selector.add_item(item)
 	selector.item_selected.connect(select)
 	column.add_child(heading)
@@ -173,7 +179,7 @@ func controls() -> void:
 	column.add_child(grid)
 	for i in 4:
 		var box := CheckBox.new()
-		box.text = ["Tronco", "Primarias", "Secundarias", "Follaje"][i]
+		box.text = layers[i]
 		box.button_pressed = true
 		box.add_theme_font_size_override("font_size", 14)
 		box.toggled.connect(func(on: bool): wind.layers[i] = float(on))
@@ -188,7 +194,8 @@ func controls() -> void:
 	for button in [pause_button, home]:
 		button.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		row.add_child(button)
-	label(column, "Arrastra para girar   ·   Rueda para zoom\nBotón derecho para desplazar\nH  Panel     1 / 2 / 3  Vista", 12, MUTED)
+	var keys := "1 – 7" if choices.size() == 7 else "1 / 2 / 3"
+	label(column, "Arrastra para girar   ·   Rueda para zoom\nBotón derecho para desplazar\nH  Panel     " + keys + "  Vista", 12, MUTED)
 
 
 func _unhandled_input(event: InputEvent) -> void:

@@ -2,11 +2,14 @@
 Última actualización: 2026-12-30.
 ## Situación actual
 
-Fase activa de [consolidación](plans/consolidacion.md). El usuario prefiere conservar las texturas actuales de madera.
-[Madera estilizada M1](docs/evidence/madera/m1/informe.md) queda como estudio sin integrar.
-Muestra de E 3100 con corteza actual, Miel, Siena y Bosque. [Galería local](artifacts/produccion/madera-02/index.html).
-Misma horquilla de 2032 tris y dos materiales. No se han cambiado los árboles completos.
-18 pruebas y 32 capturas Godot revisadas. Tres pinturas reproducibles y cuatro GLB repetidos idénticos.
+Fase activa de [consolidación](plans/consolidacion.md) · Actualización de especies.
+[Sauce S5, claros entre cortinas](docs/evidence/sauce-pintado/claros-01/informe.md) · `./scripts/ver-sauce.sh --s5`
+· [Vídeo](artifacts/produccion/sauce-s5-01/viento.mp4). 7100–7103/17/2718, dos materiales y viento GPU.
+6994 tris en optimizado y 11 806 en detalle por excepción del usuario. 50 pruebas y 16 GLB repetidos.
+[S4 valorado positivamente](docs/evidence/sauce-pintado/capas-01/informe.md) · `./scripts/ver-sauce.sh --s4`.
+S5 deja ver más madera baja en 50/96 vistas y menos en 24. El catálogo conserva 1.1.0.
+[Ensayos previos S1 y S2](plans/consolidacion.md#actualización-de-especies--2026-12-30).
+El usuario conserva las texturas de madera. [M1](docs/evidence/madera/m1/informe.md) queda como estudio sin integrar.
 
 [LOD automático 0.1.0](docs/evidence/lod/informe.md) valorado positivamente por el usuario.
 Maduro D 3100/5/11/22, cinco niveles hasta impostor, 15/35/65/120 m. 12 GLB derivados repetidos idénticos,
@@ -147,7 +150,8 @@ la familia ensayada**, como alternativa explícita a Q3.
 - Limpieza autorizada 2026-11-04: ~15,17 GiB recuperados; entregas y referencias conservadas; registros extensos locales en artifacts. [Inventario y alcance](docs/evidence/mantenimiento/limpieza-20261104/informe.md).
 ## Siguiente paso y pendientes
 
-Por definir el siguiente trabajo. Se aplazan los cambios de textura. Sigue pendiente el arte de D.
+Valorar los claros de S5 frente a S4. Próxima muestra de rama en abedul, seguida del pino.
+Sigue pendiente el arte de D.
 El centenario E deja más huecos que B en 20/20 vistas medidas. Persisten huecos cenitales,
 cambios de dirección en la veta y algunas aristas bajo las ramas.
 
