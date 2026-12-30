@@ -92,7 +92,7 @@ def audit(out):
     print(f'Auditoría de {len(rows)} exportaciones y sus repeticiones correcta', flush=True)
 
 
-def review(out):
+def review(out, *, compare_coverage=False):
     if (out/'verification.json').exists():
         result = read(out/'verification.json')
     else:
@@ -116,6 +116,18 @@ def review(out):
     needle = '\t\t\tcamera.size=shot.camera.ortho_scale'
     assert source.count(needle) == 1
     source = source.replace(needle, needle + '\n\t\t\tcamera.projection=Camera3D.PROJECTION_PERSPECTIVE if shot.camera.get("projection", "orthogonal")=="perspective" else Camera3D.PROJECTION_ORTHOGONAL\n\t\t\tcamera.fov=float(shot.camera.get("fov", 50.0))')
+    if compare_coverage:
+        shutil.copy2(ROOT/'godot/foliage_coverage.gd', project)
+        marker = 'var mat: StandardMaterial3D = source.duplicate()'
+        assert source.count(marker) == 1
+        source = source.replace(marker, marker + """
+            if mat.resource_name == "Painted_Foliage":
+                var tuned = preload("res://foliage_coverage.gd").texture_for(mat.albedo_texture, Vector2i(5,5))
+                check(tuned != mat.albedo_texture, "No se aplicó la cobertura")
+                mat.set_meta("original", mat.albedo_texture)
+                mat.set_meta("tuned", tuned)""".replace('    ', '\t'))
+        source = source.replace("mat.alpha_antialiasing_mode=int(shot", """mat.albedo_texture = mat.get_meta("original" if shot.get("original", false) else "tuned")
+                    mat.alpha_antialiasing_mode=int(shot""".replace('    ', '\t'))
     script.write_text(source)
     names = list(result['cases'])
     lows, highs, entries = [], [], []
@@ -159,6 +171,11 @@ def review(out):
         shot = copy.deepcopy(base)
         shot.update(id=name, wood_only=True)
         shots.append(shot)
+    if compare_coverage:
+        shots = [s for s in shots if not s['id'].startswith('orbit-')]
+        for shot in list(shots):
+            if shot['id'] in ('near', 'medium', 'far'):
+                shots.append(dict(shot, id=shot['id']+'-original', original=True))
     # Ocultar solo las superficies de follaje en las tomas de madera; no crear
     # otra geometría ni derivar contactos de capturas sin alfa.
     needle = '\t\t\tvar settings_rows := []'
@@ -173,6 +190,8 @@ def review(out):
                     ROOT/'godot/review_painted_pine.gd', ROOT/'godot/review_painted_oak_pilot.gd',
                     ROOT/'godot/verify_oak.gd', ROOT/'godot/project.godot', ROOT/'scripts/review_pine_painted.py']},
                 'runtime_adapter_sha256': sha(script)}
+    if compare_coverage:
+        protocol['source_sha256']['godot/foliage_coverage.gd'] = sha(project/'foliage_coverage.gd')
     # Protocolo congelado antes de importar y capturar.
     write(out / 'review-protocol.json', protocol)
     env = dict(os.environ, XDG_DATA_HOME=str(out/'xdg/data'), XDG_CONFIG_HOME=str(out/'xdg/config'), XDG_CACHE_HOME=str(out/'xdg/cache'))
@@ -209,7 +228,7 @@ def review(out):
     (out/'index.html').write_text('<!doctype html><meta charset="utf-8"><title>Revisión de robles</title>'
         '<style>body{font:18px sans-serif;background:#eee9df;margin:24px}img{max-width:100%}a{color:#174a35}</style>'
         '<h1>Revisión de robles</h1><p>Semillas y versiones en el lote. '
-        'Mismas cámaras, luz y perfil. Perspectiva provisional; no es la cámara final del juego. '
+        'Mismas cámaras y luz. Perspectiva provisional; no es la cámara final del juego. '
         'Aprobación artística del lote pendiente.</p>'
         '<p><a href="verification.json">Auditoría</a> · <a href="review-protocol.json">Cámaras y protocolo</a></p>'
         + ''.join('<h2>'+html.escape(label)+'</h2><a href="'+name+'.jpg"><img src="'+name+'.jpg"></a>' for name,label in sections))

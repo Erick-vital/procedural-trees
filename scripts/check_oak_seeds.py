@@ -17,6 +17,8 @@ PROFILES = {
     'centenario': ('consolidacion/centenario', oak_centenarian_production),
     'joven': ('roble-joven-volumen/joven-3100', oak_young_production),
     'maduro': ('consolidacion/maduro', oak_central_production),
+    'espacial': ('consolidacion/espacial', oak_central_production),
+    'hibrido': ('consolidacion/hibrido', oak_central_production),
 }
 
 

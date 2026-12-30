@@ -51,7 +51,8 @@
         "base": {
           "enum": [
             "oak-growth-central@0.1.0",
-            "oak-growth-central@0.2.0"
+            "oak-growth-central@0.2.0",
+            "oak-growth-central@0.3.0"
           ]
         },
         "distribution": {
@@ -169,7 +170,121 @@
     },
     "editable_ranges": {
       "type": "object",
-      "maxProperties": 0
+      "additionalProperties": false,
+      "properties": {
+        "base.first_order": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "minimum",
+            "maximum"
+          ],
+          "properties": {
+            "minimum": {
+              "type": "number"
+            },
+            "maximum": {
+              "type": "number"
+            }
+          }
+        },
+        "base.width": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "minimum",
+            "maximum"
+          ],
+          "properties": {
+            "minimum": {
+              "type": "number"
+            },
+            "maximum": {
+              "type": "number"
+            }
+          }
+        },
+        "base.depth": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "minimum",
+            "maximum"
+          ],
+          "properties": {
+            "minimum": {
+              "type": "number"
+            },
+            "maximum": {
+              "type": "number"
+            }
+          }
+        },
+        "base.lean": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "minimum",
+            "maximum"
+          ],
+          "properties": {
+            "minimum": {
+              "type": "number"
+            },
+            "maximum": {
+              "type": "number"
+            }
+          }
+        },
+        "base.asymmetry": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "minimum",
+            "maximum"
+          ],
+          "properties": {
+            "minimum": {
+              "type": "number"
+            },
+            "maximum": {
+              "type": "number"
+            }
+          }
+        },
+        "base.roundness": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "minimum",
+            "maximum"
+          ],
+          "properties": {
+            "minimum": {
+              "type": "number"
+            },
+            "maximum": {
+              "type": "number"
+            }
+          }
+        },
+        "base.pull": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "minimum",
+            "maximum"
+          ],
+          "properties": {
+            "minimum": {
+              "type": "number"
+            },
+            "maximum": {
+              "type": "number"
+            }
+          }
+        }
+      }
     },
     "default_profile": {
       "type": "string",
@@ -377,6 +492,41 @@
             "preset": {
               "type": "string",
               "const": "presets/oak-growth/0.5.0/maduro.json"
+            },
+            "first_order": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 2
+            },
+            "width": {
+              "type": "number",
+              "minimum": 0.9,
+              "maximum": 1.12
+            },
+            "depth": {
+              "type": "number",
+              "minimum": 0.9,
+              "maximum": 1.12
+            },
+            "lean": {
+              "type": "number",
+              "minimum": -0.14,
+              "maximum": 0.14
+            },
+            "asymmetry": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.32
+            },
+            "roundness": {
+              "type": "number",
+              "minimum": 0.2,
+              "maximum": 1
+            },
+            "pull": {
+              "type": "number",
+              "minimum": 0.15,
+              "maximum": 0.75
             }
           }
         },
@@ -407,7 +557,51 @@
     },
     "overrides": {
       "type": "object",
-      "maxProperties": 0
+      "additionalProperties": false,
+      "properties": {
+        "base": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "first_order": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 2
+            },
+            "width": {
+              "type": "number",
+              "minimum": 0.9,
+              "maximum": 1.12
+            },
+            "depth": {
+              "type": "number",
+              "minimum": 0.9,
+              "maximum": 1.12
+            },
+            "lean": {
+              "type": "number",
+              "minimum": -0.14,
+              "maximum": 0.14
+            },
+            "asymmetry": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.32
+            },
+            "roundness": {
+              "type": "number",
+              "minimum": 0.2,
+              "maximum": 1
+            },
+            "pull": {
+              "type": "number",
+              "minimum": 0.15,
+              "maximum": 0.75
+            }
+          },
+          "minProperties": 1
+        }
+      }
     }
   }
 }

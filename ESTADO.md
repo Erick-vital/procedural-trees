@@ -2,7 +2,16 @@
 Última actualización: 2026-12-29.
 ## Situación actual
 
-Fase activa de [consolidación](plans/consolidacion.md). Las candidatas 3.6.0
+Fase activa de [consolidación](plans/consolidacion.md). El maduro experimental
+3.8.0 incorpora colonización espacial y silueta ajustable. El perfil híbrido
+protege las primarias. [Comparativa, controles y reproducción](docs/evidence/colonizacion/informe.md).
+Se verificaron 62 preparaciones, 12 GLB de comparación, dos repeticiones F4,
+216 capturas Godot y 49 pruebas dirigidas. El adaptador opcional
+`godot/foliage_coverage.gd` conserva cobertura alfa en mipmaps de cuatro atlas.
+Galería local en `artifacts/produccion/copa-38-01/abc/index.html`.
+Persisten huecos cenitales. Revisión artística pendiente.
+
+Las candidatas 3.6.0
 (maduro) y 3.7.0 (centenario) reservan madera para el centro y protegen la copa
 del suelo. Se mantienen las aprobaciones y recetas anteriores. La muestra de
 pasto con separación se activa mediante `--spread`. Ver [resultados y reproducción](docs/evidence/consolidacion/informe.md).
@@ -26,7 +35,7 @@ modelos. [Montaje y restauración](docs/almacenamiento.md).
 ## Avances verificados
 
 [Sistema de blueprints](plans/sistema-blueprints.md): **B0–B5 cerrado técnicamente**.
-Dos tipos al cierre B5; catálogo actual: cinco tipos y 25 recetas, incluido sauce.
+Dos tipos al cierre B5; catálogo actual: cinco tipos y 26 recetas, incluido sauce.
 [F4 lenguaje natural](plans/f4-lenguaje-blueprints.md): **cerrado y aprobado por el usuario**.
 [Arquitectura O5/OF11](plans/arquitectura-roble.md): **familia madura3100–3104 aprobada**; registrada como roble3.0.0 con tres ejes ascendentes. O1–O5/OF8–OF10 históricos conservados.
 [Sauce pintado](plans/sauce-pintado.md): **1.1.0 cerrado y aprobado; 1.0.0 rechazado artísticamente**.
@@ -97,7 +106,7 @@ la familia ensayada**, como alternativa explícita a Q3.
 - Limpieza autorizada 2026-11-04: ~15,17 GiB recuperados; entregas y referencias conservadas; registros extensos locales en artifacts. [Inventario y alcance](docs/evidence/mantenimiento/limpieza-20261104/informe.md).
 ## Siguiente paso y pendientes
 
-Revisar con el usuario los ocho robles de control y las cuatro matas ajustadas
+Comparar primero las siluetas 3.6.0 y 3.8.0. Revisar con el usuario los ocho robles de control y las cuatro matas ajustadas
 antes de cambiar referencias o ampliar el catálogo. Valorar huecos y simetría
 desde arriba, sombras, anchura de hoja y repetición del pasto. Sin aceptación
 artística nueva, especies adicionales ni nuevas mediciones de rendimiento.

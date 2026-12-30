@@ -59,7 +59,51 @@
   "$defs": {
     "overrides": {
       "type": "object",
-      "maxProperties": 0
+      "additionalProperties": false,
+      "properties": {
+        "base": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "first_order": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 2
+            },
+            "width": {
+              "type": "number",
+              "minimum": 0.9,
+              "maximum": 1.12
+            },
+            "depth": {
+              "type": "number",
+              "minimum": 0.9,
+              "maximum": 1.12
+            },
+            "lean": {
+              "type": "number",
+              "minimum": -0.14,
+              "maximum": 0.14
+            },
+            "asymmetry": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.32
+            },
+            "roundness": {
+              "type": "number",
+              "minimum": 0.2,
+              "maximum": 1
+            },
+            "pull": {
+              "type": "number",
+              "minimum": 0.15,
+              "maximum": 0.75
+            }
+          },
+          "minProperties": 1
+        }
+      }
     }
   }
 }

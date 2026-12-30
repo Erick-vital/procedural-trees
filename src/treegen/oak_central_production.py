@@ -11,7 +11,14 @@ from .oak_crossed_production import validate_resources,PATHS
 def check_parameters(parameters,blueprint):
     validate_resources(blueprint['resources'])
     parts=blueprint['components']
-    version='0.12.0' if parts['base']=='oak-growth-central@0.2.0' else '0.11.0'
+    guided = parts['base'] == 'oak-growth-central@0.3.0'
+    controls = set(parameters['base']) - {'height_m', 'preset'}
+    if guided:
+        if controls != {'first_order', 'width', 'depth', 'lean', 'asymmetry', 'roundness', 'pull'}:
+            raise ValueError('Faltan controles de copa')
+    elif controls or blueprint['editable_ranges']:
+        raise ValueError('El componente histórico no admite controles de copa')
+    version='0.11.0' if parts['base']=='oak-growth-central@0.1.0' else '0.12.0'
     if parts['distribution']!='oak-central-groups@'+version or parts['representation']!='oak-central-crossed@'+version:
         raise ValueError('Componentes centrales incompatibles')
     limits=blueprint['limits']
@@ -41,6 +48,8 @@ def resolve(blueprint,instance,name,profile,defaults,parameters,budget):
             'paint_seed':seed['paint'],'resources':copy.deepcopy(blueprint['resources']),
             'appearance':copy.deepcopy(blueprint['appearance']),'limits':copy.deepcopy(blueprint['limits']),
             'budget_upper_bound':budget}
+    if 'first_order' in parameters['base']:
+        result['base_spec']['algorithm_version'] = '0.3.0'
     result['resolved_sha256']=canonical_hash(result)
     return result
 
@@ -59,8 +68,12 @@ def prepare(resolved):
     templates=validate_resources(resolved['resources'])['templates']
     image=Image.open(ROOT/PATHS['foliage']).convert('RGBA')
     prepared=prepare_opaque_samples(prepare_templates(templates,image),image)
-    spec=resolved['canopy_spec'];reserve=600 if resolved['blueprint_definition']['components']['base']=='oak-growth-central@0.2.0' else 0
+    spec=resolved['canopy_spec'];reserve=600 if resolved['blueprint_definition']['components']['base']!='oak-growth-central@0.1.0' else 0
     structure=generate(load_growth_preset(ROOT/spec['preset']),spec['seed'],reserve=reserve)
+    base = resolved['parameters']['base']
+    if 'first_order' in base:
+        from .oak_colonization import colonize
+        colonize(structure, {k:v for k,v in base.items() if k not in ('height_m','preset')})
     result=build(structure,spec,templates,prepared=prepared)
     if result['ledger']['tree_projected_triangles']>resolved['limits']['triangles']:
         raise ValueError('Presupuesto central excedido antes de Blender')

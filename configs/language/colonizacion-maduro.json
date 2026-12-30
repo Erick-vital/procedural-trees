@@ -1,0 +1,33 @@
+{
+  "version": "1.0.0",
+  "request": "Comparar dos formas de colonización sobre la misma semilla de roble maduro.",
+  "origin": "codex-session",
+  "cases": [
+    {
+      "id": "espacial-3100",
+      "seeds": {
+        "base": 3100,
+        "canopy": 17,
+        "paint": 2718
+      },
+      "proposal": {
+        "profile": "espacial",
+        "changes": [],
+        "explanation": "Guiar todas las ramas desde las primarias."
+      }
+    },
+    {
+      "id": "hibrido-3100",
+      "seeds": {
+        "base": 3100,
+        "canopy": 17,
+        "paint": 2718
+      },
+      "proposal": {
+        "profile": "hibrido",
+        "changes": [],
+        "explanation": "Mantener las primarias y guiar las secundarias y sus descendientes."
+      }
+    }
+  ]
+}

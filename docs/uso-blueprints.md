@@ -16,7 +16,7 @@ PYTHONPATH=src python3 -m treegen blueprints
 
 La respuesta lista `id`, `version`, nombre, perfil predeterminado, ruta y hash
 canónico de cada receta registrada en `blueprints/<id>/<versión>.json`.
-Hay cinco tipos y 25 versiones registradas. No hay selección “latest”.
+Hay cinco tipos y 26 versiones registradas. No hay selección “latest”.
 El perfil predeterminado no elige el tipo: se aplica dentro de una receta
 seleccionada explícitamente.
 
@@ -63,6 +63,7 @@ no atribuir garantía visual a todos sus rangos/semillas.
 
 | Objetivo | Receta | Ejemplar existente |
 | --- | --- | --- |
+| Maduro espacial o híbrido, [controles](evidence/colonizacion/informe.md) | `blueprints/roble_copa_ancha/3.8.0.json` | `presets/blueprints/consolidacion/hibrido.json` o `espacial.json` |
 | Maduro con reserva central, candidato | `blueprints/roble_copa_ancha/3.6.0.json` | `presets/blueprints/consolidacion/maduro.json` |
 | Centenario con protección del suelo, candidato | `blueprints/roble_copa_ancha/3.7.0.json` | `presets/blueprints/consolidacion/centenario.json` |
 | Roble de copa libre OF11 aprobado | `blueprints/roble_copa_ancha/3.0.0.json` | `presets/blueprints/roble-central/maduro-3100.json` |

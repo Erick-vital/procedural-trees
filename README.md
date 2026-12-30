@@ -1,6 +1,6 @@
 # Árboles procedurales con blueprints
 
-Python/Blender → GLB → Godot. Cinco tipos y 25 recetas explícitas.
+Python/Blender → GLB → Godot. Cinco tipos y 26 recetas explícitas.
 Para producción se admiten hasta 6999 triángulos y dos materiales. Hay recetas
 históricas que exceden esos límites. La aprobación artística abarca los casos
 revisados de cada versión.
@@ -9,6 +9,7 @@ revisados de cada versión.
 | --- | --- |
 | Robles aprobados joven, maduro y centenario | 3.2.0, 3.0.0 y 3.5.0 de `roble_copa_ancha` |
 | Robles candidatos maduro y centenario | 3.6.0 y 3.7.0 de `roble_copa_ancha`, [consolidación](plans/consolidacion.md) |
+| Roble maduro con colonización espacial | 3.8.0, [comparativa y controles](docs/evidence/colonizacion/informe.md) |
 | Roble parametrizable pintado | `roble_copa_ancha` 2.2.0 |
 | Pino pintado, abedul y sauce | `pino_conico` 2.3.0, `abedul_pintado` 1.0.0 y `sauce_colgante` 1.1.0 |
 | Pasto de muestra | [Experimento aparte](plans/pasto-pintado.md) |
