@@ -16,7 +16,7 @@ PYTHONPATH=src python3 -m treegen blueprints
 
 La respuesta lista `id`, `version`, nombre, perfil predeterminado, ruta y hash
 canónico de cada receta registrada en `blueprints/<id>/<versión>.json`.
-Hay cinco tipos y 26 versiones registradas. No hay selección “latest”.
+Hay cinco tipos y 47 versiones registradas. No hay selección “latest”.
 El perfil predeterminado no elige el tipo: se aplica dentro de una receta
 seleccionada explícitamente.
 
@@ -639,3 +639,51 @@ PYTHONPATH=src python3 -m treegen plan-blueprints blueprints/roble_copa_ancha/3.
 ```
 
 [Comparación y reproducción C6](evidence/roble-centenario/c6/informe.md).
+
+
+## Robles adaptativos del contrato 1.10
+
+[Resultados y reproducción del experimento](evidence/roble-adaptativo/informe.md).
+Cada receta fija una edad y un perfil. El usuario selecciona la versión y las
+semillas de estructura, copa y pintura. Se conserva el perfil híbrido en la
+referencia del maduro.
+
+| Edad | Referencia A | B optimizado | C detalle | D ramillas curvas | E ramillas optimizadas |
+| --- | --- | --- | --- | --- | --- |
+| Joven | 3.21.0 | 4.0.0 | 4.1.0 | 4.6.0 | 4.9.0 |
+| Maduro | 3.22.0 | 4.2.0 | 4.3.0 | 4.7.0 | 4.10.0 |
+| Centenario | 3.23.0 | 4.4.0 | 4.5.0 | 4.8.0 | 4.11.0 |
+
+Los ejemplares en `presets/blueprints/adaptativo/` combinan edad y perfil.
+Ejemplo para generar el maduro de detalle en una carpeta nueva del Toshiba.
+
+```sh
+PYTHONPATH=src python3 -m treegen generate-blueprint blueprints/roble_copa_ancha/4.3.0.json \
+  --instance presets/blueprints/adaptativo/maduro-detalle.json \
+  --output artifacts/produccion/mi-maduro-detalle --no-render
+```
+
+En Godot asignar `godot/oak_bark_import.gd` como script de importación del
+GLB y reimportar para conservar el pigmento de madera y copa. La excepción
+de 10 000–12 000 triángulos se limita a C y D. B y E mantienen 6999 como
+máximo. Las variantes adaptativas emplean dos materiales. Las versiones anteriores siguen disponibles.
+
+
+Para usar el [follaje de ramillas curvas](evidence/follaje-detalle/f8/informe.md)
+elegir la receta D correspondiente y el ejemplar con sufijo `-ramillas`.
+
+```sh
+PYTHONPATH=src python3 -m treegen generate-blueprint blueprints/roble_copa_ancha/4.7.0.json \
+  --instance presets/blueprints/adaptativo/maduro-ramillas.json \
+  --output artifacts/produccion/mi-maduro-ramillas --no-render
+```
+
+Para [ramillas optimizadas](evidence/follaje-detalle/optimizadas/informe.md)
+elegir la receta E y el ejemplar con sufijo `-ramillas-optimizadas`. Conserva
+la madera del control B de la misma edad y semillas.
+
+```sh
+PYTHONPATH=src python3 -m treegen generate-blueprint blueprints/roble_copa_ancha/4.10.0.json \
+  --instance presets/blueprints/adaptativo/maduro-ramillas-optimizadas.json \
+  --output artifacts/produccion/mi-maduro-optimizado --no-render
+```

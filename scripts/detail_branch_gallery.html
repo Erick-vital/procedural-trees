@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roble maduro · Ramillas de detalle</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#faf9f4;color:#253f31;font:16px/1.45 system-ui,sans-serif}
+main{max-width:1700px;margin:auto;padding:clamp(16px,3.4vw,60px)}
+header,nav,.caption,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.caption,footer{justify-content:space-between}
+small{font-size:12px;font-weight:650;letter-spacing:.16em;color:#556d53}
+h1,h2{font:400 clamp(32px,3.7vw,58px)/1.25 Georgia,serif;margin:6px 0;letter-spacing:-.03em}
+h2{font-size:clamp(22px,2vw,34px)}
+nav{margin:22px 0;gap:6px}
+button{color:inherit;background:transparent;cursor:pointer;font:inherit;font-size:14px;border:1px solid #ced4c9;border-radius:24px;padding:8px 17px}
+button[aria-pressed=true]{color:white;background:#234636;border-color:#234636}
+section{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4vw}
+article,footer{border-top:1px solid #bbc7b9;padding-top:10px}
+a{color:inherit;text-underline-offset:3px}
+img{display:block;width:100%;aspect-ratio:1;border-radius:5px;cursor:zoom-in;margin:10px 0}
+span,footer,.files{font-size:14px;color:#53675a}
+.files{display:flex;gap:14px;align-items:center}
+.files a:first-of-type{margin-left:auto}
+footer{margin-top:30px}
+@media(max-width:800px){section{grid-template-columns:1fr;gap:24px}nav{position:sticky;top:0;background:#faf9f4;padding:10px 0}button{padding:6px 11px}}
+</style>
+<main>
+<header><div><small>ROBLE MADURO　 /　 F2 + F3　 /　 SEMILLA 3100</small>
+<h1>Una rama, tres follajes</h1></div>
+<div>24 grupos · 72 láminas por rama<br><span>Godot 4.7.2 · Misma madera, cámara y luz</span></div></header>
+<nav aria-label="Vista de la rama"></nav>
+<section></section>
+<footer>Selecciona una captura para abrirla a 900 × 900 px. Usa ← y → para cambiar de vista.
+<a href="control.json">Ver mediciones</a></footer>
+</main>
+<script>
+const views={frente:"Frente",punta:"Detalle de punta",lateral:"Perfil",arriba:"Desde arriba",debajo:"Desde abajo",reverso:"Reverso",sombra:"Sombra",madera:"Solo madera"};
+const variants=__VARIANTS__;
+const section=document.querySelector("section"),nav=document.querySelector("nav");
+let current=0;
+function show(n){
+  const keys=Object.keys(views);
+  current=(n+keys.length)%keys.length;
+  const view=keys[current];
+  [...nav.children].forEach((b,i)=>b.setAttribute("aria-pressed",i===current));
+  section.innerHTML=Object.entries(variants).map(([key,entry])=>{
+    const src="captures/"+key+"--"+view+".png",model="models/"+key+"/tree.";
+    return `<article><div class="caption"><h2>${entry.title}</h2><span>${entry.total} tris</span></div>
+      <a href="${src}"><img src="${src}" alt="${entry.title} · ${views[view]}"></a>
+      <div class="files">${entry.leaves} tris de follaje<a href="${model}glb" download>GLB</a><a href="${model}blend" download>Blender</a></div></article>`;
+  }).join("");
+}
+Object.values(views).forEach((name,i)=>{
+  const b=document.createElement("button");b.textContent=name;b.onclick=()=>show(i);nav.append(b);
+});
+document.addEventListener("keydown",e=>{if(e.key==="ArrowRight")show(current+1);if(e.key==="ArrowLeft")show(current-1)});
+show(0);
+</script>
+</html>

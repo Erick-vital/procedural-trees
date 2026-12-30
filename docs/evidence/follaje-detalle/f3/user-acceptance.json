@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-30",
+  "status": "accepted",
+  "user_message": "si me gusta, continua",
+  "scope": "Atlas de ramillas 0.1.0 y rama curva del maduro 3100, tercera columna del estudio F3. Autoriza integrar en los robles de detalle. La revisión artística de árboles completos queda pendiente.",
+  "atlas_sha256": "8e8109521548e0694ae821a84a9e98e1c71a7405e0b92dd0b962ef6aa34d3ee6",
+  "branch_glb_sha256": "99826ace44a535eb3c1500c627515edc6b878e2723f3678ff0f35b87fbc951a0",
+  "evidence": "docs/evidence/follaje-detalle/f3/control.json"
+}

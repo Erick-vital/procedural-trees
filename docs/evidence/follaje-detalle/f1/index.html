@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Estudio de follaje · Roble</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f5ef;color:#233e32;font:16px/1.45 system-ui,sans-serif;--paper:#e9e8df}
+main{max-width:1600px;margin:auto;padding:2.3vw 3.4vw}
+header,nav,.label,.mini{display:flex;align-items:center;justify-content:space-between}
+header{gap:12px;flex-wrap:wrap;margin-bottom:1.6vw}
+small{font-weight:650;font-size:12px;letter-spacing:.16em;color:#516750}
+h1,h2{font-family:Georgia,serif;font-weight:400;margin:0;line-height:1.2}
+h1{font-size:clamp(32px,3vw,52px);letter-spacing:-.03em}
+nav{gap:4px;border:1px solid #ced4c9;border-radius:24px;padding:4px}
+button{font:inherit;font-size:14px;background:none;color:inherit;cursor:pointer;padding:7px 16px;border:0;border-radius:20px}
+button[aria-pressed=true]{background:#234636;color:white}
+section{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6vw}
+article{border-top:1px solid #bbc7b9;padding-top:14px}
+.label{margin-bottom:12px;gap:6px}
+h2{font-size:clamp(21px,1.95vw,32px)}
+b{font:600 14px system-ui;color:#386244;margin-right:10px}
+span{font-size:13px;color:#53675a}
+a{display:block;background:var(--paper);border-radius:5px;cursor:zoom-in}
+a img{display:block;width:100%;padding:3.5%;aspect-ratio:1}
+.mini{gap:12px;justify-content:center;background:var(--paper);margin-top:6px;padding:8px;border-radius:5px}
+.mini img{width:min(22%,96px);height:auto}
+.mini img:nth-child(2){width:min(11%,48px)}
+.mini img:last-child{width:min(5.5%,24px)}
+p{margin:12px 0 6px;font-size:15px}
+footer{border-top:1px solid #bbc7b9;padding-top:12px;margin-top:18px;font-size:13px;color:#53675a}
+@media(max-width:760px){section{grid-template-columns:1fr;gap:24px}main{padding:20px}header{margin-bottom:22px}}
+</style>
+<main>
+<header>
+<div><small>ROBLE　 /　 FOLLAJE DE DETALLE　 /　 F1</small><h1>Tres pinturas de ramilla</h1></div>
+<nav aria-label="Fondo de las muestras">
+<button data-bg="#e9e8df" aria-pressed="true">Marfil</button>
+<button data-bg="#99b8cc" aria-pressed="false">Cielo</button>
+<button data-bg="#1e302d" aria-pressed="false">Sombra</button>
+</nav>
+</header>
+<section>
+<article>
+<div class="label"><h2><b>A</b>Botánica</h2><span>23 % de cobertura</span></div>
+<a href="a-botanica.png"><img alt="Ramilla abierta con hojas oliva separadas y nervios finos" src="a-botanica.png"></a>
+<div class="mini"></div>
+<p>Hojas separadas, nervios finos y tallo visible.</p>
+</article>
+<article>
+<div class="label"><h2><b>B</b>Pincel plano</h2><span>28 % de cobertura</span></div>
+<a href="b-pincel.png"><img alt="Ramilla de hojas verdes con pliegues marcados y puntas doradas" src="b-pincel.png"></a>
+<div class="mini"></div>
+<p>Pliegues marcados, verdes fríos y puntas doradas.</p>
+</article>
+<article>
+<div class="label"><h2><b>C</b>Bosque antiguo</h2><span>38 % de cobertura</span></div>
+<a href="c-bosque.png"><img alt="Ramilla con tres masas densas de hojas oscuras y bordes ocres" src="c-bosque.png"></a>
+<div class="mini"></div>
+<p>Hojas superpuestas, sombras profundas y bordes ocres.</p>
+</article>
+</section>
+<footer>Abre cada pintura para ver el PNG original. Las miniaturas comparan la silueta a escala reducida. La cobertura indica la fracción del lienzo con opacidad superior al 50 %.</footer>
+</main>
+<script>
+const controls=document.querySelectorAll('button')
+for(const button of controls)button.onclick=()=>{
+ document.body.style.setProperty('--paper',button.dataset.bg)
+ for(const el of controls)el.setAttribute('aria-pressed',el===button)
+}
+for(const article of document.querySelectorAll('article')){
+ const sample=article.querySelector('img')
+ for(let i=0;i<3;i++){
+  const copy=sample.cloneNode()
+  copy.alt=''
+  article.querySelector('.mini').append(copy)
+ }
+}
+</script>
+</html>

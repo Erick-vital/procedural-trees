@@ -1,0 +1,82 @@
+{
+  "reference": "924da1a80117ad90ab376f7629c6e79d8c37f8b18ef901b7f71a7b909f209975",
+  "seeds": {
+    "base": 3100,
+    "canopy": 17,
+    "paint": 2718
+  },
+  "branch": "p:5/1",
+  "groups": 24,
+  "axes": 9,
+  "versions": {
+    "actual": {
+      "contact_error_m": 5.157468223012315e-07,
+      "triangles": {
+        "Painted_Bark": 275,
+        "Painted_Foliage": 144
+      },
+      "sha256": "0461bc1476c039a2edbb796eb0cfd746c9b6cfcea8b182c2b35ac8e25bff5538",
+      "silhouette_px": {
+        "frente": 148921,
+        "arriba": 151451,
+        "reverso": 139302,
+        "lateral": 186036,
+        "debajo": 129395
+      }
+    },
+    "plana": {
+      "contact_error_m": 4.681915287733956e-07,
+      "triangles": {
+        "Painted_Bark": 275,
+        "Painted_Foliage": 144
+      },
+      "sha256": "2130d7526f140914f46f30c561751932d52430f2ae1a7fe6344c64cce7a64873",
+      "silhouette_px": {
+        "frente": 138031,
+        "arriba": 141265,
+        "reverso": 120923,
+        "lateral": 154453,
+        "debajo": 107549
+      }
+    },
+    "curva": {
+      "contact_error_m": 4.681915287733956e-07,
+      "triangles": {
+        "Painted_Bark": 275,
+        "Painted_Foliage": 186
+      },
+      "sha256": "99826ace44a535eb3c1500c627515edc6b878e2723f3678ff0f35b87fbc951a0",
+      "silhouette_px": {
+        "frente": 137274,
+        "arriba": 138183,
+        "reverso": 116593,
+        "lateral": 155295,
+        "debajo": 99787
+      }
+    }
+  },
+  "atlas": "8e8109521548e0694ae821a84a9e98e1c71a7405e0b92dd0b962ef6aa34d3ee6",
+  "tiles": {
+    "3": 2,
+    "4": 12,
+    "9": 7,
+    "6": 8,
+    "7": 9,
+    "12": 2,
+    "5": 10,
+    "15": 1,
+    "8": 2,
+    "14": 4,
+    "0": 6,
+    "10": 3,
+    "13": 3,
+    "1": 1,
+    "2": 1,
+    "11": 1
+  },
+  "projected_triangles": 11999,
+  "godot": "4.7.2-stable (official)",
+  "renderer": "gl_compatibility",
+  "captures": 24,
+  "blender": "5.2.1 LTS"
+}

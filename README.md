@@ -1,6 +1,6 @@
 # Árboles procedurales con blueprints
 
-Python/Blender → GLB → Godot. Cinco tipos y 26 recetas explícitas.
+Python/Blender → GLB → Godot. Cinco tipos y 53 recetas explícitas.
 Para producción se admiten hasta 6999 triángulos y dos materiales. Hay recetas
 históricas que exceden esos límites. La aprobación artística abarca los casos
 revisados de cada versión.
@@ -8,6 +8,9 @@ revisados de cada versión.
 | Uso | Receta |
 | --- | --- |
 | Robles aprobados joven, maduro y centenario | 3.2.0, 3.0.0 y 3.5.0 de `roble_copa_ancha` |
+| Robles adaptativos experimentales | 4.0.0–4.5.0, [comparación de dos presupuestos](docs/evidence/roble-adaptativo/informe.md) |
+| Robles con ramillas optimizadas | 4.9.0–4.11.0, [comparación de las tres edades hasta 6999 tris](docs/evidence/follaje-detalle/optimizadas/informe.md) |
+| Robles con ramillas curvas | 4.6.0–4.8.0, [comparación en Godot](docs/evidence/follaje-detalle/f8/informe.md) y [rama aprobada](docs/evidence/follaje-detalle/f3/informe.md) |
 | Robles candidatos maduro y centenario | 3.6.0 y 3.7.0 de `roble_copa_ancha`, [consolidación](plans/consolidacion.md) |
 | Roble maduro con colonización espacial | 3.8.0, [comparativa y controles](docs/evidence/colonizacion/informe.md) |
 | Roble parametrizable pintado | `roble_copa_ancha` 2.2.0 |
@@ -23,6 +26,8 @@ Abrir Codex en este repositorio y pedir «créame 10 robles con alturas variadas
 y copas abiertas». F4 conserva ese flujo: Codex traduce la intención a perfiles,
 semillas y cambios permitidos; valida el plan completo y genera resultados
 reproducibles con menos de 7000 triángulos y dos materiales como máximo.
+Solo las recetas experimentales de detalle 4.1.0, 4.3.0 y 4.5.0–4.8.0 de roble
+usan el intervalo autorizado de 10 000 a 12 000 triángulos.
 No necesita otro proveedor ni proceso de Codex. [Guía F4](docs/uso-lenguaje-natural.md)
 y [alcance](plans/f4-lenguaje-blueprints.md). Los comandos históricos siguen disponibles.
 

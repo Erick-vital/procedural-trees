@@ -113,6 +113,7 @@ func run() -> void:
 		result.assets[item.id]={'triangles':triangles,'materials':material_rows}
 		for shot in config.shots:
 			if shot.get('only','') != '' and shot.only != item.id: continue
+			camera.projection = Camera3D.PROJECTION_PERSPECTIVE if shot.get("perspective",false) else Camera3D.PROJECTION_ORTHOGONAL
 			camera.size=shot.camera.ortho_scale
 			camera.position=converted(shot.camera.location)
 			var cols=shot.camera.basis_columns
@@ -122,6 +123,7 @@ func run() -> void:
 			receiver.visible=shot.get('receiver',false)
 			for mat in draw_materials:
 				if mat.resource_name=='Painted_Foliage':
+					mat.albedo_color.a = 0.0 if shot.get("wood_only",false) else 1.0
 					mat.alpha_antialiasing_mode=int(shot.get('alpha_aa',0))
 					mat.alpha_antialiasing_edge=.3
 					mat.texture_filter=BaseMaterial3D.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS_ANISOTROPIC
@@ -133,7 +135,10 @@ func run() -> void:
 			if '--visual' in args:
 				for frame in range(2):
 					await process_frame
-					await RenderingServer.frame_post_draw
+					if config.get("explicit_draw",false):
+						RenderingServer.force_draw(false)
+					else:
+						await RenderingServer.frame_post_draw
 				var filename=item.id+'--'+shot.id+'.png'
 				check(root.get_texture().get_image().save_png(config.output.path_join(filename))==OK,'Captura fallida')
 				result.captures.append({'asset':item.id,'shot':shot.id,'path':filename,'material_settings':settings_rows})

@@ -90,6 +90,9 @@ def dependencies(blueprint):
                                       ('schemas', '*.json')) for p in (ROOT / folder).glob(pattern)]
     if contract(blueprint['schema_version']).production:
         paths.append(ROOT / blueprint['parameters']['base']['preset'])
+    if blueprint['schema_version'] == '1.10':
+        from .oak_adaptive_production import source_path
+        paths.append(source_path(blueprint))
     return {str(p.relative_to(ROOT)): hashlib.sha256(p.read_bytes()).hexdigest()
             for p in sorted(paths)}
 
@@ -226,7 +229,7 @@ def execute_plan(directory, output, render=False, timeout=120, resume_from=None)
     output.mkdir(parents=True, exist_ok=False)
     report = {'version': VERSION, 'status': 'running', 'started_at': timestamp(),
               'request_sha256': canonical_hash(document), 'cases': [],
-              'plan_sha256': plan_id, 'triangle_limit': 6999, 'material_limit': 2, 'model_called': False}
+              'plan_sha256': plan_id, 'triangle_limit': blueprint['limits']['triangles'] if blueprint['schema_version']=='1.10' else 6999, 'material_limit': 2, 'model_called': False}
     write_json(output / 'batch.json', report)
     try:
         for row in cases:
@@ -248,8 +251,8 @@ def execute_plan(directory, output, render=False, timeout=120, resume_from=None)
                     raise ValueError('Geometría distinta del diagnóstico previo')
             case.update(triangles=result['metrics']['triangles'], glb_sha256=result['glb_sha256'],
                         materials=len(result['metrics']['triangles_by_material']))
-            if case['triangles'] > 6999 or case['materials'] > 2:
-                raise ValueError(f'{row["id"]}: excede presupuesto F4 (6999 tris/dos materiales)')
+            if case['triangles'] > report['triangle_limit'] or case['materials'] > 2:
+                raise ValueError(f'{row["id"]}: excede presupuesto F4 ({report["triangle_limit"]} tris/dos materiales)')
             case['status'] = 'completed'
             write_json(output / 'batch.json', report)
         report['status'] = 'completed'

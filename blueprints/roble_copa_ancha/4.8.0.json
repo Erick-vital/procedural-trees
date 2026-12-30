@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.10",
+  "id": "roble_copa_ancha",
+  "version": "4.8.0",
+  "name": "Roble centenario · ramillas curvas",
+  "description": "Follaje de detalle con la madera de 4.5.0 y la pintura de ramillas 0.1.0.",
+  "components": {
+    "base": "adaptive-oak@1.0.0",
+    "distribution": "adaptive-masses@1.0.0",
+    "representation": "adaptive-sprigs@0.1.0"
+  },
+  "parameters": {
+    "base": {
+      "height_m": 15,
+      "preset": "presets/oak-growth/0.5.0/centenario.json",
+      "source_version": "3.23.0"
+    },
+    "canopy": {
+      "quality": "detalle"
+    }
+  },
+  "appearance": {
+    "bark": {
+      "color_rgba": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "roughness": 0.95,
+      "metallic": 0,
+      "double_sided": true
+    },
+    "leaf": {
+      "color_rgba": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "roughness": 0.95,
+      "metallic": 0,
+      "double_sided": true
+    }
+  },
+  "editable_ranges": {},
+  "default_profile": "detalle",
+  "profiles": {
+    "detalle": {
+      "description": "Tres ramillas por grupo con pliegues según exposición y longitud.",
+      "overrides": {},
+      "validation": {
+        "status": "experimental",
+        "evidence": [
+          "plans/consolidacion.md"
+        ]
+      }
+    }
+  },
+  "limits": {
+    "triangles": 12000,
+    "materials": 2,
+    "generation_seconds": 120
+  },
+  "resources": {
+    "foliage": {
+      "path": "assets/roble-detalle/v0.1.0/ramillas.png",
+      "sha256": "8e8109521548e0694ae821a84a9e98e1c71a7405e0b92dd0b962ef6aa34d3ee6"
+    },
+    "bark": {
+      "path": "assets/corteza-roble/v0.1.0/c.png",
+      "sha256": "b90bff2448f7b87d721de10b800eb2ac990e4f1f8cbb87090700aaf25aff0c7a"
+    },
+    "templates": {
+      "path": "assets/roble-pintado/v0.3.0/templates.json",
+      "sha256": "39d00e37cd1fa7ce3a2e8a4388b768c850e7455fa633032be1e65f0105c9006f"
+    },
+    "source_foliage": {
+      "path": "assets/roble-centenario/v0.1.0/source-foliage.png",
+      "sha256": "3031bcb1ae30b4a3c62bbbfbdeeda374fa6a38c30b3ad97ba0261a6c154b2659"
+    },
+    "source_layout": {
+      "path": "assets/roble-pintado/v0.2.0/manifest.json",
+      "sha256": "eae6bc4268a331ad7cd7984fd6ab8a8ec395659b8cbd3611bc3e2f05d901f250"
+    },
+    "detail_layout": {
+      "path": "assets/roble-detalle/v0.1.0/manifest.json",
+      "sha256": "61fa2e376eba6225f4e43d8cda80d6a4d1a87ebc5c974199e94e2d1b8f193bf4"
+    }
+  }
+}

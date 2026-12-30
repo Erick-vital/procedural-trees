@@ -146,20 +146,23 @@ def review(out, reference=None, roots=False, report_only=False):
                                  captures={p.name:sha(p) for p in sorted(captures.glob('*.png'))}))
 
 
-def render(out,reference,roots,assets,shots,*,tones=False):
+def render(out,reference,roots,assets,shots,*,tones=False,models=None,floor_z=0):
     project = out/'godot'
     captures = out/'captures'
     project.mkdir()
     captures.mkdir()
-    for age in AGES:
-        shutil.copy2(out/age/'tree.glb',project/(age+'.glb'))
+    explicit_draw = models is not None
+    if models is None:
+        models = {age:out/age/'tree.glb' for age in AGES}
         if reference:
-            shutil.copy2(reference/age/'tree.glb',project/(age+'-antes.glb'))
+            models.update({age+'-antes':reference/age/'tree.glb' for age in AGES})
+    for name,path in models.items():
+        shutil.copy2(path,project/(name+'.glb'))
     for name in ['project.godot','verify_oak.gd','oak_bark_import.gd']:
         shutil.copy2(ROOT/'godot'/name,project)
     source = (ROOT/'godot/review_painted_pine.gd').read_text()
     source = source.replace('im.get_width()==1254 and im.get_height()==1254',
-                            'im.get_size()==(Vector2i(2000,2000) if foliage else Vector2i(1254,1254))')
+                            'im.get_size()==(Vector2i.ONE * int(expected.get("foliage_size",2000)) if foliage else Vector2i(1254,1254))')
     source = source.replace('check(mat.albedo_texture != null,',
                             'check(foliage or (mat.vertex_color_use_as_albedo and arrays[Mesh.ARRAY_COLOR] != null), "Falta pigmento")\n\t\t\t\tcheck(mat.albedo_texture != null,')
     if roots:
@@ -178,7 +181,7 @@ def render(out,reference,roots,assets,shots,*,tones=False):
     (project/'review.gd').write_text(source)
     config, report = out/'review.json', out/'godot.json'
     write(config,dict(assets=assets,shots=shots,output=str(captures),report=str(report),
-                      center=[0,0,0],original_low=[0,0,0],span=20))
+                      center=[0,0,0],original_low=[0,0,floor_z],span=20,explicit_draw=explicit_draw))
     godot = os.environ.get('GODOT_BIN',GODOT)
     env = dict(os.environ,XDG_DATA_HOME=str(out/'data'),XDG_CONFIG_HOME=str(out/'config'),XDG_CACHE_HOME=str(out/'cache'))
     run([godot,'--headless','--path',project,'--editor','--import'],out/'import.log',env)
@@ -192,7 +195,8 @@ def render(out,reference,roots,assets,shots,*,tones=False):
         settings.write_text(original.replace(key,'import_script/path="res://oak_bark_import.gd"'))
         (project/f'{age}.glb').touch()
     run([godot,'--headless','--path',project,'--editor','--import'],out/'pigment.log',env)
-    run([godot,'--path',project,'--audio-driver','Dummy','--script','res://review.gd',
+    flags = ['--fixed-fps','60','--disable-render-loop'] if explicit_draw else []
+    run([godot,*flags,'--path',project,'--audio-driver','Dummy','--script','res://review.gd',
          '--',config,'--visual'],out/'review.log',env)
 
 

@@ -27,6 +27,7 @@ CONTRACTS = {
     '1.6': Contract('willow', 'generate_willow'),
     '1.7': Contract('central-oak', 'generate_central_oak', 'oak_central_production'),
     '1.8': Contract('young-oak', 'generate_young_oak', 'oak_young_production'),
+    '1.10': Contract('adaptive-oak', 'generate_young_oak', 'oak_adaptive_production'),
     '1.9': Contract('centenarian-oak', 'generate_centenarian_oak', 'oak_centenarian_production'),
 }
 

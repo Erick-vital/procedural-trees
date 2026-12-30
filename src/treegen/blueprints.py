@@ -43,9 +43,9 @@ def _instance_validator(document):
 
 # Identificadores de capacidades, no rutas de importación ni código desde JSON.
 COMPONENTS = MappingProxyType({
-    'base': ('oak-growth-centenarian@0.7.0', 'oak-growth-centenarian@0.6.0', 'oak-growth-centenarian@0.5.0', 'oak-growth-young@0.5.0', 'oak-growth-central@0.3.0', 'oak-growth-central@0.2.0', 'oak-growth-central@0.1.0', 'oak_geometry_nodes@0.4.0', 'pine-whorls@0.1.0', 'pine-whorls@0.2.0', 'birch-crown@0.1.0', 'willow-weeping@0.1.0', 'willow-weeping@0.2.0'),
-    'distribution': ('oak-centenarian-groups@0.4.0', 'oak-centenarian-groups@0.3.0', 'oak-centenarian-groups@0.2.0', 'oak-centenarian-groups@0.1.0', 'oak-young-chains@0.2.0', 'oak-young-chains@0.1.0', 'oak-central-groups@0.12.0', 'oak-central-groups@0.11.0', 'foliage-canopy@0.1.0', 'foliage-canopy@0.1.1', 'pine-distal@0.1.0', 'pine-path-groups@0.1.0', 'pine-path-groups@0.2.0', 'birch-twig-groups@0.1.0', 'willow-hanging-groups@0.1.0', 'willow-hanging-groups@0.2.0'),
-    'representation': ('oak-centenarian-crossed@0.4.0', 'oak-centenarian-crossed@0.3.0', 'oak-centenarian-crossed@0.2.0', 'oak-centenarian-crossed@0.1.0', 'oak-young-crossed@0.2.0', 'oak-young-crossed@0.1.0', 'oak-central-crossed@0.12.0', 'oak-central-crossed@0.11.0', 'rf3-diamond-six@0.1.0', 'oak-painted-single@0.1.0', 'oak-painted-crossed@0.1.0', 'oak-painted-crossed@0.2.0', 'pine-needle-pairs@0.1.0', 'pine-painted-crossed@0.1.0', 'pine-painted-crossed@0.2.0', 'pine-painted-crossed@0.3.0', 'pine-painted-crossed@0.4.0', 'birch-painted-crossed@0.1.0', 'willow-painted-crossed@0.1.0', 'willow-painted-crossed@0.2.0'),
+    'base': ('adaptive-oak@1.0.0', 'oak-growth-centenarian@0.7.0', 'oak-growth-centenarian@0.6.0', 'oak-growth-centenarian@0.5.0', 'oak-growth-young@0.5.0', 'oak-growth-central@0.3.0', 'oak-growth-central@0.2.0', 'oak-growth-central@0.1.0', 'oak_geometry_nodes@0.4.0', 'pine-whorls@0.1.0', 'pine-whorls@0.2.0', 'birch-crown@0.1.0', 'willow-weeping@0.1.0', 'willow-weeping@0.2.0'),
+    'distribution': ('adaptive-masses@1.0.0', 'oak-centenarian-groups@0.4.0', 'oak-centenarian-groups@0.3.0', 'oak-centenarian-groups@0.2.0', 'oak-centenarian-groups@0.1.0', 'oak-young-chains@0.2.0', 'oak-young-chains@0.1.0', 'oak-central-groups@0.12.0', 'oak-central-groups@0.11.0', 'foliage-canopy@0.1.0', 'foliage-canopy@0.1.1', 'pine-distal@0.1.0', 'pine-path-groups@0.1.0', 'pine-path-groups@0.2.0', 'birch-twig-groups@0.1.0', 'willow-hanging-groups@0.1.0', 'willow-hanging-groups@0.2.0'),
+    'representation': ('adaptive-sprigs@0.1.0', 'adaptive-crossed@1.0.0', 'oak-centenarian-crossed@0.4.0', 'oak-centenarian-crossed@0.3.0', 'oak-centenarian-crossed@0.2.0', 'oak-centenarian-crossed@0.1.0', 'oak-young-crossed@0.2.0', 'oak-young-crossed@0.1.0', 'oak-central-crossed@0.12.0', 'oak-central-crossed@0.11.0', 'rf3-diamond-six@0.1.0', 'oak-painted-single@0.1.0', 'oak-painted-crossed@0.1.0', 'oak-painted-crossed@0.2.0', 'pine-needle-pairs@0.1.0', 'pine-painted-crossed@0.1.0', 'pine-painted-crossed@0.2.0', 'pine-painted-crossed@0.3.0', 'pine-painted-crossed@0.4.0', 'birch-painted-crossed@0.1.0', 'willow-painted-crossed@0.1.0', 'willow-painted-crossed@0.2.0'),
 })
 
 
@@ -195,6 +195,8 @@ def validate_blueprint(blueprint):
     for role, identifier in blueprint['components'].items():
         if identifier not in COMPONENTS[role]:
             raise ValueError(f'Componente o versión no registrado: {role}={identifier}')
+    if blueprint['schema_version'] != '1.10' and any(v.startswith('adaptive-') for v in blueprint['components'].values()):
+        raise ValueError('Componentes adaptativos requieren contrato 1.10')
     if blueprint['schema_version'] != '1.9' and any(v.startswith(('oak-growth-centenarian@','oak-centenarian-')) for v in blueprint['components'].values()):
         raise ValueError('Componentes centenarios requieren contrato1.9')
     if blueprint['schema_version'] != '1.8' and any(v.startswith(('oak-growth-young@','oak-young-')) for v in blueprint['components'].values()):

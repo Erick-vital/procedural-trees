@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.10",
+  "blueprint_id": "roble_copa_ancha",
+  "blueprint_version": "4.4.0",
+  "profile": "optimizado",
+  "seeds": {
+    "base": 3100,
+    "canopy": 17,
+    "paint": 2718
+  },
+  "overrides": {}
+}

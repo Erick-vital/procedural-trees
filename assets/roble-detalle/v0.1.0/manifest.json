@@ -1,0 +1,133 @@
+{
+  "version": "0.1.0",
+  "file": "ramillas.png",
+  "sha256": "8e8109521548e0694ae821a84a9e98e1c71a7405e0b92dd0b962ef6aa34d3ee6",
+  "size_px": [
+    1254,
+    1254
+  ],
+  "tool": "image_gen",
+  "seed": null,
+  "transparent_background": true,
+  "prompt": "Design one SQUARE RGBA game texture ATLAS of 16 distinct small painted summer OAK twig clusters. The three reference images are art direction references only. Layout is critical. Arrange EXACTLY FOUR COLUMNS by FOUR ROWS in an invisible even square grid. Sixteen isolated individual sprites, one per cell, all the same overall scale. NO grid lines, NO words or symbols. Real transparent alpha background. Each twig must fit ENTIRELY within its OWN square with an empty margin on every side and generous clear gutters between rows and columns. NOTHING touching anything in the next cell, no cropping at outer edges. Cutout opaque paint inside every leaf and stem, crisp clean cut edges, no outline, no stray marks, no shadows outside the leaves, no ground, no border. Each sprite has a SINGLE short and clearly visible medium brown stem ending at BOTTOM CENTER of its own cell. Each twig starts there and forks upward asymmetrically like the references. Leaves grow directly from connected branchlets in staggered patterns; visible negative spaces, no detached leaves. Vary the branch gestures, left and right, leaf shapes and tilt, avoid repetition, starbursts or flowers. \nUNIFY the entire sheet with the gorgeous stylized flat-brush gouache painting style, sculpted brush strokes and lively green palette of REFERENCE TWO, including cool jade greens in leaf folds, rich grass greens, fresh yellow-green tips. Clearly recognizable broad European oak leaves with soft rounded irregular deeply cut lobes and pale slender central veins. No photorealism. No hard cast light.\nROW 1 (four distinct open twig tips): use the airy silhouette of reference one but with the colors and paint of reference two. Only 5-8 clear lobed leaves each, smaller shoots, lighter tips.\nROW 2 (four distinct medium clusters): the branching and painting of reference two, 10-15 leaves each, separated branchlets and lively overlapping forms, warm green.\nROW 3 (four further distinct middle/exterior foliage sprays): rich and full, broad and fanning outward from a stem at bottom, lush 15-20 leaves with dark folds, tips bright and irregular.\nROW 4 (four deep interior clusters): use the layered, dense silhouette of reference three, darker green, with reference two's vivid painterly handling and touches of olive. Distinct tips and a visible bare stalk at bottom of each cluster.\nVery high quality polished stylized videogame asset, square format, all 16 sprites separated.",
+  "references": {
+    "docs/evidence/follaje-detalle/f1/a-botanica.png": "0f82d4aba91d9951fc76c7cea0c3e8659bff6f48d8d7aeddc0f4cf5bbeef582c",
+    "docs/evidence/follaje-detalle/f1/b-pincel.png": "5b4ed39e3c3abee6d213c04e49cdcbb6042bf155d2add1749ddcb81f4617c769",
+    "docs/evidence/follaje-detalle/f1/c-bosque.png": "76a21f6b6af214e51865314b29993c8c4b01d6368ce11334e8c230541f33ff73"
+  },
+  "layout": "4 × 4, filas desde arriba, píxel de origen superior izquierdo. Cobertura con alfa ≥ 192 por 313 × 313 px.",
+  "tiles": [
+    {
+      "root_px": [
+        156,
+        286
+      ],
+      "coverage": 0.1643
+    },
+    {
+      "root_px": [
+        471,
+        286
+      ],
+      "coverage": 0.1836
+    },
+    {
+      "root_px": [
+        773,
+        286
+      ],
+      "coverage": 0.1869
+    },
+    {
+      "root_px": [
+        1086,
+        286
+      ],
+      "coverage": 0.1936
+    },
+    {
+      "root_px": [
+        151,
+        600
+      ],
+      "coverage": 0.2416
+    },
+    {
+      "root_px": [
+        467,
+        600
+      ],
+      "coverage": 0.2438
+    },
+    {
+      "root_px": [
+        766,
+        600
+      ],
+      "coverage": 0.2373
+    },
+    {
+      "root_px": [
+        1066,
+        600
+      ],
+      "coverage": 0.289
+    },
+    {
+      "root_px": [
+        152,
+        913
+      ],
+      "coverage": 0.3069
+    },
+    {
+      "root_px": [
+        467,
+        913
+      ],
+      "coverage": 0.3179
+    },
+    {
+      "root_px": [
+        772,
+        913
+      ],
+      "coverage": 0.3321
+    },
+    {
+      "root_px": [
+        1079,
+        912
+      ],
+      "coverage": 0.3024
+    },
+    {
+      "root_px": [
+        148,
+        1227
+      ],
+      "coverage": 0.385
+    },
+    {
+      "root_px": [
+        461,
+        1227
+      ],
+      "coverage": 0.3904
+    },
+    {
+      "root_px": [
+        758,
+        1227
+      ],
+      "coverage": 0.3596
+    },
+    {
+      "root_px": [
+        1085,
+        1227
+      ],
+      "coverage": 0.3848
+    }
+  ]
+}

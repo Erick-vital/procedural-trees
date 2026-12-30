@@ -1,0 +1,1328 @@
+{
+  "godot": "4.7.2-stable (official)",
+  "renderer": "gl_compatibility",
+  "stats": {
+    "maduro": {
+      "frente": {
+        "median_area_ratio": 1.1874391827306732,
+        "median_gap_delta": -0.010053413453348745,
+        "more_area": 4,
+        "less_background": 2
+      },
+      "arriba": {
+        "median_area_ratio": 1.2656688389909772,
+        "median_gap_delta": -0.05680821599053623,
+        "more_area": 4,
+        "less_background": 4
+      },
+      "oblicua": {
+        "median_area_ratio": 1.2067680201913453,
+        "median_gap_delta": -0.014178814377018754,
+        "more_area": 4,
+        "less_background": 4
+      },
+      "lateral": {
+        "median_area_ratio": 1.1714447653227276,
+        "median_gap_delta": 0.0028807433062199746,
+        "more_area": 4,
+        "less_background": 2
+      },
+      "abajo": {
+        "median_area_ratio": 1.2670941400116573,
+        "median_gap_delta": -0.04581745797422199,
+        "more_area": 4,
+        "less_background": 4
+      }
+    },
+    "joven": {
+      "frente": {
+        "median_area_ratio": 1.173363629128424,
+        "median_gap_delta": 0.0003266006282087487,
+        "more_area": 4,
+        "less_background": 2
+      },
+      "arriba": {
+        "median_area_ratio": 1.1894612460849792,
+        "median_gap_delta": -0.018016933316042642,
+        "more_area": 4,
+        "less_background": 4
+      },
+      "oblicua": {
+        "median_area_ratio": 1.1634283823877962,
+        "median_gap_delta": -0.011436321985593266,
+        "more_area": 4,
+        "less_background": 4
+      },
+      "lateral": {
+        "median_area_ratio": 1.2151835219609837,
+        "median_gap_delta": -0.008550667209595554,
+        "more_area": 4,
+        "less_background": 4
+      },
+      "abajo": {
+        "median_area_ratio": 1.195874193758268,
+        "median_gap_delta": -0.021212794437185805,
+        "more_area": 4,
+        "less_background": 4
+      }
+    },
+    "centenario": {
+      "frente": {
+        "median_area_ratio": 1.054741638070581,
+        "median_gap_delta": 0.04478086074323788,
+        "more_area": 3,
+        "less_background": 0
+      },
+      "arriba": {
+        "median_area_ratio": 1.0581700112519128,
+        "median_gap_delta": 0.02043867024417008,
+        "more_area": 4,
+        "less_background": 0
+      },
+      "oblicua": {
+        "median_area_ratio": 1.0737293917395871,
+        "median_gap_delta": 0.04096060973855693,
+        "more_area": 4,
+        "less_background": 0
+      },
+      "lateral": {
+        "median_area_ratio": 1.0766929111909356,
+        "median_gap_delta": 0.03159300544166758,
+        "more_area": 4,
+        "less_background": 0
+      },
+      "abajo": {
+        "median_area_ratio": 1.0754432150034425,
+        "median_gap_delta": 0.018336780044420214,
+        "more_area": 4,
+        "less_background": 0
+      }
+    }
+  },
+  "trees": {
+    "maduro-3100-b": {
+      "folder": "../adaptativo-02/maduro",
+      "sha256": "c28c66045cbc668e4f1b9cd487b0ea5d6e276264c5df5d90250810bdfc1ca0d6",
+      "triangles": {
+        "Painted_Bark": 5052,
+        "Painted_Foliage": 1842
+      },
+      "groups": 307,
+      "shoots": 33,
+      "folds": 0,
+      "error_m": 7.588274118812571e-07,
+      "views": {
+        "frente": {
+          "area": 168828,
+          "gap": 0.1401636881267539
+        },
+        "lateral": {
+          "area": 160070,
+          "gap": 0.13804615898247768
+        },
+        "arriba": {
+          "area": 211537,
+          "gap": 0.21546324077542436
+        },
+        "oblicua": {
+          "area": 144705,
+          "gap": 0.09017460247599766
+        },
+        "abajo": {
+          "area": 181744,
+          "gap": 0.1475741998424074
+        }
+      }
+    },
+    "maduro-3100-e": {
+      "folder": "maduro",
+      "sha256": "e9562de828e448633c0324c0462b329acb6363d403d72c2e185f45af499c478d",
+      "triangles": {
+        "Painted_Bark": 5052,
+        "Painted_Foliage": 1946
+      },
+      "groups": 307,
+      "shoots": 33,
+      "folds": 52,
+      "error_m": 5.145173925740691e-07,
+      "views": {
+        "frente": {
+          "area": 209589,
+          "gap": 0.0898909594650342
+        },
+        "lateral": {
+          "area": 190444,
+          "gap": 0.12692104724672332
+        },
+        "arriba": {
+          "area": 266858,
+          "gap": 0.1459799060204055
+        },
+        "oblicua": {
+          "area": 174160,
+          "gap": 0.07886976805598345
+        },
+        "abajo": {
+          "area": 221535,
+          "gap": 0.10679711830700536
+        }
+      }
+    },
+    "maduro-3100-d": {
+      "folder": "../ramillas-01/maduro",
+      "sha256": "0b70a627f33343afc8250a703b2f97f1d474018eeee133ec46624926a72bc838",
+      "triangles": {
+        "Painted_Bark": 7937,
+        "Painted_Foliage": 4062
+      },
+      "groups": 560,
+      "shoots": 89,
+      "folds": 351,
+      "error_m": 4.775599936478889e-07,
+      "views": {
+        "frente": {
+          "area": 207293,
+          "gap": 0.10785387244141809
+        },
+        "lateral": {
+          "area": 184370,
+          "gap": 0.12834803398920874
+        },
+        "arriba": {
+          "area": 261955,
+          "gap": 0.1438993001598469
+        },
+        "oblicua": {
+          "area": 170730,
+          "gap": 0.09353838802366596
+        },
+        "abajo": {
+          "area": 216389,
+          "gap": 0.1160275411804435
+        }
+      }
+    },
+    "maduro-5-b": {
+      "folder": "../adaptativo-02/maduro",
+      "sha256": "d82fa2a1f035da200a55a629afe46b2b6948e99fd8f929a7febd00f9ffcdd7fe",
+      "triangles": {
+        "Painted_Bark": 5514,
+        "Painted_Foliage": 1416
+      },
+      "groups": 236,
+      "shoots": 8,
+      "folds": 0,
+      "error_m": 8.070096778076766e-07,
+      "views": {
+        "frente": {
+          "area": 187903,
+          "gap": 0.09473131437711378
+        },
+        "lateral": {
+          "area": 189356,
+          "gap": 0.0660294066872839
+        },
+        "arriba": {
+          "area": 231755,
+          "gap": 0.18382332225164816
+        },
+        "oblicua": {
+          "area": 162360,
+          "gap": 0.09616219646614783
+        },
+        "abajo": {
+          "area": 190749,
+          "gap": 0.15917746627876223
+        }
+      }
+    },
+    "maduro-5-e": {
+      "folder": "maduro",
+      "sha256": "0287550547485d8161aca78ffd4901418129829587835befdfda05568160dd2b",
+      "triangles": {
+        "Painted_Bark": 5514,
+        "Painted_Foliage": 1484
+      },
+      "groups": 236,
+      "shoots": 8,
+      "folds": 34,
+      "error_m": 4.4370345574199834e-07,
+      "views": {
+        "frente": {
+          "area": 220088,
+          "gap": 0.10823063507510863
+        },
+        "lateral": {
+          "area": 214737,
+          "gap": 0.10339197900790656
+        },
+        "arriba": {
+          "area": 289079,
+          "gap": 0.14281639150278921
+        },
+        "oblicua": {
+          "area": 196453,
+          "gap": 0.09077346159413029
+        },
+        "abajo": {
+          "area": 239903,
+          "gap": 0.11906902935731288
+        }
+      }
+    },
+    "maduro-5-d": {
+      "folder": "../ramillas-01/maduro",
+      "sha256": "f19510b5f684479aae2b43e147fc14acd190afb9bf185ae5eff0ad1d5b0ce409",
+      "triangles": {
+        "Painted_Bark": 8340,
+        "Painted_Foliage": 3660
+      },
+      "groups": 494,
+      "shoots": 73,
+      "folds": 348,
+      "error_m": 4.780965338815843e-07,
+      "views": {
+        "frente": {
+          "area": 221194,
+          "gap": 0.09958760105219544
+        },
+        "lateral": {
+          "area": 216171,
+          "gap": 0.1206946725657606
+        },
+        "arriba": {
+          "area": 298593,
+          "gap": 0.13866428128697808
+        },
+        "oblicua": {
+          "area": 212381,
+          "gap": 0.09773205517886369
+        },
+        "abajo": {
+          "area": 246634,
+          "gap": 0.12560610067883277
+        }
+      }
+    },
+    "maduro-11-b": {
+      "folder": "../adaptativo-02/maduro",
+      "sha256": "2bd3bdaa44e6c79049cdc03ae906c35d39803cdd4a84927df5ee1e6bf87d0977",
+      "triangles": {
+        "Painted_Bark": 5504,
+        "Painted_Foliage": 1428
+      },
+      "groups": 238,
+      "shoots": 8,
+      "folds": 0,
+      "error_m": 8.278252266168877e-07,
+      "views": {
+        "frente": {
+          "area": 190512,
+          "gap": 0.08025200955898328
+        },
+        "lateral": {
+          "area": 171672,
+          "gap": 0.0715413737155219
+        },
+        "arriba": {
+          "area": 216838,
+          "gap": 0.20922650523321543
+        },
+        "oblicua": {
+          "area": 171718,
+          "gap": 0.14352976383450958
+        },
+        "abajo": {
+          "area": 181653,
+          "gap": 0.22373830178197512
+        }
+      }
+    },
+    "maduro-11-e": {
+      "folder": "maduro",
+      "sha256": "8d3cf5edff8b98d181d84fd91d255c34233a302ae856da8e12b82baa8f59fb67",
+      "triangles": {
+        "Painted_Bark": 5504,
+        "Painted_Foliage": 1494
+      },
+      "groups": 238,
+      "shoots": 8,
+      "folds": 33,
+      "error_m": 4.4658352330963855e-07,
+      "views": {
+        "frente": {
+          "area": 213770,
+          "gap": 0.08486252926835156
+        },
+        "lateral": {
+          "area": 197961,
+          "gap": 0.08704705246078961
+        },
+        "arriba": {
+          "area": 277473,
+          "gap": 0.16331643630793918
+        },
+        "oblicua": {
+          "area": 204095,
+          "gap": 0.12647696950048629
+        },
+        "abajo": {
+          "area": 232894,
+          "gap": 0.17044570744839965
+        }
+      }
+    },
+    "maduro-11-d": {
+      "folder": "../ramillas-01/maduro",
+      "sha256": "f1f001c4737c5134f51c83da9ba3e1347df24ec394f6146cd452b9ac79cef009",
+      "triangles": {
+        "Painted_Bark": 8324,
+        "Painted_Foliage": 3676
+      },
+      "groups": 500,
+      "shoots": 74,
+      "folds": 338,
+      "error_m": 4.82384755175892e-07,
+      "views": {
+        "frente": {
+          "area": 224392,
+          "gap": 0.07586356723875733
+        },
+        "lateral": {
+          "area": 210520,
+          "gap": 0.055570578691184425
+        },
+        "arriba": {
+          "area": 281333,
+          "gap": 0.12147624083731447
+        },
+        "oblicua": {
+          "area": 208169,
+          "gap": 0.11230205242025985
+        },
+        "abajo": {
+          "area": 231281,
+          "gap": 0.15042519550446562
+        }
+      }
+    },
+    "maduro-22-b": {
+      "folder": "../adaptativo-02/maduro",
+      "sha256": "aacdf6436fd57e494ddf6148c369565303a0b3f8bc738868d272e6727fb6ea84",
+      "triangles": {
+        "Painted_Bark": 5506,
+        "Painted_Foliage": 1422
+      },
+      "groups": 237,
+      "shoots": 7,
+      "folds": 0,
+      "error_m": 8.49355354523388e-07,
+      "views": {
+        "frente": {
+          "area": 179618,
+          "gap": 0.11241895951929158
+        },
+        "lateral": {
+          "area": 152703,
+          "gap": 0.0706012671710194
+        },
+        "arriba": {
+          "area": 195172,
+          "gap": 0.20610475876684523
+        },
+        "oblicua": {
+          "area": 149832,
+          "gap": 0.12791530129387868
+        },
+        "abajo": {
+          "area": 170847,
+          "gap": 0.18916494625186872
+        }
+      }
+    },
+    "maduro-22-e": {
+      "folder": "maduro",
+      "sha256": "3bbe6eb6f9f5dbab975fffca20c53168fb5cd5c3868cfc02d97e4fe0ca089924",
+      "triangles": {
+        "Painted_Bark": 5506,
+        "Painted_Foliage": 1492
+      },
+      "groups": 237,
+      "shoots": 7,
+      "folds": 35,
+      "error_m": 5.068269230389539e-07,
+      "views": {
+        "frente": {
+          "area": 216187,
+          "gap": 0.08770161290322581
+        },
+        "lateral": {
+          "area": 190058,
+          "gap": 0.060857075038191634
+        },
+        "arriba": {
+          "area": 247833,
+          "gap": 0.138398395711049
+        },
+        "oblicua": {
+          "area": 187333,
+          "gap": 0.10568712931220134
+        },
+        "abajo": {
+          "area": 218086,
+          "gap": 0.1383071118388268
+        }
+      }
+    },
+    "maduro-22-d": {
+      "folder": "../ramillas-01/maduro",
+      "sha256": "56a90443c12a026d98993c094c2e1ffff28589f4bd18da1a56e2948010acc466",
+      "triangles": {
+        "Painted_Bark": 8329,
+        "Painted_Foliage": 3670
+      },
+      "groups": 497,
+      "shoots": 73,
+      "folds": 344,
+      "error_m": 5.439785916279638e-07,
+      "views": {
+        "frente": {
+          "area": 212402,
+          "gap": 0.11837839974699557
+        },
+        "lateral": {
+          "area": 189006,
+          "gap": 0.052774447210337
+        },
+        "arriba": {
+          "area": 246775,
+          "gap": 0.14798589332129303
+        },
+        "oblicua": {
+          "area": 186045,
+          "gap": 0.12063978022105944
+        },
+        "abajo": {
+          "area": 209589,
+          "gap": 0.15841579459433805
+        }
+      }
+    },
+    "joven-3100-b": {
+      "folder": "../adaptativo-02/joven",
+      "sha256": "75119b7d282805222fce012758a56e9f206b5a8c1b64b390815b4b04ddd31515",
+      "triangles": {
+        "Painted_Bark": 4210,
+        "Painted_Foliage": 2736
+      },
+      "groups": 456,
+      "shoots": 64,
+      "folds": 0,
+      "error_m": 2.6526218675928523e-07,
+      "views": {
+        "frente": {
+          "area": 221590,
+          "gap": 0.03682904247966861
+        },
+        "lateral": {
+          "area": 228750,
+          "gap": 0.04812037584160723
+        },
+        "arriba": {
+          "area": 268800,
+          "gap": 0.049867801546792594
+        },
+        "oblicua": {
+          "area": 172760,
+          "gap": 0.04229193576104973
+        },
+        "abajo": {
+          "area": 207805,
+          "gap": 0.03102690957245907
+        }
+      }
+    },
+    "joven-3100-e": {
+      "folder": "joven",
+      "sha256": "06f974cdbb954cfe61dea6d9729c1445198fff51ec70953bb8f02dd58555432e",
+      "triangles": {
+        "Painted_Bark": 4210,
+        "Painted_Foliage": 2788
+      },
+      "groups": 456,
+      "shoots": 64,
+      "folds": 26,
+      "error_m": 2.296215470617812e-07,
+      "views": {
+        "frente": {
+          "area": 253585,
+          "gap": 0.042049351699317145
+        },
+        "lateral": {
+          "area": 275512,
+          "gap": 0.03885749477766589
+        },
+        "arriba": {
+          "area": 322817,
+          "gap": 0.023509409419316528
+        },
+        "oblicua": {
+          "area": 199200,
+          "gap": 0.03968091180726097
+        },
+        "abajo": {
+          "area": 242478,
+          "gap": 0.02563660186795611
+        }
+      }
+    },
+    "joven-3100-d": {
+      "folder": "../ramillas-01/joven",
+      "sha256": "afc4eacb16db482e3b24b2001ba022bf044d79e0ad1f96d0ab72b39dbf7a28be",
+      "triangles": {
+        "Painted_Bark": 7066,
+        "Painted_Foliage": 4934
+      },
+      "groups": 716,
+      "shoots": 113,
+      "folds": 319,
+      "error_m": 2.2467912244506188e-07,
+      "views": {
+        "frente": {
+          "area": 251435,
+          "gap": 0.05042097164689672
+        },
+        "lateral": {
+          "area": 270797,
+          "gap": 0.03624008588763035
+        },
+        "arriba": {
+          "area": 319302,
+          "gap": 0.037478614956098805
+        },
+        "oblicua": {
+          "area": 197768,
+          "gap": 0.04162116315296387
+        },
+        "abajo": {
+          "area": 245448,
+          "gap": 0.02873742766682676
+        }
+      }
+    },
+    "joven-3101-b": {
+      "folder": "../adaptativo-02/joven",
+      "sha256": "a373387ff4362f92e612aefb1c4d6535bf9025b76b670c144fc33bf0009c57c6",
+      "triangles": {
+        "Painted_Bark": 4363,
+        "Painted_Foliage": 2592
+      },
+      "groups": 432,
+      "shoots": 56,
+      "folds": 0,
+      "error_m": 2.7116078346413783e-07,
+      "views": {
+        "frente": {
+          "area": 243940,
+          "gap": 0.0849001395495401
+        },
+        "lateral": {
+          "area": 198913,
+          "gap": 0.06087617500838027
+        },
+        "arriba": {
+          "area": 267625,
+          "gap": 0.05946665916934345
+        },
+        "oblicua": {
+          "area": 208776,
+          "gap": 0.08046827515129093
+        },
+        "abajo": {
+          "area": 222295,
+          "gap": 0.10389128743444312
+        }
+      }
+    },
+    "joven-3101-e": {
+      "folder": "joven",
+      "sha256": "752523ca1c5381cfb15f115282a75cf0a4242a534b1e9e184ce38fa847a1ef95",
+      "triangles": {
+        "Painted_Bark": 4363,
+        "Painted_Foliage": 2636
+      },
+      "groups": 432,
+      "shoots": 56,
+      "folds": 22,
+      "error_m": 2.3660811396973063e-07,
+      "views": {
+        "frente": {
+          "area": 297797,
+          "gap": 0.050946836126825025
+        },
+        "lateral": {
+          "area": 243856,
+          "gap": 0.05565916140637467
+        },
+        "arriba": {
+          "area": 315390,
+          "gap": 0.0392344295825631
+        },
+        "oblicua": {
+          "area": 242150,
+          "gap": 0.06546250539538244
+        },
+        "abajo": {
+          "area": 272288,
+          "gap": 0.07273035107450809
+        }
+      }
+    },
+    "joven-3101-d": {
+      "folder": "../ramillas-01/joven",
+      "sha256": "aeaa48f48e730ebb6a4e40e192bfa2fa495cb6c5452e4d22b03870fcc86c9a72",
+      "triangles": {
+        "Painted_Bark": 7241,
+        "Painted_Foliage": 4758
+      },
+      "groups": 688,
+      "shoots": 106,
+      "folds": 315,
+      "error_m": 2.3279862659385648e-07,
+      "views": {
+        "frente": {
+          "area": 298855,
+          "gap": 0.053130111189472265
+        },
+        "lateral": {
+          "area": 240848,
+          "gap": 0.04528178955369747
+        },
+        "arriba": {
+          "area": 321327,
+          "gap": 0.03179099337189769
+        },
+        "oblicua": {
+          "area": 247681,
+          "gap": 0.06373598301665742
+        },
+        "abajo": {
+          "area": 287008,
+          "gap": 0.054102319131524954
+        }
+      }
+    },
+    "joven-3102-b": {
+      "folder": "../adaptativo-02/joven",
+      "sha256": "c349f5facb18a7d551c48ee7ba566ad978d4c83e9812134fd5e7e8629e52d96c",
+      "triangles": {
+        "Painted_Bark": 4036,
+        "Painted_Foliage": 2916
+      },
+      "groups": 486,
+      "shoots": 74,
+      "folds": 0,
+      "error_m": 2.6214364458653567e-07,
+      "views": {
+        "frente": {
+          "area": 228607,
+          "gap": 0.057943362948555226
+        },
+        "lateral": {
+          "area": 181196,
+          "gap": 0.04015849388431853
+        },
+        "arriba": {
+          "area": 247683,
+          "gap": 0.05037171086683971
+        },
+        "oblicua": {
+          "area": 186813,
+          "gap": 0.06036767849508337
+        },
+        "abajo": {
+          "area": 204539,
+          "gap": 0.04182828339610621
+        }
+      }
+    },
+    "joven-3102-e": {
+      "folder": "joven",
+      "sha256": "ae52c9756437e41a14687acb1ddd9506815224d3ace5c11da5f3a58e7dd6e72e",
+      "triangles": {
+        "Painted_Bark": 4036,
+        "Painted_Foliage": 2962
+      },
+      "groups": 486,
+      "shoots": 74,
+      "folds": 23,
+      "error_m": 2.031187861395021e-07,
+      "views": {
+        "frente": {
+          "area": 266601,
+          "gap": 0.054580744061845814
+        },
+        "lateral": {
+          "area": 226587,
+          "gap": 0.025151369075681888
+        },
+        "arriba": {
+          "area": 282699,
+          "gap": 0.04382315841132424
+        },
+        "oblicua": {
+          "area": 218011,
+          "gap": 0.049548575308704074
+        },
+        "abajo": {
+          "area": 236879,
+          "gap": 0.02784023834954185
+        }
+      }
+    },
+    "joven-3102-d": {
+      "folder": "../ramillas-01/joven",
+      "sha256": "9b9e0b8a47650a2cc729e9ac0ba53d173f9e5d9f0a882b0f59cb08df6f22d7b0",
+      "triangles": {
+        "Painted_Bark": 6738,
+        "Painted_Foliage": 5262
+      },
+      "groups": 720,
+      "shoots": 114,
+      "folds": 471,
+      "error_m": 2.3709744966209364e-07,
+      "views": {
+        "frente": {
+          "area": 265453,
+          "gap": 0.0521164718875171
+        },
+        "lateral": {
+          "area": 220619,
+          "gap": 0.030967755605820626
+        },
+        "arriba": {
+          "area": 283131,
+          "gap": 0.0531628971593545
+        },
+        "oblicua": {
+          "area": 215908,
+          "gap": 0.044956366471342706
+        },
+        "abajo": {
+          "area": 238387,
+          "gap": 0.030210617047988456
+        }
+      }
+    },
+    "joven-3103-b": {
+      "folder": "../adaptativo-02/joven",
+      "sha256": "55d7989fd55eaa361cfe2a07c8efa146bb07ddc5038c9f023f1d5d2f07084d6b",
+      "triangles": {
+        "Painted_Bark": 4386,
+        "Painted_Foliage": 2556
+      },
+      "groups": 426,
+      "shoots": 54,
+      "folds": 0,
+      "error_m": 2.801414961751558e-07,
+      "views": {
+        "frente": {
+          "area": 235524,
+          "gap": 0.04558827104962435
+        },
+        "lateral": {
+          "area": 248902,
+          "gap": 0.04409274030946721
+        },
+        "arriba": {
+          "area": 269575,
+          "gap": 0.035606450874331015
+        },
+        "oblicua": {
+          "area": 205163,
+          "gap": 0.06114632193112916
+        },
+        "abajo": {
+          "area": 222610,
+          "gap": 0.08174040738204648
+        }
+      }
+    },
+    "joven-3103-e": {
+      "folder": "joven",
+      "sha256": "2f8e4d292502c3224ea02dab31d714614ceefb4237cba0ffe62e471d913ceea9",
+      "triangles": {
+        "Painted_Bark": 4386,
+        "Painted_Foliage": 2612
+      },
+      "groups": 426,
+      "shoots": 54,
+      "folds": 28,
+      "error_m": 2.2280535096894697e-07,
+      "views": {
+        "frente": {
+          "area": 278043,
+          "gap": 0.04960409119275126
+        },
+        "lateral": {
+          "area": 292899,
+          "gap": 0.03625428695421744
+        },
+        "arriba": {
+          "area": 323610,
+          "gap": 0.01980481382902607
+        },
+        "oblicua": {
+          "area": 245345,
+          "gap": 0.04909278114632193
+        },
+        "abajo": {
+          "area": 274167,
+          "gap": 0.05330286355423923
+        }
+      }
+    },
+    "joven-3103-d": {
+      "folder": "../ramillas-01/joven",
+      "sha256": "69f9452a3b3fd74933272ea96d194b56f262052de51e9f2eedc19b0cb37fb5b7",
+      "triangles": {
+        "Painted_Bark": 7288,
+        "Painted_Foliage": 4712
+      },
+      "groups": 680,
+      "shoots": 104,
+      "folds": 316,
+      "error_m": 2.2764250584943638e-07,
+      "views": {
+        "frente": {
+          "area": 279321,
+          "gap": 0.053725270895637306
+        },
+        "lateral": {
+          "area": 291111,
+          "gap": 0.034614394948979006
+        },
+        "arriba": {
+          "area": 336376,
+          "gap": 0.01586603130992244
+        },
+        "oblicua": {
+          "area": 250361,
+          "gap": 0.05586088548221027
+        },
+        "abajo": {
+          "area": 279461,
+          "gap": 0.04927689274252762
+        }
+      }
+    },
+    "centenario-3100-b": {
+      "folder": "../adaptativo-02/centenario",
+      "sha256": "1b85b7dacaf791aae64604fac306bbf0c77f340a15041c00e65e9f855150ff09",
+      "triangles": {
+        "Painted_Bark": 5140,
+        "Painted_Foliage": 1800
+      },
+      "groups": 300,
+      "shoots": 12,
+      "folds": 0,
+      "error_m": 9.076579705952795e-07,
+      "views": {
+        "frente": {
+          "area": 153947,
+          "gap": 0.08982499704386898
+        },
+        "lateral": {
+          "area": 138419,
+          "gap": 0.07382303348232208
+        },
+        "arriba": {
+          "area": 221456,
+          "gap": 0.15863379050947912
+        },
+        "oblicua": {
+          "area": 134860,
+          "gap": 0.0649851282300167
+        },
+        "abajo": {
+          "area": 182852,
+          "gap": 0.13541474578114435
+        }
+      }
+    },
+    "centenario-3100-e": {
+      "folder": "centenario",
+      "sha256": "e1b549644dc6a7fa04ac6729c4639f9a02b0d25ef96bd763ec47b128c04deb0c",
+      "triangles": {
+        "Painted_Bark": 5140,
+        "Painted_Foliage": 1858
+      },
+      "groups": 300,
+      "shoots": 12,
+      "folds": 29,
+      "error_m": 5.10226424724744e-07,
+      "views": {
+        "frente": {
+          "area": 169887,
+          "gap": 0.11301288873122857
+        },
+        "lateral": {
+          "area": 147873,
+          "gap": 0.10301635307657309
+        },
+        "arriba": {
+          "area": 234116,
+          "gap": 0.17745526385775617
+        },
+        "oblicua": {
+          "area": 145192,
+          "gap": 0.10695887903600425
+        },
+        "abajo": {
+          "area": 191953,
+          "gap": 0.16059785049954844
+        }
+      }
+    },
+    "centenario-3100-d": {
+      "folder": "../ramillas-01/centenario",
+      "sha256": "db9b5fcf4517443095a0cbb475652597d061dda2335827f7303cc6750526334d",
+      "triangles": {
+        "Painted_Bark": 7960,
+        "Painted_Foliage": 4040
+      },
+      "groups": 568,
+      "shoots": 76,
+      "folds": 316,
+      "error_m": 6.16100648527758e-07,
+      "views": {
+        "frente": {
+          "area": 166399,
+          "gap": 0.13142367269717395
+        },
+        "lateral": {
+          "area": 145145,
+          "gap": 0.10215989080105987
+        },
+        "arriba": {
+          "area": 234028,
+          "gap": 0.1758861745374416
+        },
+        "oblicua": {
+          "area": 137788,
+          "gap": 0.12692657020238088
+        },
+        "abajo": {
+          "area": 189536,
+          "gap": 0.15947723543791462
+        }
+      }
+    },
+    "centenario-0-b": {
+      "folder": "../adaptativo-02/centenario",
+      "sha256": "b7a23b23a28be071e222d80fe466bb3fdb89ddcabfae968cd4c87c835d41a1fa",
+      "triangles": {
+        "Painted_Bark": 5228,
+        "Painted_Foliage": 1728
+      },
+      "groups": 288,
+      "shoots": 8,
+      "folds": 0,
+      "error_m": 8.295709657622085e-07,
+      "views": {
+        "frente": {
+          "area": 188155,
+          "gap": 0.07838988239558384
+        },
+        "lateral": {
+          "area": 177021,
+          "gap": 0.09143587427374818
+        },
+        "arriba": {
+          "area": 263947,
+          "gap": 0.1521981428126335
+        },
+        "oblicua": {
+          "area": 169130,
+          "gap": 0.06486196581905442
+        },
+        "abajo": {
+          "area": 203001,
+          "gap": 0.12898658302690688
+        }
+      }
+    },
+    "centenario-0-e": {
+      "folder": "centenario",
+      "sha256": "f4cc00b2e857d9ca653c9542af39f671c769bc7dccf50aa517a3813766c39416",
+      "triangles": {
+        "Painted_Bark": 5228,
+        "Painted_Foliage": 1770
+      },
+      "groups": 288,
+      "shoots": 8,
+      "folds": 21,
+      "error_m": 5.17264986953013e-07,
+      "views": {
+        "frente": {
+          "area": 201578,
+          "gap": 0.11631130638374992
+        },
+        "lateral": {
+          "area": 192083,
+          "gap": 0.12542856556283233
+        },
+        "arriba": {
+          "area": 276996,
+          "gap": 0.18062126803948209
+        },
+        "oblicua": {
+          "area": 176928,
+          "gap": 0.10521339592283577
+        },
+        "abajo": {
+          "area": 223330,
+          "gap": 0.1404770383973432
+        }
+      }
+    },
+    "centenario-0-d": {
+      "folder": "../ramillas-01/centenario",
+      "sha256": "60bccdbda20c53bd9c33bc3c471749054b35e606eac36671822a43394b196d8c",
+      "triangles": {
+        "Painted_Bark": 8150,
+        "Painted_Foliage": 3850
+      },
+      "groups": 540,
+      "shoots": 69,
+      "folds": 305,
+      "error_m": 5.309575203718887e-07,
+      "views": {
+        "frente": {
+          "area": 202813,
+          "gap": 0.1044675963342297
+        },
+        "lateral": {
+          "area": 191567,
+          "gap": 0.11384446406208298
+        },
+        "arriba": {
+          "area": 286254,
+          "gap": 0.15852581336262692
+        },
+        "oblicua": {
+          "area": 175703,
+          "gap": 0.12167355040611298
+        },
+        "abajo": {
+          "area": 225980,
+          "gap": 0.14877093318115703
+        }
+      }
+    },
+    "centenario-6-b": {
+      "folder": "../adaptativo-02/centenario",
+      "sha256": "6a008e80340258233dcabd477bb7d7ad2883d0eb63bf5fb02a15a7b2f6fcfe4b",
+      "triangles": {
+        "Painted_Bark": 5226,
+        "Painted_Foliage": 1728
+      },
+      "groups": 288,
+      "shoots": 8,
+      "folds": 0,
+      "error_m": 8.316492199455271e-07,
+      "views": {
+        "frente": {
+          "area": 169729,
+          "gap": 0.08192562542258283
+        },
+        "lateral": {
+          "area": 142028,
+          "gap": 0.07568155046629832
+        },
+        "arriba": {
+          "area": 216599,
+          "gap": 0.17040484124248342
+        },
+        "oblicua": {
+          "area": 134870,
+          "gap": 0.07498473968299692
+        },
+        "abajo": {
+          "area": 180805,
+          "gap": 0.1212991582589763
+        }
+      }
+    },
+    "centenario-6-e": {
+      "folder": "centenario",
+      "sha256": "2cf39b8d78d0c6e747aaf4c6b8593e5af178bd2627e4a7304f266d0b38aa243f",
+      "triangles": {
+        "Painted_Bark": 5226,
+        "Painted_Foliage": 1772
+      },
+      "groups": 288,
+      "shoots": 8,
+      "folds": 22,
+      "error_m": 5.914906624178803e-07,
+      "views": {
+        "frente": {
+          "area": 176203,
+          "gap": 0.1335659229208925
+        },
+        "lateral": {
+          "area": 155701,
+          "gap": 0.09328569476170952
+        },
+        "arriba": {
+          "area": 237834,
+          "gap": 0.17615764678846374
+        },
+        "oblicua": {
+          "area": 144425,
+          "gap": 0.11655452905632943
+        },
+        "abajo": {
+          "area": 200051,
+          "gap": 0.1325887910421648
+        }
+      }
+    },
+    "centenario-6-d": {
+      "folder": "../ramillas-01/centenario",
+      "sha256": "5c44a4d5377e3e0f7629290020a55941e3f153f8c140574207fb540aece23aca",
+      "triangles": {
+        "Painted_Bark": 8178,
+        "Painted_Foliage": 3822
+      },
+      "groups": 536,
+      "shoots": 68,
+      "folds": 303,
+      "error_m": 5.914906624178803e-07,
+      "views": {
+        "frente": {
+          "area": 172875,
+          "gap": 0.12906558485463152
+        },
+        "lateral": {
+          "area": 148218,
+          "gap": 0.11213937536200759
+        },
+        "arriba": {
+          "area": 230384,
+          "gap": 0.18131295721781762
+        },
+        "oblicua": {
+          "area": 138719,
+          "gap": 0.13368723551641598
+        },
+        "abajo": {
+          "area": 189523,
+          "gap": 0.15614976380707996
+        }
+      }
+    },
+    "centenario-24-b": {
+      "folder": "../adaptativo-02/centenario",
+      "sha256": "40fe67a6ddf1f6ff0149c33e421abfce11be6e0dd9da07eb7943dd6f3a06c156",
+      "triangles": {
+        "Painted_Bark": 5230,
+        "Painted_Foliage": 1728
+      },
+      "groups": 288,
+      "shoots": 8,
+      "folds": 0,
+      "error_m": 1.0027560235471263e-06,
+      "views": {
+        "frente": {
+          "area": 164569,
+          "gap": 0.07421200375785465
+        },
+        "lateral": {
+          "area": 172569,
+          "gap": 0.07038543378134511
+        },
+        "arriba": {
+          "area": 238910,
+          "gap": 0.18594666793874923
+        },
+        "oblicua": {
+          "area": 145018,
+          "gap": 0.09951876804619826
+        },
+        "abajo": {
+          "area": 192456,
+          "gap": 0.17154811715481172
+        }
+      }
+    },
+    "centenario-24-e": {
+      "folder": "centenario",
+      "sha256": "a7a6587a44aecaa7dec20f2c4fd98f1ce002ed8a632024e75e08c50b7d5e7160",
+      "triangles": {
+        "Painted_Bark": 5230,
+        "Painted_Foliage": 1768
+      },
+      "groups": 288,
+      "shoots": 8,
+      "folds": 20,
+      "error_m": 5.503085153504985e-07,
+      "views": {
+        "frente": {
+          "area": 163968,
+          "gap": 0.1403288685369682
+        },
+        "lateral": {
+          "area": 178106,
+          "gap": 0.1245831874377138
+        },
+        "arriba": {
+          "area": 253047,
+          "gap": 0.20800253507881233
+        },
+        "oblicua": {
+          "area": 157569,
+          "gap": 0.1247166940917135
+        },
+        "abajo": {
+          "area": 202222,
+          "gap": 0.19707887804122115
+        }
+      }
+    },
+    "centenario-24-d": {
+      "folder": "../ramillas-01/centenario",
+      "sha256": "854ef8aa50ddec1aa55b71afb49a9e2039e7bf32cef58ea79226facffa3fcff0",
+      "triangles": {
+        "Painted_Bark": 8112,
+        "Painted_Foliage": 3888
+      },
+      "groups": 540,
+      "shoots": 69,
+      "folds": 324,
+      "error_m": 5.112601523789341e-07,
+      "views": {
+        "frente": {
+          "area": 168061,
+          "gap": 0.12292910143394783
+        },
+        "lateral": {
+          "area": 174645,
+          "gap": 0.14989091496754384
+        },
+        "arriba": {
+          "area": 260207,
+          "gap": 0.18810012198363102
+        },
+        "oblicua": {
+          "area": 152269,
+          "gap": 0.12086062901673446
+        },
+        "abajo": {
+          "area": 204347,
+          "gap": 0.1777553937014653
+        }
+      }
+    }
+  }
+}

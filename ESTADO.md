@@ -1,16 +1,26 @@
 # Estado del proyecto
-Última actualización: 2026-12-29.
+Última actualización: 2026-12-30.
 ## Situación actual
 
-[Color de las copas](docs/evidence/tonos-roble/informe.md). Robles 3.21.0–3.23.0
-en `presets/blueprints/tonos/` con pigmento por vértice y geometría de plenitud.
-56 pruebas dirigidas y 36 capturas Godot. [Comparador en el Toshiba](artifacts/produccion/tonos-01/index.html).
-Reimportar con `godot/oak_bark_import.gd` para reproducir el realce de puntas.
+Fase activa de [consolidación](plans/consolidacion.md). [Ramillas optimizadas E](docs/evidence/follaje-detalle/optimizadas/informe.md)
+4.9.0/4.10.0/4.11.0, [comparador B/E/D](artifacts/produccion/ramillas-opt-01/index.html). 12 GLB, 6998–6999 tris,
+dos materiales, madera y grupos de B. 45 pruebas y 156 vistas E revisadas. Maduro 3100 repetido idéntico.
+[Atlas y rama curva aprobados](docs/evidence/follaje-detalle/f3/user-acceptance.json). [Detalle D](docs/evidence/follaje-detalle/f8/informe.md)
+4.6.0–4.8.0, [comparador B/C/D](artifacts/produccion/ramillas-01/index.html). 12 GLB, 11 999–12 000 tris.
+Solo C y D admiten la excepción de detalle. E es la referencia optimizada aceptada. D sigue pendiente.
 
-[Copas más frondosas](docs/evidence/plenitud-roble/informe.md). Variantes
-3.18.0–3.20.0 en `presets/blueprints/plenitud/`. Menos fondo visible en las 12
-vistas medidas de los tres controles. Se conservan madera, anclajes, pinturas
-y triángulos. 53 pruebas dirigidas y 30 capturas Godot. [Comparador del Toshiba](artifacts/produccion/plenitud-01/index.html).
+[Crecimiento adaptativo
+de roble](docs/evidence/roble-adaptativo/informe.md), contrato 1.10. Sobre
+[tonos](docs/evidence/tonos-roble/informe.md) 3.21.0–3.23.0, B optimizado
+4.0.0/4.2.0/4.4.0 mantiene 6999 como máximo. C detalle 4.1.0/4.3.0/4.5.0
+admite 10 000–12 000 triángulos por excepción experimental del usuario.
+[Galería A/B/C del Toshiba](artifacts/produccion/adaptativo-02/index.html).
+36 GLB verificados, 468 capturas Godot y 71 pruebas dirigidas superadas.
+B 6894–6958 tris, C 11 058–11 394. Se corrigió el anclaje al simplificar.
+C dejó menos fondo que B en 46/48 vistas y que A en 24/48. Arte pendiente.
+Dos materiales, mismas pinturas. Usar `godot/oak_bark_import.gd` y reimportar.
+Se conservan las [copas de plenitud](docs/evidence/plenitud-roble/informe.md)
+3.18.0–3.20.0, las recetas anteriores y sus aprobaciones.
 
 [Raíces superficiales](docs/evidence/raices-roble/informe.md). Joven 3.15.0,
 maduro híbrido 3.16.0 y centenario 3.17.0 en `presets/blueprints/raices/`.
@@ -36,8 +46,7 @@ capturas Godot. Usar `godot/oak_bark_import.gd` para activar el pigmento.
 Árboles y proyecto en `artifacts/produccion/corteza-02/` del Toshiba.
 Comparativa inicial de ramas en `artifacts/produccion/corteza-01/index.html`.
 
-Fase activa de [consolidación](plans/consolidacion.md). El maduro experimental
-3.8.0 incorpora colonización espacial y silueta ajustable. El perfil híbrido
+El maduro experimental 3.8.0 incorpora colonización espacial y silueta ajustable. El perfil híbrido
 protege las primarias. [Comparativa, controles y reproducción](docs/evidence/colonizacion/informe.md).
 Se verificaron 62 preparaciones, 12 GLB de comparación, dos repeticiones F4,
 216 capturas Godot y 49 pruebas dirigidas. El adaptador opcional
@@ -45,8 +54,7 @@ Se verificaron 62 preparaciones, 12 GLB de comparación, dos repeticiones F4,
 Galería local en `artifacts/produccion/copa-38-01/abc/index.html`.
 Persisten huecos cenitales. Revisión artística pendiente.
 
-Las candidatas 3.6.0
-(maduro) y 3.7.0 (centenario) reservan madera para el centro y protegen la copa
+Las candidatas 3.6.0 (maduro) y 3.7.0 (centenario) reservan madera para el centro y protegen la copa
 del suelo. Se mantienen las aprobaciones y recetas anteriores. La muestra de
 pasto con separación se activa mediante `--spread`. Ver [resultados y reproducción](docs/evidence/consolidacion/informe.md).
 
@@ -62,14 +70,13 @@ dos materiales. Control 30–59 en Python, 90/90 sin exportar. Se generaron
 84 archivos y 62 comprobaciones de exportación y repetición. Los ocho GLB
 fueron idénticos byte por byte al repetir.
 
-Usar `artifacts/produccion/` para los nuevos lotes. Los resultados anteriores
-se consultan por enlaces tras verificar 45 099 archivos y liberar 27,5 GiB del SSD. Conectar el Toshiba antes de generar o revisar
-modelos. [Montaje y restauración](docs/almacenamiento.md).
+Conectar el Toshiba antes de usar `artifacts/produccion/` para lotes y modelos.
+[Montaje y restauración](docs/almacenamiento.md).
 
 ## Avances verificados
 
 [Sistema de blueprints](plans/sistema-blueprints.md): **B0–B5 cerrado técnicamente**.
-Dos tipos al cierre B5; catálogo actual: cinco tipos y 26 recetas, incluido sauce.
+Dos tipos al cierre B5; catálogo actual: cinco tipos y 53 recetas, incluido sauce.
 [F4 lenguaje natural](plans/f4-lenguaje-blueprints.md): **cerrado y aprobado por el usuario**.
 [Arquitectura O5/OF11](plans/arquitectura-roble.md): **familia madura3100–3104 aprobada**; registrada como roble3.0.0 con tres ejes ascendentes. O1–O5/OF8–OF10 históricos conservados.
 [Sauce pintado](plans/sauce-pintado.md): **1.1.0 cerrado y aprobado; 1.0.0 rechazado artísticamente**.
@@ -140,13 +147,11 @@ la familia ensayada**, como alternativa explícita a Q3.
 - Limpieza autorizada 2026-11-04: ~15,17 GiB recuperados; entregas y referencias conservadas; registros extensos locales en artifacts. [Inventario y alcance](docs/evidence/mantenimiento/limpieza-20261104/informe.md).
 ## Siguiente paso y pendientes
 
-Revisar con el usuario el color, las copas, raíces y uniones. Persisten huecos cenitales,
+Revisar D. El centenario E deja más huecos que B en 20/20 vistas medidas. Persisten huecos cenitales,
 cambios de dirección en la veta y algunas aristas bajo las ramas.
 
-Comparar las siluetas 3.6.0 y 3.8.0. Revisar con el usuario los ocho robles de control y las cuatro matas ajustadas
-antes de cambiar referencias o ampliar el catálogo. Valorar huecos y simetría
-desde arriba, sombras, anchura de hoja y repetición del pasto. Sin aceptación
-artística nueva, especies adicionales ni nuevas mediciones de rendimiento.
+Revisar siluetas 3.6.0 y 3.8.0, ocho robles de control y cuatro matas antes
+de cambiar referencias. Sin nuevas especies ni mediciones de rendimiento.
 
 ## Referencias y límites
 

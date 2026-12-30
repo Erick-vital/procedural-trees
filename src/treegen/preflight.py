@@ -22,7 +22,8 @@ def inspect(blueprint, instance):
         return dict(triangles=count)
     data = producer.prepare(resolved)
     count = data['ledger']['tree_projected_triangles']
-    if count > 6999:
+    limit = resolved['limits']['triangles'] if resolved['resolved_version'] == '1.10' else 6999
+    if count > limit:
         raise ValueError('Presupuesto F4 excedido')
     if min(v[2] for card in data['foliage'] for v in card['vertices']) < 0:
         raise ValueError('Follaje bajo el suelo')

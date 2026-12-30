@@ -21,6 +21,9 @@ def audit_contacts(path,groups,image):
         u=sum(v[3] for v in triangle)/3;v=1-sum(v[4] for v in triangle)/3
         tile=math.floor(v*GRID)*GRID+math.floor(u*GRID)
         by_tile.setdefault(tile,[]).append(triangle)
+    # Solo descartar triángulos cuya caja no puede cumplir la tolerancia.
+    boxes = [(min(xs)-1e-5, max(xs)+1e-5, min(ys)-1e-5, max(ys)+1e-5, tri)
+                 for tri in wood for xs,ys,*_ in [zip(*tri)]]
     records=[]
     for g in groups:
         root=g['root_normalized'];anchor=(g['anchor_m'][0],g['anchor_m'][2],-g['anchor_m'][1]);errors=[];alphas=[]
@@ -35,7 +38,11 @@ def audit_contacts(path,groups,image):
             if not candidates:raise ValueError('UV de contacto no cubierta por el GLB')
             errors.append(min(candidates));x=round(uv[0]*image.width);y=round(uv[1]*image.height)
             alphas.append(image.getpixel((x,y))[3])
-        wood_error=min(point_triangle_distance(anchor,*(v[:3] for v in tri)) for tri in wood)
+        x,y = anchor[:2]
+        candidates = [tri for left,right,bottom,top,tri in boxes if left<=x<=right and bottom<=y<=top] or wood
+        wood_error=min(point_triangle_distance(anchor,*(v[:3] for v in tri)) for tri in candidates)
+        if wood_error>=1e-5 and candidates is not wood:
+            wood_error=min(point_triangle_distance(anchor,*(v[:3] for v in tri)) for tri in wood)
         records.append({'id':g['id'],'wood_error_m':wood_error,'panel_errors_m':errors,'paint_alpha':alphas})
     worst=max(max(r['panel_errors_m']+[r['wood_error_m']]) for r in records)
     return {'passed':worst<1e-5 and min(min(r['paint_alpha']) for r in records)>=192,

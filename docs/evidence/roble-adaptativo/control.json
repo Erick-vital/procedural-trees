@@ -1,0 +1,1514 @@
+{
+  "godot": "4.7.2-stable (official)",
+  "renderer": "gl_compatibility",
+  "stats": {
+    "maduro": {
+      "A": {
+        "triangles": [
+          6159,
+          6946
+        ],
+        "median_gaps": {
+          "frente": 0.10621867519533681,
+          "lateral": 0.06635793717940124,
+          "arriba": 0.19845184433988267,
+          "oblicua": 0.1065649553167993
+        }
+      },
+      "B": {
+        "triangles": [
+          6894,
+          6932
+        ],
+        "median_gaps": {
+          "frente": 0.1614501071023268,
+          "lateral": 0.12994223349601827,
+          "arriba": 0.25658379470216564,
+          "oblicua": 0.17101570836929558
+        }
+      },
+      "C": {
+        "triangles": [
+          11297,
+          11324
+        ],
+        "median_gaps": {
+          "frente": 0.12875482748434552,
+          "lateral": 0.09771811732736183,
+          "arriba": 0.18840200513537914,
+          "oblicua": 0.14690222561741223
+        }
+      }
+    },
+    "joven": {
+      "A": {
+        "triangles": [
+          4658,
+          5268
+        ],
+        "median_gaps": {
+          "frente": 0.07724209298737647,
+          "lateral": 0.06827125682537763,
+          "arriba": 0.09291339816366104,
+          "oblicua": 0.09149292817922869
+        }
+      },
+      "B": {
+        "triangles": [
+          6942,
+          6955
+        ],
+        "median_gaps": {
+          "frente": 0.06705639155810873,
+          "lateral": 0.06097781905657618,
+          "arriba": 0.0789084239267191,
+          "oblicua": 0.07958597147868912
+        }
+      },
+      "C": {
+        "triangles": [
+          11058,
+          11369
+        ],
+        "median_gaps": {
+          "frente": 0.0680391647025989,
+          "lateral": 0.05518273004940505,
+          "arriba": 0.061649823787422564,
+          "oblicua": 0.06790675615949507
+        }
+      }
+    },
+    "centenario": {
+      "A": {
+        "triangles": [
+          6568,
+          6994
+        ],
+        "median_gaps": {
+          "frente": 0.09600705740549426,
+          "lateral": 0.09904532803969505,
+          "arriba": 0.22022755354249202,
+          "oblicua": 0.11007568673469953
+        }
+      },
+      "B": {
+        "triangles": [
+          6940,
+          6958
+        ],
+        "median_gaps": {
+          "frente": 0.14049732471829374,
+          "lateral": 0.14180256527960472,
+          "arriba": 0.2160485935482138,
+          "oblicua": 0.15325486283078776
+        }
+      },
+      "C": {
+        "triangles": [
+          11352,
+          11394
+        ],
+        "median_gaps": {
+          "frente": 0.11660024315692599,
+          "lateral": 0.12066171284405727,
+          "arriba": 0.17214602668172735,
+          "oblicua": 0.13383663937716633
+        }
+      }
+    }
+  },
+  "trees": {
+    "maduro-3100-a": {
+      "instance": {
+        "schema_version": "1.7",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "3.22.0",
+        "profile": "hibrido",
+        "seeds": {
+          "base": 3100,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "sha256": "d3ed1b3bc1825ab0b3adf7ca4aaaa066baa6d4b28223f43d1eabc8f53e5187bb",
+      "triangles": {
+        "Painted_Bark": 4623,
+        "Painted_Foliage": 1536
+      },
+      "groups": 216,
+      "shoots": 0,
+      "tiers": null,
+      "roots": 5,
+      "max_error_m": 7.267047521800474e-07,
+      "views": {
+        "frente": 0.13362946912242687,
+        "lateral": 0.11995169168774177,
+        "arriba": 0.19801026450848797,
+        "oblicua": 0.09128246659339388
+      },
+      "silhouette_px": {
+        "frente": 159932,
+        "lateral": 147196,
+        "arriba": 203144,
+        "oblicua": 141381
+      }
+    },
+    "maduro-3100-b": {
+      "instance": {
+        "schema_version": "1.10",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "4.2.0",
+        "profile": "optimizado",
+        "seeds": {
+          "base": 3100,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "sha256": "c28c66045cbc668e4f1b9cd487b0ea5d6e276264c5df5d90250810bdfc1ca0d6",
+      "triangles": {
+        "Painted_Bark": 5052,
+        "Painted_Foliage": 1842
+      },
+      "groups": 307,
+      "shoots": 33,
+      "tiers": {
+        "media": 111,
+        "grande": 141,
+        "fina": 55
+      },
+      "roots": 5,
+      "max_error_m": 7.588274118812571e-07,
+      "views": {
+        "frente": 0.200465872156013,
+        "lateral": 0.1800022719255765,
+        "arriba": 0.2674180813264903,
+        "oblicua": 0.17145189384444315
+      },
+      "silhouette_px": {
+        "frente": 168828,
+        "lateral": 160070,
+        "arriba": 211537,
+        "oblicua": 144705
+      }
+    },
+    "maduro-3100-c": {
+      "instance": {
+        "schema_version": "1.10",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "4.3.0",
+        "profile": "detalle",
+        "seeds": {
+          "base": 3100,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "sha256": "a92de1f44e450a54c23af7e0315ba9aed07c2247ddad99637bb8ae5817a4fac1",
+      "triangles": {
+        "Painted_Bark": 7937,
+        "Painted_Foliage": 3360
+      },
+      "groups": 560,
+      "shoots": 89,
+      "tiers": {
+        "media": 168,
+        "grande": 196,
+        "fina": 196
+      },
+      "roots": 5,
+      "max_error_m": 7.134239714052734e-07,
+      "views": {
+        "frente": 0.16860780065005418,
+        "lateral": 0.1875893076007868,
+        "arriba": 0.21033162258191868,
+        "oblicua": 0.1606795086866817
+      },
+      "silhouette_px": {
+        "frente": 181190,
+        "lateral": 158076,
+        "arriba": 232636,
+        "oblicua": 150744
+      }
+    },
+    "maduro-5-a": {
+      "instance": {
+        "schema_version": "1.7",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "3.22.0",
+        "profile": "hibrido",
+        "seeds": {
+          "base": 5,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "sha256": "5c7eaf0655151addf46d523497a5300ac7b09d2cb58e9a340fc1ca1910813842",
+      "triangles": {
+        "Painted_Bark": 5442,
+        "Painted_Foliage": 1504
+      },
+      "groups": 216,
+      "shoots": 0,
+      "tiers": null,
+      "roots": 0,
+      "max_error_m": 7.369834384035611e-07,
+      "views": {
+        "frente": 0.09591911351108111,
+        "lateral": 0.06033583905146818,
+        "arriba": 0.19645053351930358,
+        "oblicua": 0.08631402459070288
+      },
+      "silhouette_px": {
+        "frente": 192873,
+        "lateral": 189254,
+        "arriba": 233902,
+        "oblicua": 166755
+      }
+    },
+    "maduro-5-b": {
+      "instance": {
+        "schema_version": "1.10",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "4.2.0",
+        "profile": "optimizado",
+        "seeds": {
+          "base": 5,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "sha256": "d82fa2a1f035da200a55a629afe46b2b6948e99fd8f929a7febd00f9ffcdd7fe",
+      "triangles": {
+        "Painted_Bark": 5514,
+        "Painted_Foliage": 1416
+      },
+      "groups": 236,
+      "shoots": 8,
+      "tiers": {
+        "media": 83,
+        "grande": 119,
+        "fina": 34
+      },
+      "roots": 0,
+      "max_error_m": 8.070096778076766e-07,
+      "views": {
+        "frente": 0.15486368920388496,
+        "lateral": 0.11817920022243628,
+        "arriba": 0.23406484681503062,
+        "oblicua": 0.1691049159488899
+      },
+      "silhouette_px": {
+        "frente": 187903,
+        "lateral": 189356,
+        "arriba": 231755,
+        "oblicua": 162360
+      }
+    },
+    "maduro-5-c": {
+      "instance": {
+        "schema_version": "1.10",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "4.3.0",
+        "profile": "detalle",
+        "seeds": {
+          "base": 5,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "sha256": "4a15a4e5227cbc0a210469db86d8bdc445aaccc5d05667d963ff4f28e65fb264",
+      "triangles": {
+        "Painted_Bark": 8340,
+        "Painted_Foliage": 2964
+      },
+      "groups": 494,
+      "shoots": 73,
+      "tiers": {
+        "media": 145,
+        "grande": 183,
+        "fina": 166
+      },
+      "roots": 0,
+      "max_error_m": 8.101008018155373e-07,
+      "views": {
+        "frente": 0.1125267184160198,
+        "lateral": 0.1030505546011539,
+        "arriba": 0.16957874992270325,
+        "oblicua": 0.13780765774650974
+      },
+      "silhouette_px": {
+        "frente": 206439,
+        "lateral": 206365,
+        "arriba": 278112,
+        "oblicua": 195399
+      }
+    },
+    "maduro-11-a": {
+      "instance": {
+        "schema_version": "1.7",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "3.22.0",
+        "profile": "hibrido",
+        "seeds": {
+          "base": 11,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "sha256": "63a69c22599e0ae5c7f96a7fc98b497674111a52dedf3562fd71673dd4d62383",
+      "triangles": {
+        "Painted_Bark": 5400,
+        "Painted_Foliage": 1496
+      },
+      "groups": 216,
+      "shoots": 0,
+      "tiers": null,
+      "roots": 0,
+      "max_error_m": 8.089471318820165e-07,
+      "views": {
+        "frente": 0.08135352695064961,
+        "lateral": 0.07238003530733429,
+        "arriba": 0.1988934241712774,
+        "oblicua": 0.14699734240905893
+      },
+      "silhouette_px": {
+        "frente": 187730,
+        "lateral": 167620,
+        "arriba": 215303,
+        "oblicua": 162410
+      }
+    },
+    "maduro-11-b": {
+      "instance": {
+        "schema_version": "1.10",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "4.2.0",
+        "profile": "optimizado",
+        "seeds": {
+          "base": 11,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "sha256": "2bd3bdaa44e6c79049cdc03ae906c35d39803cdd4a84927df5ee1e6bf87d0977",
+      "triangles": {
+        "Painted_Bark": 5504,
+        "Painted_Foliage": 1428
+      },
+      "groups": 238,
+      "shoots": 8,
+      "tiers": {
+        "media": 86,
+        "grande": 114,
+        "fina": 38
+      },
+      "roots": 0,
+      "max_error_m": 8.278252266168877e-07,
+      "views": {
+        "frente": 0.11553424188299773,
+        "lateral": 0.14170526676960027,
+        "arriba": 0.2586909364221211,
+        "oblicua": 0.17057952289414804
+      },
+      "silhouette_px": {
+        "frente": 190512,
+        "lateral": 171672,
+        "arriba": 216838,
+        "oblicua": 171718
+      }
+    },
+    "maduro-11-c": {
+      "instance": {
+        "schema_version": "1.10",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "4.3.0",
+        "profile": "detalle",
+        "seeds": {
+          "base": 11,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "sha256": "7181eb6b4a756c81dadcc2b857c032446848f4c85d23a961a8dcc45906a3f14e",
+      "triangles": {
+        "Painted_Bark": 8324,
+        "Painted_Foliage": 3000
+      },
+      "groups": 500,
+      "shoots": 74,
+      "tiers": {
+        "media": 148,
+        "grande": 179,
+        "fina": 173
+      },
+      "roots": 0,
+      "max_error_m": 7.152902566742093e-07,
+      "views": {
+        "frente": 0.0777813119326662,
+        "lateral": 0.09238568005356974,
+        "arriba": 0.1794557909189342,
+        "oblicua": 0.11771132049706405
+      },
+      "silhouette_px": {
+        "frente": 211206,
+        "lateral": 190575,
+        "arriba": 252289,
+        "oblicua": 190679
+      }
+    },
+    "maduro-22-a": {
+      "instance": {
+        "schema_version": "1.7",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "3.22.0",
+        "profile": "hibrido",
+        "seeds": {
+          "base": 22,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "sha256": "36f37213931a24b8dd73319eae88a039e4a262151fbf2e0a60545b7d848f02d9",
+      "triangles": {
+        "Painted_Bark": 5431,
+        "Painted_Foliage": 1508
+      },
+      "groups": 216,
+      "shoots": 0,
+      "tiers": null,
+      "roots": 0,
+      "max_error_m": 7.540179472568906e-07,
+      "views": {
+        "frente": 0.11651823687959252,
+        "lateral": 0.055791324663381776,
+        "arriba": 0.20274273221855077,
+        "oblicua": 0.12184744404020473
+      },
+      "silhouette_px": {
+        "frente": 172415,
+        "lateral": 151960,
+        "arriba": 191093,
+        "oblicua": 142410
+      }
+    },
+    "maduro-22-b": {
+      "instance": {
+        "schema_version": "1.10",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "4.2.0",
+        "profile": "optimizado",
+        "seeds": {
+          "base": 22,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "sha256": "aacdf6436fd57e494ddf6148c369565303a0b3f8bc738868d272e6727fb6ea84",
+      "triangles": {
+        "Painted_Bark": 5506,
+        "Painted_Foliage": 1422
+      },
+      "groups": 237,
+      "shoots": 7,
+      "tiers": {
+        "media": 88,
+        "grande": 121,
+        "fina": 28
+      },
+      "roots": 0,
+      "max_error_m": 8.49355354523388e-07,
+      "views": {
+        "frente": 0.16803652500076863,
+        "lateral": 0.11634843015055393,
+        "arriba": 0.2544766529822102,
+        "oblicua": 0.17233150397730776
+      },
+      "silhouette_px": {
+        "frente": 179618,
+        "lateral": 152703,
+        "arriba": 195172,
+        "oblicua": 149832
+      }
+    },
+    "maduro-22-c": {
+      "instance": {
+        "schema_version": "1.10",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "4.3.0",
+        "profile": "detalle",
+        "seeds": {
+          "base": 22,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "sha256": "b57d1518216ff34c869e4b0134cff80ccedbdf8b6e99ce0fdb5a70cf68b7c7a5",
+      "triangles": {
+        "Painted_Bark": 8329,
+        "Painted_Foliage": 2982
+      },
+      "groups": 497,
+      "shoots": 73,
+      "tiers": {
+        "media": 149,
+        "grande": 185,
+        "fina": 163
+      },
+      "roots": 0,
+      "max_error_m": 8.114119060215306e-07,
+      "views": {
+        "frente": 0.14498293655267122,
+        "lateral": 0.08317437041363498,
+        "arriba": 0.19734821935182403,
+        "oblicua": 0.15599679348831474
+      },
+      "silhouette_px": {
+        "frente": 194604,
+        "lateral": 165188,
+        "arriba": 225647,
+        "oblicua": 166953
+      }
+    },
+    "joven-3100-a": {
+      "instance": {
+        "schema_version": "1.8",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "3.21.0",
+        "profile": "joven",
+        "seeds": {
+          "base": 3100,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "sha256": "cf1a1ac5e91c451f15148f55b04ef531de5030db24ffdb44fc11591f2ffb0748",
+      "triangles": {
+        "Painted_Bark": 3378,
+        "Painted_Foliage": 1584
+      },
+      "groups": 264,
+      "shoots": 0,
+      "tiers": null,
+      "roots": 3,
+      "max_error_m": 2.604598845904499e-07,
+      "views": {
+        "frente": 0.06207898292903885,
+        "lateral": 0.11851729429819384,
+        "arriba": 0.1084482818526111,
+        "oblicua": 0.04515593665721596
+      },
+      "silhouette_px": {
+        "frente": 185321,
+        "lateral": 186676,
+        "arriba": 205278,
+        "oblicua": 138080
+      }
+    },
+    "joven-3100-b": {
+      "instance": {
+        "schema_version": "1.10",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "4.0.0",
+        "profile": "optimizado",
+        "seeds": {
+          "base": 3100,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "sha256": "75119b7d282805222fce012758a56e9f206b5a8c1b64b390815b4b04ddd31515",
+      "triangles": {
+        "Painted_Bark": 4210,
+        "Painted_Foliage": 2736
+      },
+      "groups": 456,
+      "shoots": 64,
+      "tiers": {
+        "media": 144,
+        "grande": 212,
+        "fina": 100
+      },
+      "roots": 3,
+      "max_error_m": 2.6526218675928523e-07,
+      "views": {
+        "frente": 0.059497841457180886,
+        "lateral": 0.056904733797662616,
+        "arriba": 0.07654789618150863,
+        "oblicua": 0.04635225779683286
+      },
+      "silhouette_px": {
+        "frente": 221590,
+        "lateral": 228750,
+        "arriba": 268800,
+        "oblicua": 172760
+      }
+    },
+    "joven-3100-c": {
+      "instance": {
+        "schema_version": "1.10",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "4.1.0",
+        "profile": "detalle",
+        "seeds": {
+          "base": 3100,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "sha256": "7537cfb444c2184b3e3ec59908623b56e1f608a361e806c5ab75fbe7517c8057",
+      "triangles": {
+        "Painted_Bark": 7066,
+        "Painted_Foliage": 4296
+      },
+      "groups": 716,
+      "shoots": 113,
+      "tiers": {
+        "media": 193,
+        "grande": 261,
+        "fina": 262
+      },
+      "roots": 3,
+      "max_error_m": 2.571331761260056e-07,
+      "views": {
+        "frente": 0.06539397834877801,
+        "lateral": 0.050194782198087595,
+        "arriba": 0.056578124457107117,
+        "oblicua": 0.0334140100961206
+      },
+      "silhouette_px": {
+        "frente": 221380,
+        "lateral": 232237,
+        "arriba": 283382,
+        "oblicua": 178883
+      }
+    },
+    "joven-3101-a": {
+      "instance": {
+        "schema_version": "1.8",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "3.21.0",
+        "profile": "joven",
+        "seeds": {
+          "base": 3101,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "sha256": "f719d98766b55c69636f0ce29e112b8dab5653b393bc3ef9c31c3a4db3f955b1",
+      "triangles": {
+        "Painted_Bark": 3635,
+        "Painted_Foliage": 1584
+      },
+      "groups": 264,
+      "shoots": 0,
+      "tiers": null,
+      "roots": 3,
+      "max_error_m": 2.402063532994651e-07,
+      "views": {
+        "frente": 0.13930456030292265,
+        "lateral": 0.061050698648609875,
+        "arriba": 0.0850133121473936,
+        "oblicua": 0.10121285558978076
+      },
+      "silhouette_px": {
+        "frente": 198664,
+        "lateral": 163626,
+        "arriba": 193484,
+        "oblicua": 158733
+      }
+    },
+    "joven-3101-b": {
+      "instance": {
+        "schema_version": "1.10",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "4.0.0",
+        "profile": "optimizado",
+        "seeds": {
+          "base": 3101,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "sha256": "a373387ff4362f92e612aefb1c4d6535bf9025b76b670c144fc33bf0009c57c6",
+      "triangles": {
+        "Painted_Bark": 4363,
+        "Painted_Foliage": 2592
+      },
+      "groups": 432,
+      "shoots": 56,
+      "tiers": {
+        "media": 143,
+        "grande": 200,
+        "fina": 89
+      },
+      "roots": 3,
+      "max_error_m": 2.7116078346413783e-07,
+      "views": {
+        "frente": 0.10938488332799001,
+        "lateral": 0.0729635899348693,
+        "arriba": 0.08532542643797202,
+        "oblicua": 0.0832861478528719
+      },
+      "silhouette_px": {
+        "frente": 243940,
+        "lateral": 198913,
+        "arriba": 267625,
+        "oblicua": 208776
+      }
+    },
+    "joven-3101-c": {
+      "instance": {
+        "schema_version": "1.10",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "4.1.0",
+        "profile": "detalle",
+        "seeds": {
+          "base": 3101,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "sha256": "4e613fdf7bd769b7a9f13cd72f79535cc6f74420712b4bf69b7b30786170a9e9",
+      "triangles": {
+        "Painted_Bark": 7241,
+        "Painted_Foliage": 4128
+      },
+      "groups": 688,
+      "shoots": 106,
+      "tiers": {
+        "media": 193,
+        "grande": 250,
+        "fina": 245
+      },
+      "roots": 3,
+      "max_error_m": 2.9885427660378044e-07,
+      "views": {
+        "frente": 0.09948964118916202,
+        "lateral": 0.0696640174446963,
+        "arriba": 0.06672152311773802,
+        "oblicua": 0.07958869360391375
+      },
+      "silhouette_px": {
+        "frente": 250763,
+        "lateral": 200236,
+        "arriba": 279276,
+        "oblicua": 215352
+      }
+    },
+    "joven-3102-a": {
+      "instance": {
+        "schema_version": "1.8",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "3.21.0",
+        "profile": "joven",
+        "seeds": {
+          "base": 3102,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "sha256": "fa6f07b074513d1e6e6e67763f10d92bdb9455ef9d17167d366d1703c57f1201",
+      "triangles": {
+        "Painted_Bark": 3074,
+        "Painted_Foliage": 1584
+      },
+      "groups": 264,
+      "shoots": 0,
+      "tiers": null,
+      "roots": 3,
+      "max_error_m": 2.3974931934551716e-07,
+      "views": {
+        "frente": 0.09088886309109202,
+        "lateral": 0.04306281398563674,
+        "arriba": 0.03979957282475027,
+        "oblicua": 0.09855056137584019
+      },
+      "silhouette_px": {
+        "frente": 187946,
+        "lateral": 141909,
+        "arriba": 178025,
+        "oblicua": 144039
+      }
+    },
+    "joven-3102-b": {
+      "instance": {
+        "schema_version": "1.10",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "4.0.0",
+        "profile": "optimizado",
+        "seeds": {
+          "base": 3102,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "sha256": "c349f5facb18a7d551c48ee7ba566ad978d4c83e9812134fd5e7e8629e52d96c",
+      "triangles": {
+        "Painted_Bark": 4036,
+        "Painted_Foliage": 2916
+      },
+      "groups": 486,
+      "shoots": 74,
+      "tiers": {
+        "media": 151,
+        "grande": 218,
+        "fina": 117
+      },
+      "roots": 3,
+      "max_error_m": 2.6214364458653567e-07,
+      "views": {
+        "frente": 0.0729335964708614,
+        "lateral": 0.029158097036312756,
+        "arriba": 0.043941878276628335,
+        "oblicua": 0.08315496977207014
+      },
+      "silhouette_px": {
+        "frente": 228607,
+        "lateral": 181196,
+        "arriba": 247683,
+        "oblicua": 186813
+      }
+    },
+    "joven-3102-c": {
+      "instance": {
+        "schema_version": "1.10",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "4.1.0",
+        "profile": "detalle",
+        "seeds": {
+          "base": 3102,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "sha256": "67ebd70971b280cef60e8336a1906b4d22a9cc67ef5a709f3d05182ae0d539b8",
+      "triangles": {
+        "Painted_Bark": 6738,
+        "Painted_Foliage": 4320
+      },
+      "groups": 720,
+      "shoots": 114,
+      "tiers": {
+        "media": 191,
+        "grande": 258,
+        "fina": 271
+      },
+      "roots": 3,
+      "max_error_m": 2.4664700754635155e-07,
+      "views": {
+        "frente": 0.07068435105641978,
+        "lateral": 0.0258201557705924,
+        "arriba": 0.03429267976958426,
+        "oblicua": 0.0649431114115129
+      },
+      "silhouette_px": {
+        "frente": 227411,
+        "lateral": 182997,
+        "arriba": 251175,
+        "oblicua": 187213
+      }
+    },
+    "joven-3103-a": {
+      "instance": {
+        "schema_version": "1.8",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "3.21.0",
+        "profile": "joven",
+        "seeds": {
+          "base": 3103,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "sha256": "fe565b3aab0b1ed4e42530e9a7cd863430fae9d64be0f23efe53c6461658c94e",
+      "triangles": {
+        "Painted_Bark": 3684,
+        "Painted_Foliage": 1584
+      },
+      "groups": 264,
+      "shoots": 0,
+      "tiers": null,
+      "roots": 3,
+      "max_error_m": 2.455817269483613e-07,
+      "views": {
+        "frente": 0.06359532288366093,
+        "lateral": 0.0754918150021454,
+        "arriba": 0.10081348417992848,
+        "oblicua": 0.08443529498261719
+      },
+      "silhouette_px": {
+        "frente": 200370,
+        "lateral": 213309,
+        "arriba": 214991,
+        "oblicua": 174340
+      }
+    },
+    "joven-3103-b": {
+      "instance": {
+        "schema_version": "1.10",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "4.0.0",
+        "profile": "optimizado",
+        "seeds": {
+          "base": 3103,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "sha256": "55d7989fd55eaa361cfe2a07c8efa146bb07ddc5038c9f023f1d5d2f07084d6b",
+      "triangles": {
+        "Painted_Bark": 4386,
+        "Painted_Foliage": 2556
+      },
+      "groups": 426,
+      "shoots": 54,
+      "tiers": {
+        "media": 140,
+        "grande": 198,
+        "fina": 88
+      },
+      "roots": 3,
+      "max_error_m": 2.801414961751558e-07,
+      "views": {
+        "frente": 0.061179186645356064,
+        "lateral": 0.06505090431548974,
+        "arriba": 0.08126895167192957,
+        "oblicua": 0.07601697318530812
+      },
+      "silhouette_px": {
+        "frente": 235524,
+        "lateral": 248902,
+        "arriba": 269575,
+        "oblicua": 205163
+      }
+    },
+    "joven-3103-c": {
+      "instance": {
+        "schema_version": "1.10",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "4.1.0",
+        "profile": "detalle",
+        "seeds": {
+          "base": 3103,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "sha256": "72d86815815e4d750e95194551ae9983a50878f917519fa68e59c70cc91c9715",
+      "triangles": {
+        "Painted_Bark": 7288,
+        "Painted_Foliage": 4080
+      },
+      "groups": 680,
+      "shoots": 104,
+      "tiers": {
+        "media": 190,
+        "grande": 248,
+        "fina": 242
+      },
+      "roots": 3,
+      "max_error_m": 2.688646228702901e-07,
+      "views": {
+        "frente": 0.06064174821710643,
+        "lateral": 0.0601706779007225,
+        "arriba": 0.0679771638888308,
+        "oblicua": 0.07087040090747723
+      },
+      "silhouette_px": {
+        "frente": 240212,
+        "lateral": 252942,
+        "arriba": 286479,
+        "oblicua": 215991
+      }
+    },
+    "centenario-3100-a": {
+      "instance": {
+        "schema_version": "1.9",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "3.23.0",
+        "profile": "centenario",
+        "seeds": {
+          "base": 3100,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "sha256": "1e0c2f8d0c961de7345accdf1f52444de43484571899be4ec647ef80ab2eeb59",
+      "triangles": {
+        "Painted_Bark": 4984,
+        "Painted_Foliage": 1584
+      },
+      "groups": 264,
+      "shoots": 0,
+      "tiers": null,
+      "roots": 6,
+      "max_error_m": 1.0009973444908517e-06,
+      "views": {
+        "frente": 0.1128340761968409,
+        "lateral": 0.10719768634420726,
+        "arriba": 0.21907943918104567,
+        "oblicua": 0.07690153429663069
+      },
+      "silhouette_px": {
+        "frente": 156646,
+        "lateral": 140153,
+        "arriba": 204748,
+        "oblicua": 138438
+      }
+    },
+    "centenario-3100-b": {
+      "instance": {
+        "schema_version": "1.10",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "4.4.0",
+        "profile": "optimizado",
+        "seeds": {
+          "base": 3100,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "sha256": "1b85b7dacaf791aae64604fac306bbf0c77f340a15041c00e65e9f855150ff09",
+      "triangles": {
+        "Painted_Bark": 5140,
+        "Painted_Foliage": 1800
+      },
+      "groups": 300,
+      "shoots": 12,
+      "tiers": {
+        "media": 91,
+        "grande": 177,
+        "fina": 32
+      },
+      "roots": 6,
+      "max_error_m": 9.076579705952795e-07,
+      "views": {
+        "frente": 0.16888581800882374,
+        "lateral": 0.15268089768825527,
+        "arriba": 0.2023853113033396,
+        "oblicua": 0.16834588020350602
+      },
+      "silhouette_px": {
+        "frente": 153947,
+        "lateral": 138419,
+        "arriba": 221456,
+        "oblicua": 134860
+      }
+    },
+    "centenario-3100-c": {
+      "instance": {
+        "schema_version": "1.10",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "4.5.0",
+        "profile": "detalle",
+        "seeds": {
+          "base": 3100,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "sha256": "4bfe859a67829149ebd4d3db317344cd11f4fdb709394aaf64c0dd102f16ef22",
+      "triangles": {
+        "Painted_Bark": 7960,
+        "Painted_Foliage": 3408
+      },
+      "groups": 568,
+      "shoots": 76,
+      "tiers": {
+        "media": 155,
+        "grande": 241,
+        "fina": 172
+      },
+      "roots": 6,
+      "max_error_m": 8.566393709746919e-07,
+      "views": {
+        "frente": 0.1461298415916724,
+        "lateral": 0.12870347366878795,
+        "arriba": 0.17514912963217233,
+        "oblicua": 0.16198465036573736
+      },
+      "silhouette_px": {
+        "frente": 163922,
+        "lateral": 144853,
+        "arriba": 238746,
+        "oblicua": 137473
+      }
+    },
+    "centenario-0-a": {
+      "instance": {
+        "schema_version": "1.9",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "3.23.0",
+        "profile": "centenario",
+        "seeds": {
+          "base": 0,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "sha256": "c91440e6e89c1f440128fb21fe5c8117d80bc1aad5c0a4a5a7f728388313f440",
+      "triangles": {
+        "Painted_Bark": 5356,
+        "Painted_Foliage": 1584
+      },
+      "groups": 264,
+      "shoots": 0,
+      "tiers": null,
+      "roots": 6,
+      "max_error_m": 8.734213699588416e-07,
+      "views": {
+        "frente": 0.10304529386434873,
+        "lateral": 0.11557337184796546,
+        "arriba": 0.21449019821497559,
+        "oblicua": 0.11456583537924797
+      },
+      "silhouette_px": {
+        "frente": 179138,
+        "lateral": 180033,
+        "arriba": 237894,
+        "oblicua": 164457
+      }
+    },
+    "centenario-0-b": {
+      "instance": {
+        "schema_version": "1.10",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "4.4.0",
+        "profile": "optimizado",
+        "seeds": {
+          "base": 0,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "sha256": "b7a23b23a28be071e222d80fe466bb3fdb89ddcabfae968cd4c87c835d41a1fa",
+      "triangles": {
+        "Painted_Bark": 5228,
+        "Painted_Foliage": 1728
+      },
+      "groups": 288,
+      "shoots": 8,
+      "tiers": {
+        "media": 80,
+        "grande": 177,
+        "fina": 31
+      },
+      "roots": 6,
+      "max_error_m": 8.295709657622085e-07,
+      "views": {
+        "frente": 0.1373536686728287,
+        "lateral": 0.1650823594142239,
+        "arriba": 0.18995023988535692,
+        "oblicua": 0.1381638454580695
+      },
+      "silhouette_px": {
+        "frente": 188155,
+        "lateral": 177021,
+        "arriba": 263947,
+        "oblicua": 169130
+      }
+    },
+    "centenario-0-c": {
+      "instance": {
+        "schema_version": "1.10",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "4.5.0",
+        "profile": "detalle",
+        "seeds": {
+          "base": 0,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "sha256": "3e5d9f1a40c29745cc3494c471e3023d5f85084c545e6a66cd21591ab3a58d5f",
+      "triangles": {
+        "Painted_Bark": 8150,
+        "Painted_Foliage": 3240
+      },
+      "groups": 540,
+      "shoots": 69,
+      "tiers": {
+        "media": 141,
+        "grande": 238,
+        "fina": 161
+      },
+      "roots": 6,
+      "max_error_m": 8.687771914610373e-07,
+      "views": {
+        "frente": 0.10378133167766551,
+        "lateral": 0.12597821761749664,
+        "arriba": 0.14380243880694593,
+        "oblicua": 0.11979906964724124
+      },
+      "silhouette_px": {
+        "frente": 199543,
+        "lateral": 190171,
+        "arriba": 290731,
+        "oblicua": 180155
+      }
+    },
+    "centenario-6-a": {
+      "instance": {
+        "schema_version": "1.9",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "3.23.0",
+        "profile": "centenario",
+        "seeds": {
+          "base": 6,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "sha256": "4e8973e6acc6bdba3faf985e25128d96627c3a02f2c90a8dc7d4f64c38eaa5b6",
+      "triangles": {
+        "Painted_Bark": 5410,
+        "Painted_Foliage": 1584
+      },
+      "groups": 264,
+      "shoots": 0,
+      "tiers": null,
+      "roots": 0,
+      "max_error_m": 8.649257730574142e-07,
+      "views": {
+        "frente": 0.08190032373579294,
+        "lateral": 0.09089296973518285,
+        "arriba": 0.2406471598118982,
+        "oblicua": 0.10558553809015109
+      },
+      "silhouette_px": {
+        "frente": 171008,
+        "lateral": 138417,
+        "arriba": 203461,
+        "oblicua": 128937
+      }
+    },
+    "centenario-6-b": {
+      "instance": {
+        "schema_version": "1.10",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "4.4.0",
+        "profile": "optimizado",
+        "seeds": {
+          "base": 6,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "sha256": "6a008e80340258233dcabd477bb7d7ad2883d0eb63bf5fb02a15a7b2f6fcfe4b",
+      "triangles": {
+        "Painted_Bark": 5226,
+        "Painted_Foliage": 1728
+      },
+      "groups": 288,
+      "shoots": 8,
+      "tiers": {
+        "grande": 182,
+        "media": 80,
+        "fina": 26
+      },
+      "roots": 0,
+      "max_error_m": 8.316492199455271e-07,
+      "views": {
+        "frente": 0.14364098076375878,
+        "lateral": 0.13092423287095417,
+        "arriba": 0.229711875793088,
+        "oblicua": 0.11601159838510523
+      },
+      "silhouette_px": {
+        "frente": 169729,
+        "lateral": 142028,
+        "arriba": 216599,
+        "oblicua": 134870
+      }
+    },
+    "centenario-6-c": {
+      "instance": {
+        "schema_version": "1.10",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "4.5.0",
+        "profile": "detalle",
+        "seeds": {
+          "base": 6,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "sha256": "15c1950bcb4b8441370f8179d2130192d507314cec1cfba2c4e9686f24dc7746",
+      "triangles": {
+        "Painted_Bark": 8178,
+        "Painted_Foliage": 3216
+      },
+      "groups": 536,
+      "shoots": 68,
+      "tiers": {
+        "grande": 242,
+        "media": 140,
+        "fina": 154
+      },
+      "roots": 0,
+      "max_error_m": 8.416078802247351e-07,
+      "views": {
+        "frente": 0.12941915463618647,
+        "lateral": 0.1153452080706179,
+        "arriba": 0.1857580055236247,
+        "oblicua": 0.10127776467487062
+      },
+      "silhouette_px": {
+        "frente": 173507,
+        "lateral": 146143,
+        "arriba": 232371,
+        "oblicua": 140356
+      }
+    },
+    "centenario-24-a": {
+      "instance": {
+        "schema_version": "1.9",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "3.23.0",
+        "profile": "centenario",
+        "seeds": {
+          "base": 24,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "sha256": "c4fe324849ab35967c0bd25be299c273d388357267b9629e6ebe6b0b255277c1",
+      "triangles": {
+        "Painted_Bark": 5318,
+        "Painted_Foliage": 1584
+      },
+      "groups": 264,
+      "shoots": 0,
+      "tiers": null,
+      "roots": 0,
+      "max_error_m": 9.268501690380038e-07,
+      "views": {
+        "frente": 0.0889688209466398,
+        "lateral": 0.08764245712666972,
+        "arriba": 0.22137566790393837,
+        "oblicua": 0.12001597941475393
+      },
+      "silhouette_px": {
+        "frente": 164125,
+        "lateral": 167476,
+        "arriba": 227180,
+        "oblicua": 149790
+      }
+    },
+    "centenario-24-b": {
+      "instance": {
+        "schema_version": "1.10",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "4.4.0",
+        "profile": "optimizado",
+        "seeds": {
+          "base": 24,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "sha256": "40fe67a6ddf1f6ff0149c33e421abfce11be6e0dd9da07eb7943dd6f3a06c156",
+      "triangles": {
+        "Painted_Bark": 5230,
+        "Painted_Foliage": 1728
+      },
+      "groups": 288,
+      "shoots": 8,
+      "tiers": {
+        "grande": 176,
+        "media": 85,
+        "fina": 27
+      },
+      "roots": 0,
+      "max_error_m": 1.0027560235471263e-06,
+      "views": {
+        "frente": 0.12600955854190604,
+        "lateral": 0.12226798282887712,
+        "arriba": 0.23037587697200887,
+        "oblicua": 0.19075426362509473
+      },
+      "silhouette_px": {
+        "frente": 164569,
+        "lateral": 172569,
+        "arriba": 238910,
+        "oblicua": 145018
+      }
+    },
+    "centenario-24-c": {
+      "instance": {
+        "schema_version": "1.10",
+        "blueprint_id": "roble_copa_ancha",
+        "blueprint_version": "4.5.0",
+        "profile": "detalle",
+        "seeds": {
+          "base": 24,
+          "canopy": 17,
+          "paint": 2718
+        },
+        "overrides": {}
+      },
+      "sha256": "7f4d172e9e2a749b0b7e7d24b61c94135778318fb4bbc7a3fe05d18905aeed05",
+      "triangles": {
+        "Painted_Bark": 8112,
+        "Painted_Foliage": 3240
+      },
+      "groups": 540,
+      "shoots": 69,
+      "tiers": {
+        "grande": 237,
+        "media": 146,
+        "fina": 157
+      },
+      "roots": 0,
+      "max_error_m": 8.76086368170012e-07,
+      "views": {
+        "frente": 0.10214095796350879,
+        "lateral": 0.10734675644461877,
+        "arriba": 0.1691429237312824,
+        "oblicua": 0.14787420910709145
+      },
+      "silhouette_px": {
+        "frente": 172364,
+        "lateral": 179338,
+        "arriba": 267862,
+        "oblicua": 152844
+      }
+    }
+  }
+}

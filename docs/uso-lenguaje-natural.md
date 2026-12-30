@@ -29,8 +29,11 @@ reproducir resultados; no es un intérprete de lenguaje natural por sí sola.
    Inspeccionar los parámetros resueltos. Preparar el resultado concreto sin
    pedir otra confirmación para generar dentro del alcance autorizado.
 5. Ejecutar `generate-blueprint-plan` en otra carpeta nueva. Cada árbol debe
-   tener ≤6999 triángulos y ≤2 materiales. Los rangos no garantizan que todas las
-   combinaciones generen un árbol válido; ante un fallo, conservarlo y explicar
+   tener ≤6999 triángulos y ≤2 materiales. La [excepción experimental de
+   detalle](../plans/consolidacion.md) permite 10 000–12 000 triángulos solo
+   en `roble_copa_ancha` 4.1.0, 4.3.0 y 4.5.0–4.8.0 con dos materiales. Los rangos no
+   garantizan que todas las combinaciones generen un árbol válido.
+   Ante un fallo, conservarlo y explicar
    cualquier revisión en un plan nuevo. No ocultar fallos ni ajustar por semilla.
 6. Revisar los resultados visualmente en Godot, con cámaras compartidas si se
    comparan cambios. Distinguir verificación técnica de aceptación artística.
@@ -40,8 +43,13 @@ Se pueden variar perfiles, estructura y ocupación usando controles existentes.
 `canopy.group_count` y pesos regionales cambian ocupación; `base.foliage_density`
 controla moldes históricos, no densidad de tarjetas. `base.asymmetry` modifica
 ramas. `canopy.leaf_length_m` es tamaño del grupo pintado; no una hoja botánica.
-Cambiar solo `seeds.canopy` conserva madera; cambiar la estructura puede mover
-soportes y follaje. La pintura aprobada se reutiliza, no se regenera.
+En el roble 2.2.0 cambiar solo `seeds.canopy` conserva madera. Cambiar la
+estructura puede mover soportes y follaje. En el contrato adaptativo 1.10
+la distribución inicial afecta a los cálculos de luz y carga. Cambiar la semilla de copa puede cambiar la madera secundaria.
+Las recetas 4.6.0–4.11.0 reutilizan la pintura de ramillas aprobada. En ellas
+la semilla de pintura también varía la orientación y el tamaño de las láminas.
+Para ramillas con límite de 6999 tris usar 4.9.0 (joven), 4.10.0 (maduro)
+o 4.11.0 (centenario) con el perfil `optimizado`.
 
 ## Formato y reproducción
 
@@ -99,7 +107,7 @@ este inventario son consultables. Para ejecutarlos otra vez, preparar un plan
 nuevo con sus `blueprint.json` y `request.json`. Los recursos pintados se
 validan contra la receta. Conservar las versiones del entorno indicadas en README.
 
-- Los robles con contratos 1.7–1.9 preparan toda la geometría antes de Blender y
+- Los robles con contratos 1.7–1.10 preparan toda la geometría antes de Blender y
   cotejan su hash al generar. Pino pintado, sauce y abedul calculan triángulos
   desde las mallas Python. Revisar `diagnostics.json` para ver todos los rechazos.
 - RF3 histórico requiere tres materiales y queda fuera de F4. El pino geométrico

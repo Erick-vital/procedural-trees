@@ -18,10 +18,14 @@ def pigment(exposure, warmth):
 def apply(model, resolved):
     if resolved['blueprint_version'] not in VERSIONS:
         return
-    seed = validate_seed(resolved['paint_seed'])
+    tint(model, resolved['paint_seed'], 264, 900)
+
+
+def tint(model, paint_seed, max_groups, max_cards):
+    seed = validate_seed(paint_seed)
     cards = model['foliage']
     groups = model['groups']
-    if not 8 <= len(groups) <= 264 or not 3*len(groups) <= len(cards) <= 900:
+    if not 8 <= len(groups) <= max_groups or not 3*len(groups) <= len(cards) <= max_cards:
         raise ValueError('Copa fuera de los límites de pintura')
     centers = [g['center_m'] for g in groups]
     points = [p for card in cards for p in card['vertices']]
