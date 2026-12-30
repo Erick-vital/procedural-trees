@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
-"""Familia3.0.0: auditoría de cinco maduros y revisión Godot reproducible."""
+"""Auditoría de familias de robles con repetición y revisión en Godot."""
+from datetime import date
 import argparse
 import copy
 import html
+import json
+import subprocess
+from concurrent.futures import ThreadPoolExecutor
 import math
 import os
 from pathlib import Path
@@ -12,21 +16,33 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT / 'src'), str(ROOT / 'scripts')]
 from treegen.language import load_plan
-from treegen.evaluation import validate_result
 from review_pine_painted import read, write, run, sha, camera
 from verify_foliage_unit import GODOT
 from foliage_evidence import sheet
 
 
+def validate_export(path):
+    result = subprocess.run(
+        [sys.executable, '-m', 'treegen', 'validate', str(path)], cwd=ROOT,
+        env=dict(os.environ, PYTHONPATH=str(ROOT / 'src')), timeout=180,
+        text=True, stdout=subprocess.PIPE, check=True)
+    return json.loads(result.stdout)
+
+
 def audit(out):
-    _, _, rows = load_plan(out / 'plan')
+    recipe, document, rows = load_plan(out / 'plan')
     assert read(out / 'trees/batch.json')['status'] == 'completed'
     assert read(out / 'repeat/batch.json')['status'] == 'completed'
     checks, cases = {}, {}
-    accepted = read(ROOT / 'docs/evidence/oak-foliage/of11/user-acceptance.json')
+    if recipe['id'] != 'roble_copa_ancha' or recipe['version'] not in ('3.0.0', '3.6.0', '3.7.0'):
+        raise ValueError('Receta incompatible con la auditoría de familias')
+    checks['registered-recipe'] = recipe == read(ROOT / 'blueprints' / recipe['id'] / (recipe['version']+'.json'))
+    paths = [out / directory / row['id'] for row in rows for directory in ('trees', 'repeat')]
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        reports = dict(zip(paths, pool.map(validate_export, paths)))
     for row in rows:
         name = row['id']
-        first, repeat = [validate_result(out / directory / name) for directory in ('trees', 'repeat')]
+        first, repeat = [reports[out / directory / name] for directory in ('trees', 'repeat')]
         manifest = read(out / 'trees' / name / 'manifest.json')
         checks[name + '-repeat'] = first == repeat
         checks[name + '-budget'] = first['triangles'] <= 6999 and len(first['materials']) == 2
@@ -41,31 +57,39 @@ def audit(out):
                        'materials': first['materials'], 'glb_sha256': first['glb_sha256'],
                        'geometry_sha256': first['geometry_sha256'],
                        'maximum_contact_error_m': first['maximum_contact_error_m'],
-                       'lower_core_radius_m': first['lower_core_radius_m'],
                        'duration_seconds': manifest['duration_seconds'],
                        'repeat_duration_seconds': repeated_manifest['duration_seconds'],
                        'sources_sha256': manifest['sources_sha256']}
+        if 'lower_core_radius_m' in first:
+            cases[name]['lower_core_radius_m'] = first['lower_core_radius_m']
     checks['distinct-geometries'] = len({v['geometry_sha256'] for v in cases.values()}) == len(rows)
-    checks['approved-pilot-identical'] = cases['maduro-3100']['glb_sha256'] == accepted['approved_glb_sha256']
+    if recipe['version'] == '3.0.0':
+        accepted = read(ROOT / 'docs/evidence/oak-foliage/of11/user-acceptance.json')
+        checks['approved-pilot-identical'] = cases['maduro-3100']['glb_sha256'] == accepted['approved_glb_sha256']
     checks['same-generation-sources'] = all(v['sources_sha256'] == next(iter(cases.values()))['sources_sha256'] for v in cases.values())
     for v in cases.values():
         del v['sources_sha256']
-    result = {'version': 'oak-central-family-1.0', 'date': '2026-11-03',
+    result = {'version': 'oak-central-family-1.0', 'date': date.today().isoformat(),
               'checks': checks, 'passed': all(checks.values()), 'cases': cases,
-              'interpretation_origin': 'codex-session', 'independent_model_call': False,
-              'visual_review': 'pending', 'artistic_acceptance': 'pending-except-pilot',
+              'interpretation_origin': document['origin'], 'independent_model_call': False,
+              'visual_review': 'pending', 'artistic_acceptance': 'pending-user',
               'plan_sha256': sha(out / 'plan/plan.json'),
-              'recipe_sha256': sha(ROOT / 'blueprints/roble_copa_ancha/3.0.0.json'),
+              'recipe_sha256': sha(out / 'plan/blueprint.json'),
               'environment': {k: manifest[k] for k in env_keys},
               'failed_attempt': read(out/'trees-sandbox-failed-01/batch.json') if (out/'trees-sandbox-failed-01/batch.json').exists() else None}
     if (out/'verification.json').exists():
         previous = read(out/'verification.json')
+        if previous.get('visual_captures_generated'):
+            if {k:v['glb_sha256'] for k,v in previous['cases'].items()} != {k:v['glb_sha256'] for k,v in cases.items()}:
+                raise ValueError('Capturas de otro lote')
+            if previous['captures_sha256'] != {p.name:sha(p) for p in (out/'captures').glob('*.png')}:
+                raise ValueError('Capturas modificadas')
         for key in ('godot_reports', 'captures_sha256', 'review_protocol_sha256', 'visual_captures_generated'):
             if key in previous:
                 result[key] = previous[key]
     write(out / 'verification.json', result)
     assert result['passed'], checks
-    print('Auditoría: cinco exportaciones y cinco repeticiones correctas', flush=True)
+    print(f'Auditoría de {len(rows)} exportaciones y sus repeticiones correcta', flush=True)
 
 
 def review(out):
@@ -73,10 +97,10 @@ def review(out):
         result = read(out/'verification.json')
     else:
         batch = read(out/'trees/batch.json')
-        assert batch['status'] == 'completed' and len(batch['cases']) == 5
+        assert batch['status'] == 'completed' and 1 <= len(batch['cases']) <= 30
         result = {'version': 'oak-central-family-1.0', 'passed': False,
                   'technical_audit': 'pending', 'visual_review': 'pending',
-                  'artistic_acceptance': 'pending-except-pilot',
+                  'artistic_acceptance': 'pending-user',
                   'cases': {c['id']: {'glb_sha256': c['glb_sha256']} for c in batch['cases']}}
     project, captures, inputs, logs = [out / p for p in ('godot', 'captures', 'inputs', 'logs')]
     for p in (project, captures, inputs, logs):
@@ -85,7 +109,7 @@ def review(out):
         shutil.copy2(ROOT / 'godot' / name, project / name)
     # Adaptador de revisión aislado: no modifica verificadores históricos.
     script = project / 'review_painted_pine.gd'
-    source = script.read_text()
+    source = script.read_text().replace('camera.far=200', 'camera.far=1000')
     assert source.count('im.get_width()==1254 and im.get_height()==1254') == 1
     source = source.replace('im.get_width()==1254 and im.get_height()==1254',
         '(im.get_width()==1254 and im.get_height()==1254) or (im.get_width()==2000 and im.get_height()==2000)')
@@ -126,7 +150,7 @@ def review(out):
         add(name, [1,-1,.45], distance=fraction)
     add('dark', [1,-1,.45], distance=.85, background='#1E2A35')
     add('alternate-light', [1,-1,.45], distance=.85, light=[-35,100,0])
-    add('shadow', [1,-1,.65], scale=1.9, receiver=True)
+    add('shadow', [1,-1,.65], scale=2.6, receiver=True)
     for index in range(8):
         angle = 2*math.pi*index/8
         add(f'orbit-{index:02}', [math.cos(angle), math.sin(angle), .3], distance=.85)
@@ -164,6 +188,11 @@ def review(out):
              'res://review_painted_oak_pilot.gd', '--', config, '--visual'], logs/(name+'.log'), env)
         data = read(report)
         assert data['passed'] and len(data['captures']) == len(shots)
+        from PIL import Image
+        for shot in shots:
+            with Image.open(captures / (name+'--'+shot['id']+'.png')) as image:
+                if max(hi-lo for lo,hi in image.convert('RGB').getextrema()) < 12:
+                    raise ValueError('Captura vacía: '+name+' '+shot['id'])
         reports.append(data)
         sheet(out, out/(name+'.jpg'), 4, [[(f'captures/{name}--{s["id"]}.png', name+' | '+s['id'])
               for s in shots[i:i+4]] for i in range(0,len(shots),4)])
@@ -177,11 +206,11 @@ def review(out):
     write(out/'verification.json', result)
     sections = [('overview','Comparación de copa'), ('distance','Perspectiva provisional: tres distancias'), ('wood','Madera sola')]
     sections += [(n,n) for n in names]
-    (out/'index.html').write_text('<!doctype html><meta charset="utf-8"><title>Roble3.0.0 · cinco maduros</title>'
+    (out/'index.html').write_text('<!doctype html><meta charset="utf-8"><title>Revisión de robles</title>'
         '<style>body{font:18px sans-serif;background:#eee9df;margin:24px}img{max-width:100%}a{color:#174a35}</style>'
-        '<h1>Roble3.0.0 · cinco maduros</h1><p>Semillas3100–3104 · distribución17 · pintura2718. '
+        '<h1>Revisión de robles</h1><p>Semillas y versiones en el lote. '
         'Mismas cámaras, luz y perfil. Perspectiva provisional; no es la cámara final del juego. '
-        'Aprobación artística del lote pendiente; piloto3100 previamente aprobado.</p>'
+        'Aprobación artística del lote pendiente.</p>'
         '<p><a href="verification.json">Auditoría</a> · <a href="review-protocol.json">Cámaras y protocolo</a></p>'
         + ''.join('<h2>'+html.escape(label)+'</h2><a href="'+name+'.jpg"><img src="'+name+'.jpg"></a>' for name,label in sections))
 

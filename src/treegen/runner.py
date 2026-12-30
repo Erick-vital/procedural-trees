@@ -52,13 +52,10 @@ def execute(spec, output, render=True, timeout=120, job_id=None, *, blueprint=No
             manifest.update(kind='blueprint', resolved_blueprint=resolved)
         elif isinstance(spec, (str, Path)):
             spec = load_spec(spec)
-        pine = resolved is not None and resolved['base_spec']['algorithm'] == 'pine-whorls'
-        birch = resolved is not None and resolved['base_spec']['algorithm'] == 'birch-crown'
-        willow = resolved is not None and resolved['base_spec']['algorithm'] == 'willow-weeping'
-        central_oak = resolved is not None and resolved['base_spec']['algorithm'] == 'oak-central'
-        centenarian_oak = resolved is not None and resolved['base_spec']['algorithm'] == 'oak-centenarian'
-        young_oak = resolved is not None and resolved['base_spec']['algorithm'] == 'oak-young'
-        if pine or birch or willow or central_oak or young_oak or centenarian_oak:
+        from .catalog import contract
+        entry = contract(resolved['resolved_version']) if resolved else None
+        producer = entry.producer() if entry else None
+        if resolved and (producer or spec['algorithm'] in ('pine-whorls', 'birch-crown', 'willow-weeping')):
             from .blueprints import canonical_hash
             input_hash = canonical_hash(spec)
         else:
@@ -70,14 +67,8 @@ def execute(spec, output, render=True, timeout=120, job_id=None, *, blueprint=No
         if resolved is not None:
             job['resolved_blueprint'] = resolved
             job['seeds'] = resolved['base_seeds']
-        if young_oak or central_oak or centenarian_oak:
-            if centenarian_oak:
-                from .oak_centenarian_production import prepare
-            elif young_oak:
-                from .oak_young_production import prepare
-            else:
-                from .oak_central_production import prepare
-            geometry = prepare(resolved)
+        if producer:
+            geometry = producer.prepare(resolved)
             write_json(output / 'prepared-canopy.json', geometry)
             job['prepared_geometry_sha256'] = canonical_hash(geometry)
         job['timeout_seconds'] = timeout
@@ -86,22 +77,13 @@ def execute(spec, output, render=True, timeout=120, job_id=None, *, blueprint=No
         write_json(output / 'manifest.json', manifest)
         command = [os.environ.get('BLENDER_BIN', BLENDER), '--background', '--factory-startup',
                    '--threads', '1', '--python-exit-code', '1', '--python',
-                   str(ROOT / ('blender/generate_centenarian_oak.py' if centenarian_oak else
-                               'blender/generate_young_oak.py' if young_oak else
-                               'blender/generate_central_oak.py' if central_oak else
-                               'blender/generate_willow.py' if willow else
-                               'blender/generate_birch.py' if birch else
-                               'blender/generate_crossed_oak.py' if resolved and resolved['resolved_version'] == '1.4' else
-                               'blender/generate_painted_oak.py' if resolved and resolved['resolved_version'] == '1.3' else
-                               'blender/generate_painted_pine.py' if resolved and resolved['resolved_version'] == '1.2' else
-                               'blender/generate_pine.py' if pine else
-                               'blender/generate_blueprint.py' if resolved else 'blender/generate_oak.py')),
+                   str(ROOT / 'blender' / ((entry.adapter if entry else 'generate_oak') + '.py')),
                    '--', str(output / 'input.json')]
         with (output / 'blender.log').open('w') as log:
             process = subprocess.Popen(command, cwd=ROOT, stdout=log, stderr=subprocess.STDOUT,
                                        start_new_session=True)
             try:
-                code = process.wait(timeout=max(.001, timeout-(time.monotonic()-started)) if young_oak or central_oak or centenarian_oak else timeout)
+                code = process.wait(timeout=max(.001, timeout-(time.monotonic()-started)) if producer else timeout)
             except subprocess.TimeoutExpired:
                 os.killpg(process.pid, signal.SIGKILL)
                 process.wait()

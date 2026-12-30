@@ -72,7 +72,7 @@ def redistribute(structure):
                     candidate[0]['parent_t']=t
                     allp=[v for b in candidate for v in b['points']]
                     top=max(v[2] for v in allp)
-                    if top>h+1e-8 or min(v[2] for v in allp)<0:continue
+                    if top>h+1e-8 or min(v[2] for v in allp)<(.16*h if structure.get("central_reserve") else 0):continue
                     if anchor and abs(top-h)>1e-8:continue
                     if max(math.hypot(v[0],v[1]) for v in allp)>limit:continue
                     metrics=distribution(candidate,h)

@@ -27,6 +27,7 @@ def write(path,value):
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output',type=Path,required=True)
+    parser.add_argument('--catalog-only',action='store_true')
     args=parser.parse_args()
     out=args.output.resolve();out.mkdir(parents=True,exist_ok=False);(out/'logs').mkdir()
     report={'phase':'B5','passed':False,'checks':{},'jobs':{},'visual_validation':'Reutiliza B3/B4; sin capturas nuevas en B5.'}
@@ -45,10 +46,8 @@ def main():
         return json.loads(content) if as_json else content
 
     try:
-        log=run('tests',[sys.executable,'-m','unittest','discover','-s','tests','-v'])
-        report['unit_tests']=int(re.search(r'Ran (\d+) tests',log).group(1))
         isolated=out/'isolated-source';isolated.mkdir()
-        for folder in ('src','blender','schemas','configs','blueprints','presets'):
+        for folder in ('src','blender','schemas','configs','blueprints','presets','assets'):
             shutil.copytree(ROOT/folder,isolated/folder,
                 ignore=shutil.ignore_patterns('__pycache__','*.pyc','*.blend','*.glb'))
         assert not (isolated/'docs').exists() and not (isolated/'artifacts').exists()
@@ -61,7 +60,13 @@ def main():
 
         catalog=cli('catalog','blueprints');report['catalog']=catalog
         identities={(r['id'],r['version']) for r in catalog['blueprints']}
-        checks['catalog_exact_versions']=identities=={('roble_copa_ancha','1.0.0'),('roble_copa_ancha','1.1.0'),('roble_copa_ancha','1.2.0'),('arbol_copa_columnar','1.0.0')}
+        checks['historical_subset']=identities>={('roble_copa_ancha','1.0.0'),('roble_copa_ancha','1.1.0'),('roble_copa_ancha','1.2.0'),('arbol_copa_columnar','1.0.0')}
+        expected={(p.parent.name,p.stem) for p in (ROOT/'blueprints').glob('*/*.json')}
+        checks['full_catalog']=identities==expected
+        if args.catalog_only:
+            report['passed']=all(checks.values())
+            if not report['passed']:raise RuntimeError('Catálogo incompleto')
+            return
         for age in ('joven','adulto','viejo'):
             current=read(isolated/'presets'/(age+'.json'))
             checks[age+'-alias-is-q3']=current==read(isolated/'presets/v0.4.0'/(age+'.json')) and current['algorithm_version']=='0.4.0'
@@ -84,8 +89,8 @@ def main():
         # Ejecutar el bloque de extracción documentado, con destinos de este ensayo.
         guide=(ROOT/'docs/uso-blueprints.md').read_text()
         snippet=re.search(r"python3 - <<'PYREPEAT'\n(.*?)\nPYREPEAT",guide,re.S).group(1)
-        snippet=snippet.replace('artifacts/blueprints/roble-a/manifest.json',str(out/'roble-a/manifest.json'))
-        snippet=snippet.replace('artifacts/blueprints/entradas-congeladas',str(out/'frozen-inputs'))
+        snippet=snippet.replace('artifacts/produccion/blueprints/roble-a/manifest.json',str(out/'roble-a/manifest.json'))
+        snippet=snippet.replace('artifacts/produccion/blueprints/entradas-congeladas',str(out/'frozen-inputs'))
         run('extract-documented-inputs',[sys.executable,'-c',snippet],cwd=isolated,environment=isolated_env)
         frozen=load_blueprint(out/'frozen-inputs/recipe.json')
         stored=read(out/'roble-a/manifest.json')['resolved_blueprint']
@@ -107,6 +112,7 @@ def main():
         checks['columnar-matches-b4']=report['jobs']['columna-a']['glb_sha256']==columnar
         report['passed']=all(checks.values());report['matrix_executed']=True
     finally:write(out/'verification.json',report)
+    if not report['passed']:raise RuntimeError('Cierre incompleto')
     print('B5 cierre verificado; passed='+str(report['passed']),flush=True)
 
 

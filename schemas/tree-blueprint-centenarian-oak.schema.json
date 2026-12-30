@@ -51,21 +51,24 @@
         "base": {
           "enum": [
             "oak-growth-centenarian@0.5.0",
-            "oak-growth-centenarian@0.6.0"
+            "oak-growth-centenarian@0.6.0",
+            "oak-growth-centenarian@0.7.0"
           ]
         },
         "distribution": {
           "enum": [
             "oak-centenarian-groups@0.1.0",
             "oak-centenarian-groups@0.2.0",
-            "oak-centenarian-groups@0.3.0"
+            "oak-centenarian-groups@0.3.0",
+            "oak-centenarian-groups@0.4.0"
           ]
         },
         "representation": {
           "enum": [
             "oak-centenarian-crossed@0.1.0",
             "oak-centenarian-crossed@0.2.0",
-            "oak-centenarian-crossed@0.3.0"
+            "oak-centenarian-crossed@0.3.0",
+            "oak-centenarian-crossed@0.4.0"
           ]
         }
       }

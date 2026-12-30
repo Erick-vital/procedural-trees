@@ -1,0 +1,59 @@
+{
+  "version": "1.0.0",
+  "request": "Verificar el perfil maduro con reserva central y casos de control.",
+  "origin": "codex-session",
+  "cases": [
+    {
+      "id": "maduro-3100",
+      "seeds": {
+        "base": 3100,
+        "canopy": 17,
+        "paint": 2718
+      },
+      "proposal": {
+        "profile": "maduro",
+        "changes": [],
+        "explanation": "Control de identidad visual."
+      }
+    },
+    {
+      "id": "maduro-5",
+      "seeds": {
+        "base": 5,
+        "canopy": 17,
+        "paint": 2718
+      },
+      "proposal": {
+        "profile": "maduro",
+        "changes": [],
+        "explanation": "Comprobar el rechazo previo con la nueva receta, sin cambiar las semillas."
+      }
+    },
+    {
+      "id": "maduro-11",
+      "seeds": {
+        "base": 11,
+        "canopy": 17,
+        "paint": 2718
+      },
+      "proposal": {
+        "profile": "maduro",
+        "changes": [],
+        "explanation": "Comprobar el rechazo previo con la nueva receta, sin cambiar las semillas."
+      }
+    },
+    {
+      "id": "maduro-22",
+      "seeds": {
+        "base": 22,
+        "canopy": 17,
+        "paint": 2718
+      },
+      "proposal": {
+        "profile": "maduro",
+        "changes": [],
+        "explanation": "Comprobar el rechazo previo con la nueva receta, sin cambiar las semillas."
+      }
+    }
+  ]
+}

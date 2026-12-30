@@ -48,6 +48,7 @@ def build(structure,spec,templates,*,prepared=None):
         used=set();rejected_core=0;arm_masses=[]
         for fork in forks:
             pool=[c for c in candidates if c['fork']==fork];n=quotas[fork]
+            if not n and structure.get("central_reserve"):continue
             # Masas ligadas a bifurcaciones, no una columna única por primaria.
             count=min(3,max(1,round(n/7)));ordered=sorted(pool,key=lambda c:(c['point'][2]+.35*c['t']*h,c['id']))
             centers=[]
@@ -75,7 +76,11 @@ def build(structure,spec,templates,*,prepared=None):
                         coverage=.12+1.8*min(1.,spacing/(h*.11))
                         return math.exp(-distance*distance*.32)*c['weight']*coverage
                     placed=None
-                    for c in sorted(options,key=lambda c:(-score(c),c['id'])):
+                    ranked=sorted(options,key=lambda c:(-score(c),c['id']))
+                    if structure.get('central_reserve'):
+                        alternatives=[c for c in candidates if c['fork']!=fork and c['id'] not in used and axis_counts[c['branch']['id']]<12]
+                        ranked.extend(sorted(alternatives,key=lambda c:(-math.hypot(*c['point'][:2]),c['id']))[:32])
+                    for c in ranked:
                         b=c['branch'];identity=f'{mid}:group:{local:02d}';tangent=c['tangent'];normal,up=frame(tangent)
                         # Lados alternos alrededor del eje: arriba, lateral y abajo.
                         roll=2*math.pi*(local*.381966+rnd(mid,'roll'))

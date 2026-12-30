@@ -16,7 +16,7 @@ PYTHONPATH=src python3 -m treegen blueprints
 
 La respuesta lista `id`, `version`, nombre, perfil predeterminado, ruta y hash
 canónico de cada receta registrada en `blueprints/<id>/<versión>.json`.
-Hay cinco tipos y diecisiete versiones registradas. No hay selección “latest”.
+Hay cinco tipos y 25 versiones registradas. No hay selección “latest”.
 El perfil predeterminado no elige el tipo: se aplica dentro de una receta
 seleccionada explícitamente.
 
@@ -24,11 +24,11 @@ La versión de roble de copa libre aprobada es **`roble_copa_ancha@3.0.0`**,
 contrato1.7: O5 con tres ejes ascendentes y follaje central alto OF11. Piloto
 maduro3100: **5745 tris,216 grupos,778 láminas,dos materiales**. El perfil es fijo
 a12 m de madera nominal; las láminas alcanzan13.374 m. La aprobación artística
-corresponde a3100/distribución17/pintura2718, no a todas las semillas.
+abarca 3100–3104 con distribución 17 y pintura 2718.
 
 ```sh
-PYTHONPATH=src python3 -m treegen generate-blueprint blueprints/roble_copa_ancha/3.0.0.json --instance presets/blueprints/roble-central/maduro-3100.json --output artifacts/blueprints/roble-central --no-render
-PYTHONPATH=src python3 -m treegen validate artifacts/blueprints/roble-central
+PYTHONPATH=src python3 -m treegen generate-blueprint blueprints/roble_copa_ancha/3.0.0.json --instance presets/blueprints/roble-central/maduro-3100.json --output artifacts/produccion/blueprints/roble-central --no-render
+PYTHONPATH=src python3 -m treegen validate artifacts/produccion/blueprints/roble-central
 ```
 
 Se genera desde fuentes y recursos congelados sin necesitar los estudios OF11.
@@ -48,8 +48,8 @@ conserva el ensayo técnico anterior de una hoja/un triángulo y atlas procedura
 no corresponde a la pintura aprobada. [Validación de 2.2.0](evidence/roble-pintado/integracion-madera-01/informe.md).
 
 ```sh
-PYTHONPATH=src python3 -m treegen generate-blueprint blueprints/roble_copa_ancha/2.2.0.json --instance presets/blueprints/roble-madera/pilot.json --output artifacts/blueprints/roble-cruzado-a --no-render
-PYTHONPATH=src python3 -m treegen validate artifacts/blueprints/roble-cruzado-a
+PYTHONPATH=src python3 -m treegen generate-blueprint blueprints/roble_copa_ancha/2.2.0.json --instance presets/blueprints/roble-madera/pilot.json --output artifacts/produccion/blueprints/roble-cruzado-a --no-render
+PYTHONPATH=src python3 -m treegen validate artifacts/produccion/blueprints/roble-cruzado-a
 ```
 
 Ejemplares de control en la misma carpeta: `joven-07.json`, `adulto-00.json` y
@@ -63,6 +63,8 @@ no atribuir garantía visual a todos sus rangos/semillas.
 
 | Objetivo | Receta | Ejemplar existente |
 | --- | --- | --- |
+| Maduro con reserva central, candidato | `blueprints/roble_copa_ancha/3.6.0.json` | `presets/blueprints/consolidacion/maduro.json` |
+| Centenario con protección del suelo, candidato | `blueprints/roble_copa_ancha/3.7.0.json` | `presets/blueprints/consolidacion/centenario.json` |
 | Roble de copa libre OF11 aprobado | `blueprints/roble_copa_ancha/3.0.0.json` | `presets/blueprints/roble-central/maduro-3100.json` |
 | Sauce colgante revisado aprobado | `blueprints/sauce_colgante/1.1.0.json` | `presets/blueprints/sauce-revision/pilot.json` |
 | Roble joven O5 anterior, cambios artísticos solicitados | `blueprints/roble_copa_ancha/3.1.0.json` | `presets/blueprints/roble-joven/joven-3100.json` |
@@ -150,16 +152,16 @@ Arrastrar/rueda para cámara, `N` para cambiar semilla, `1` árbol, `2` madera,
 Referencia aprobada:
 
 ```sh
-PYTHONPATH=src python3 -m treegen generate-blueprint blueprints/roble_copa_ancha/1.0.0.json --instance presets/blueprints/roble-copa-ancha-viejo-09.json --output artifacts/blueprints/roble-a --no-render
-PYTHONPATH=src python3 -m treegen validate artifacts/blueprints/roble-a
+PYTHONPATH=src python3 -m treegen generate-blueprint blueprints/roble_copa_ancha/1.0.0.json --instance presets/blueprints/roble-copa-ancha-viejo-09.json --output artifacts/produccion/blueprints/roble-a --no-render
+PYTHONPATH=src python3 -m treegen validate artifacts/produccion/blueprints/roble-a
 ```
 
 Joven revisado y segundo tipo:
 
 ```sh
-PYTHONPATH=src python3 -m treegen generate-blueprint blueprints/roble_copa_ancha/1.2.0.json --instance presets/blueprints/b3-v2/joven-00.json --output artifacts/blueprints/joven-a --no-render
-PYTHONPATH=src python3 -m treegen generate-blueprint blueprints/arbol_copa_columnar/1.0.0.json --instance presets/blueprints/columnar/pilot.json --output artifacts/blueprints/columna-a --no-render
-PYTHONPATH=src python3 -m treegen validate artifacts/blueprints/columna-a
+PYTHONPATH=src python3 -m treegen generate-blueprint blueprints/roble_copa_ancha/1.2.0.json --instance presets/blueprints/b3-v2/joven-00.json --output artifacts/produccion/blueprints/joven-a --no-render
+PYTHONPATH=src python3 -m treegen generate-blueprint blueprints/arbol_copa_columnar/1.0.0.json --instance presets/blueprints/columnar/pilot.json --output artifacts/produccion/blueprints/columna-a --no-render
+PYTHONPATH=src python3 -m treegen validate artifacts/produccion/blueprints/columna-a
 ```
 
 Omitir `--no-render` añade vistas Blender. `--timeout` puede reducir el tiempo;
@@ -213,10 +215,10 @@ artística. [Contrato completo](contrato-blueprints.md).
 Con las mismas recetas/ejemplares del catálogo, generar en otra carpeta:
 
 ```sh
-PYTHONPATH=src python3 -m treegen generate-blueprint blueprints/roble_copa_ancha/1.0.0.json --instance presets/blueprints/roble-copa-ancha-viejo-09.json --output artifacts/blueprints/roble-b --no-render
-PYTHONPATH=src python3 -m treegen compare artifacts/blueprints/roble-a artifacts/blueprints/roble-b --output artifacts/blueprints/comparacion-roble
-PYTHONPATH=src python3 -m treegen generate-blueprint blueprints/arbol_copa_columnar/1.0.0.json --instance presets/blueprints/columnar/pilot.json --output artifacts/blueprints/columna-b --no-render
-PYTHONPATH=src python3 -m treegen compare artifacts/blueprints/columna-a artifacts/blueprints/columna-b --output artifacts/blueprints/comparacion-columna
+PYTHONPATH=src python3 -m treegen generate-blueprint blueprints/roble_copa_ancha/1.0.0.json --instance presets/blueprints/roble-copa-ancha-viejo-09.json --output artifacts/produccion/blueprints/roble-b --no-render
+PYTHONPATH=src python3 -m treegen compare artifacts/produccion/blueprints/roble-a artifacts/produccion/blueprints/roble-b --output artifacts/produccion/blueprints/comparacion-roble
+PYTHONPATH=src python3 -m treegen generate-blueprint blueprints/arbol_copa_columnar/1.0.0.json --instance presets/blueprints/columnar/pilot.json --output artifacts/produccion/blueprints/columna-b --no-render
+PYTHONPATH=src python3 -m treegen compare artifacts/produccion/blueprints/columna-a artifacts/produccion/blueprints/columna-b --output artifacts/produccion/blueprints/comparacion-columna
 ```
 
 `compare` produce `comparison.json` y `index.html`: distingue igualdad de
@@ -232,15 +234,15 @@ receta y petición del manifiesto a una carpeta separada:
 python3 - <<'PYREPEAT'
 import json
 from pathlib import Path
-manifest = json.loads(Path('artifacts/blueprints/roble-a/manifest.json').read_text())
+manifest = json.loads(Path('artifacts/produccion/blueprints/roble-a/manifest.json').read_text())
 resolved = manifest['resolved_blueprint']
-destination = Path('artifacts/blueprints/entradas-congeladas')
+destination = Path('artifacts/produccion/blueprints/entradas-congeladas')
 destination.mkdir(parents=True, exist_ok=False)
 for filename, key in [('recipe.json', 'blueprint_definition'), ('instance.json', 'instance_request')]:
     (destination / filename).write_text(json.dumps(resolved[key], indent=2) + '\n')
 PYREPEAT
-PYTHONPATH=src python3 -m treegen generate-blueprint artifacts/blueprints/entradas-congeladas/recipe.json --instance artifacts/blueprints/entradas-congeladas/instance.json --output artifacts/blueprints/roble-congelado --no-render
-PYTHONPATH=src python3 -m treegen compare artifacts/blueprints/roble-a artifacts/blueprints/roble-congelado --output artifacts/blueprints/comparacion-congelada
+PYTHONPATH=src python3 -m treegen generate-blueprint artifacts/produccion/blueprints/entradas-congeladas/recipe.json --instance artifacts/produccion/blueprints/entradas-congeladas/instance.json --output artifacts/produccion/blueprints/roble-congelado --no-render
+PYTHONPATH=src python3 -m treegen compare artifacts/produccion/blueprints/roble-a artifacts/produccion/blueprints/roble-congelado --output artifacts/produccion/blueprints/comparacion-congelada
 ```
 
 Esto congela **datos de entrada**, no instala código ni herramientas antiguos.
@@ -293,8 +295,8 @@ para sus verificadores. Ninguna orden de B5 lanza ese lote.
 B3 y B4 incluyen verificadores con capturas Godot reales:
 
 ```sh
-python3 scripts/verify_blueprint_controls.py --matrix configs/verification/b3-v3.json --output artifacts/blueprints/otra-matriz-b3 --visual
-python3 scripts/verify_second_blueprint.py --output artifacts/blueprints/otra-matriz-b4 --visual
+python3 scripts/verify_blueprint_controls.py --matrix configs/verification/b3-v3.json --output artifacts/produccion/blueprints/otra-matriz-b3 --visual
+python3 scripts/verify_second_blueprint.py --output artifacts/produccion/blueprints/otra-matriz-b4 --visual
 ```
 
 Esas matrices comparan con referencias/evidencia histórica; la generación
@@ -302,7 +304,7 @@ individual no las necesita. El verificador de cierre comprueba dos tipos y
 la selección de Q3 desde una copia sin `docs/`/`artifacts/` previos:
 
 ```sh
-python3 scripts/verify_blueprint_closure.py --output artifacts/blueprints/otro-cierre
+python3 scripts/verify_blueprint_closure.py --output artifacts/produccion/blueprints/otro-cierre
 ```
 
 Añadir un perfil de desarrollo mediante `profiles` y sus `overrides`, declarando
@@ -323,9 +325,9 @@ versionarla explícitamente, con límites y regresión de los tipos anteriores.
 ## Pino experimental
 
 ```sh
-PYTHONPATH=src python3 -m treegen generate-blueprint blueprints/pino_conico/1.0.0.json --instance presets/blueprints/pino/pilot.json --output artifacts/blueprints/pino-a --no-render
-PYTHONPATH=src python3 -m treegen validate artifacts/blueprints/pino-a
-python3 scripts/verify_pine.py --output artifacts/blueprints/pino-matriz --visual
+PYTHONPATH=src python3 -m treegen generate-blueprint blueprints/pino_conico/1.0.0.json --instance presets/blueprints/pino/pilot.json --output artifacts/produccion/blueprints/pino-a --no-render
+PYTHONPATH=src python3 -m treegen validate artifacts/produccion/blueprints/pino-a
+python3 scripts/verify_pine.py --output artifacts/produccion/blueprints/pino-matriz --visual
 ```
 
 La receta y sus ejemplares usan contrato **1.1**, perfil `conico`, componentes
@@ -353,8 +355,8 @@ estructura `pine-whorls@0.2.0`: salidas desfasadas, inclinaciones variadas y
 ramillas menos simétricas. [Comparación y resultados](evidence/blueprints/pino-revision/informe.md).
 
 ```sh
-PYTHONPATH=src python3 -m treegen generate-blueprint blueprints/pino_conico/1.1.0.json --instance presets/blueprints/pino-v2/pilot.json --output artifacts/blueprints/pino-revisado --no-render
-python3 scripts/verify_pine.py --matrix configs/verification/pine-v2.json --output artifacts/blueprints/comparacion-pino --visual
+PYTHONPATH=src python3 -m treegen generate-blueprint blueprints/pino_conico/1.1.0.json --instance presets/blueprints/pino-v2/pilot.json --output artifacts/produccion/blueprints/pino-revisado --no-render
+python3 scripts/verify_pine.py --matrix configs/verification/pine-v2.json --output artifacts/produccion/blueprints/comparacion-pino --visual
 ```
 
 En la galería comparativa, `pilot` y `control-01/02/03` son la revisión 1.1.0;
@@ -367,8 +369,8 @@ Matriz explícita `configs/verification/rf5-v1.json`: los treinta casos Q3, diez
 por edad, receta 1.2.0 y copa 17 común. Usa el ejecutor de blueprints, no `batch`.
 
 ```sh
-python3 scripts/verify_rf5.py --output artifacts/rediseno-follaje/otro-rf5 --visual
-python3 scripts/rf5_evidence.py --study artifacts/rediseno-follaje/otro-rf5 --output artifacts/rediseno-follaje/otra-evidencia-rf5
+python3 scripts/verify_rf5.py --output artifacts/produccion/otro-rf5 --visual
+python3 scripts/rf5_evidence.py --study artifacts/produccion/otro-rf5 --output artifacts/produccion/otra-evidencia-rf5
 ```
 
 [RF5 ejecutada y verificada](evidence/rediseno-follaje/rf5/informe.md): treinta

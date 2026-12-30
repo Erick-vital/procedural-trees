@@ -30,6 +30,7 @@ def main():
     planned = commands.add_parser('generate-blueprint-plan', help='Reproducir un plan F4 sin consultar modelos')
     planned.add_argument('plan', type=Path)
     planned.add_argument('--output', type=Path, required=True)
+    planned.add_argument('--resume-from', type=Path, help='Reutilizar éxitos validados del mismo plan en otra carpeta')
     planned.add_argument('--render', action='store_true')
     planned.add_argument('--timeout', type=float, default=120)
     branch_tree = commands.add_parser('generate-branch-tree', help='Generar árbol ramificado completo con/sin follaje (R4)')
@@ -70,7 +71,7 @@ def main():
             result = prepare_plan(args.blueprint, args.request, args.output)
         elif args.command == 'generate-blueprint-plan':
             from .language import execute_plan
-            result = execute_plan(args.plan, args.output, args.render, args.timeout)
+            result = execute_plan(args.plan, args.output, args.render, args.timeout, args.resume_from)
         elif args.command == 'generate-branch-tree':
             from .branch_tree_runner import execute_branch_tree
             result = execute_branch_tree(args.definition, {'profile': args.profile, 'seeds': {

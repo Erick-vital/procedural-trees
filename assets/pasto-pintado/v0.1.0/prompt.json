@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-04",
+  "tool": "image_gen.imagegen (integrado)",
+  "prompt": "Use case: stylized-concept. Asset type: usable RGBA grass texture atlas for low-poly hand-painted game vegetation. Reference image1 is ONLY a painting style and palette reference (our oak leaves); do not depict oak leaves. Create a square sheet with exactly FOUR separate upright small grass tufts, evenly arranged in a strict 2 by 2 grid, one tuft per quadrant, generous transparent gutters and margins. Each tuft has 14 to 22 long narrow tapered grass blades fanning from one small common base at bottom center of its quadrant, pointed tips, varied length, a few gently bent outer blades, open gaps between blades. All four tufts viewed face-on as flat texture paintings, same approximate size, complete silhouette, no cropping. Make related variants: compact olive, softer sage olive, slightly taller warm green, irregular mixed olive. Broad visible matte brush strokes and restrained light/dark color shapes matching reference, medium olive greens with some sage and muted straw accents, darker but still green bases. Keep blades readable, avoid hair-thin photoreal strands, avoid smooth glossy gradients, avoid neon yellow or white highlights. No soil, dirt base, ground plane, shadow, container, flowers, stems with broad leaves, text, labels, border, props, or checkerboard. Genuine transparent background throughout the empty space and between blades. This is an atlas source painting, not a rendered meadow or a concept sheet with labels.",
+  "reference": "assets/roble-centenario/v0.1.0/source-foliage.png",
+  "role": "Referencia de pincelada/paleta, no anatomía",
+  "output": "foliage.png",
+  "transparent_background": true,
+  "approval": "pending-user",
+  "seed": "No expuesta por la herramienta; PNG congelado como fuente."
+}

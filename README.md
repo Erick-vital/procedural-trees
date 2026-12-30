@@ -1,16 +1,17 @@
 # Árboles procedurales con blueprints
 
-Python/Blender → GLB → Godot. El sistema mínimo de blueprints está cerrado
-**técnicamente en B5**: dos tipos, recetas versionadas, semillas explícitas,
-ejecutor común, manifiestos y repetición comprobada. La referencia RF3
-viejo-09 y los perfiles B3 revisados (joven/adulto/viejo) están aprobados por
-el usuario. La copa columnar sigue experimental. RF5 está ejecutada y verificada
-técnicamente y aprobada artísticamente: treinta robles.
-[Aceptación RF5](docs/evidence/rediseno-follaje/rf5/user-acceptance.json). [Aprobación B3](docs/evidence/blueprints/b3-revision/user-acceptance.json).
+Python/Blender → GLB → Godot. Cinco tipos y 25 recetas explícitas.
+Para producción se admiten hasta 6999 triángulos y dos materiales. Hay recetas
+históricas que exceden esos límites. La aprobación artística abarca los casos
+revisados de cada versión.
 
-El catálogo se amplía con un **pino cónico experimental**, verificado en cuatro
-semillas y pendiente de revisión artística del usuario.
-[Vistas y resultados](docs/evidence/blueprints/pino/informe.md).
+| Uso | Receta |
+| --- | --- |
+| Robles aprobados joven, maduro y centenario | 3.2.0, 3.0.0 y 3.5.0 de `roble_copa_ancha` |
+| Robles candidatos maduro y centenario | 3.6.0 y 3.7.0 de `roble_copa_ancha`, [consolidación](plans/consolidacion.md) |
+| Roble parametrizable pintado | `roble_copa_ancha` 2.2.0 |
+| Pino pintado, abedul y sauce | `pino_conico` 2.3.0, `abedul_pintado` 1.0.0 y `sauce_colgante` 1.1.0 |
+| Pasto de muestra | [Experimento aparte](plans/pasto-pintado.md) |
 
 [Estado vigente](ESTADO.md) · [Guía de uso](docs/uso-blueprints.md) ·
 [Contrato](docs/contrato-blueprints.md) · [Plan y cierre](plans/sistema-blueprints.md)
@@ -24,30 +25,22 @@ reproducibles con menos de 7000 triángulos y dos materiales como máximo.
 No necesita otro proveedor ni proceso de Codex. [Guía F4](docs/uso-lenguaje-natural.md)
 y [alcance](plans/f4-lenguaje-blueprints.md). Los comandos históricos siguen disponibles.
 
-## Inicio rápido: referencia aprobada
+## Inicio rápido con un maduro aprobado
 
-Desde la raíz, con el entorno fijado disponible, usar carpetas de salida nuevas:
-
-```sh
-PYTHONPATH=src python3 -m treegen blueprints
-PYTHONPATH=src python3 -m treegen generate-blueprint blueprints/roble_copa_ancha/1.0.0.json --instance presets/blueprints/roble-copa-ancha-viejo-09.json --output artifacts/blueprints/mi-roble --no-render
-PYTHONPATH=src python3 -m treegen validate artifacts/blueprints/mi-roble
-```
-
-`--no-render` omite vistas Blender; el GLB y los controles técnicos se generan
-igual. Omitirlo produce las vistas de inspección. Las capturas reales Godot
-pertenecen a los verificadores de cada fase.
-
-El roble nuevo aprobado se reproduce con receta y semillas explícitas:
+Usar una carpeta nueva. En la estación local `artifacts/produccion` enlaza al
+Toshiba. [Almacenamiento y restauración](docs/almacenamiento.md).
 
 ```sh
-PYTHONPATH=src python3 -m treegen generate-blueprint blueprints/roble_copa_ancha/3.0.0.json --instance presets/blueprints/roble-central/maduro-3100.json --output artifacts/blueprints/mi-roble3 --no-render
+export PYTHONPATH=src
+python3 -m treegen blueprints
+python3 -m treegen generate-blueprint blueprints/roble_copa_ancha/3.0.0.json --instance presets/blueprints/roble-central/maduro-3100.json --output artifacts/produccion/mi-roble --no-render
+python3 -m treegen validate artifacts/produccion/mi-roble
 ```
 
-[OF11 aprobado y validación3.0.0](docs/evidence/oak-foliage/of11/blueprint-release.json).
-Las recetas y ejemplos históricos siguen disponibles.
+Con las semillas del ejemplo el maduro tiene 5745 triángulos y dos materiales.
+`--no-render` omite las vistas Blender. Las vistas Godot se generan aparte.
 
-## Tipos y versiones explícitas
+## Referencias anteriores y experimentales
 
 | Receta | Uso y estado |
 | --- | --- |
@@ -67,8 +60,8 @@ aplica únicamente dentro de la receta elegida.
 Segundo tipo:
 
 ```sh
-PYTHONPATH=src python3 -m treegen generate-blueprint blueprints/arbol_copa_columnar/1.0.0.json --instance presets/blueprints/columnar/pilot.json --output artifacts/blueprints/mi-columnar --no-render
-PYTHONPATH=src python3 -m treegen validate artifacts/blueprints/mi-columnar
+PYTHONPATH=src python3 -m treegen generate-blueprint blueprints/arbol_copa_columnar/1.0.0.json --instance presets/blueprints/columnar/pilot.json --output artifacts/produccion/blueprints/mi-columnar --no-render
+PYTHONPATH=src python3 -m treegen validate artifacts/produccion/blueprints/mi-columnar
 ```
 
 La [guía](docs/uso-blueprints.md) explica los perfiles, cambios, repetición desde
@@ -77,8 +70,8 @@ entradas o manifiesto, comparación, errores, API y acceso a versiones históric
 Pino experimental:
 
 ```sh
-PYTHONPATH=src python3 -m treegen generate-blueprint blueprints/pino_conico/1.0.0.json --instance presets/blueprints/pino/pilot.json --output artifacts/blueprints/mi-pino --no-render
-PYTHONPATH=src python3 -m treegen validate artifacts/blueprints/mi-pino
+PYTHONPATH=src python3 -m treegen generate-blueprint blueprints/pino_conico/1.0.0.json --instance presets/blueprints/pino/pilot.json --output artifacts/produccion/blueprints/mi-pino --no-render
+PYTHONPATH=src python3 -m treegen validate artifacts/produccion/blueprints/mi-pino
 ```
 
 ## Predeterminados resueltos en B5
@@ -127,19 +120,19 @@ versión/hash, perfil, semillas, parámetros, entorno y hashes de fuentes/artefa
 | RF5 | [Treinta robles, regresión y galería](docs/evidence/rediseno-follaje/rf5/informe.md); 30/30 correctos, 360 capturas Godot |
 
 ```sh
-PYTHONPATH=src python3 -m unittest discover -s tests -v
-python3 scripts/verify_blueprint_closure.py --output artifacts/blueprints/otro-cierre
+python3 scripts/run_tests_bounded.py --output artifacts/produccion/pruebas
+python3 scripts/verify_blueprint_closure.py --output artifacts/produccion/otro-cierre
 ```
 
-El cierre comprueba catálogo, generación, validación y repetición de los dos
-tipos desde copia sin resultados/evidencia previos, y equivalencia del alias
+El cierre comprueba el catálogo completo en aislamiento con recursos (también disponible con `--catalog-only`), generación, validación y repetición de los dos
+tipos originales desde copia sin resultados/evidencia previos, y equivalencia del alias
 Q3 con su archivo versionado. Reutiliza las revisiones visuales B3/B4; no crea
 un lote ni declara una nueva aprobación artística.
 
 ## Lote RF5
 
 ```sh
-python3 scripts/verify_rf5.py --output artifacts/rediseno-follaje/otro-rf5 --visual
+python3 scripts/verify_rf5.py --output artifacts/produccion/otro-rf5 --visual
 ```
 
 [Resumen de treinta](docs/evidence/rediseno-follaje/rf5/overview.jpg) ·
@@ -153,7 +146,7 @@ Tras cerrar B5, el usuario aprobó B3 y autorizó **RF5** el 2026-10-23.
 La matriz fija treinta casos Q3, diez por edad; lote completo verificado y
 revisado en capturas Godot y aprobado por el usuario. El rediseño queda cerrado
 para esta familia, como alternativa explícita a Q3. No se incorporan
-viento, LOD, bosque, terreno o los experimentos IA F4–F6 del
+viento, LOD, bosque o terreno. F4 y F5 tienen resultados propios y F6 sigue pendiente según el
 [plan v1](plans/v1-generador-arboles.md). Las edades son perfiles artísticos;
 los rangos permitidos no acreditan todas sus combinaciones ni rendimiento FPS.
 

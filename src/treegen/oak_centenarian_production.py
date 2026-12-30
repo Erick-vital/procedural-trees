@@ -9,10 +9,10 @@ from .oak_centenarian_resources import validate_resources
 
 def canopy_module(blueprint):
     version=blueprint['components']['distribution'].split('@')[1]
-    base='0.5.0' if version=='0.1.0' else '0.6.0'
+    base={'0.1.0':'0.5.0','0.4.0':'0.7.0'}.get(version,'0.6.0')
     expected={'base':'oak-growth-centenarian@'+base,'distribution':'oak-centenarian-groups@'+version,'representation':'oak-centenarian-crossed@'+version}
-    if version not in ('0.1.0','0.2.0','0.3.0') or blueprint['components']!=expected:raise ValueError('Componentes centenarios incompatibles')
-    if version=='0.3.0':
+    if version not in ('0.1.0','0.2.0','0.3.0','0.4.0') or blueprint['components']!=expected:raise ValueError('Componentes centenarios incompatibles')
+    if version in ('0.3.0','0.4.0'):
         from . import oak_centenarian_balance
         return oak_centenarian_balance
     if version=='0.2.0':
@@ -69,7 +69,8 @@ def prepare(resolved):
     templates=validate_resources(resolved['resources'])['templates']
     prepared=prepare_templates(templates,Image.open(ROOT/resolved['resources']['foliage']['path']).convert('RGBA'))
     spec=resolved['canopy_spec'];preset=ROOT/spec['preset']
-    structure=generate(load_growth_preset(preset),spec['seed'])
+    reserve=237 if resolved['blueprint_definition']['components']['base']=='oak-growth-centenarian@0.7.0' else 0
+    structure=generate(load_growth_preset(preset),spec['seed'],reserve=reserve)
     result=canopy_module(resolved['blueprint_definition']).build(structure,spec,templates,prepared=prepared)
     return {'version':'oak-centenarian-prepared-1.0','resolved_sha256':resolved['resolved_sha256'],
             'wood':[tube(b) for b in result['wood']],'foliage':result['foliage'],'groups':result['groups'],

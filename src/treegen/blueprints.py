@@ -9,6 +9,7 @@ from types import MappingProxyType
 from jsonschema import Draft202012Validator
 from jsonschema.validators import extend
 
+from .catalog import contract
 from .contracts import ROOT, validate_spec
 from .foliage_canopy import validate_canopy
 from .seeds import derive_seed
@@ -25,50 +26,26 @@ INSTANCE_VALIDATOR = StrictValidator(INSTANCE_SCHEMA)
 PARAMETERS_VALIDATOR = StrictValidator(SCHEMA['$defs']['parameters'])
 
 
+def _document_schema(document, kind):
+    if not isinstance(document, dict):
+        raise ValueError('Se esperaba un objeto JSON')
+    path = contract(document.get('schema_version')).schema(kind)
+    return json.loads((ROOT / 'schemas' / path).read_text())
+
+
 def _schema(document):
-    if document.get('schema_version') == '1.9':
-        return json.loads((ROOT / 'schemas/tree-blueprint-centenarian-oak.schema.json').read_text())
-    if document.get('schema_version') == '1.8':
-        return json.loads((ROOT / 'schemas/tree-blueprint-young-oak.schema.json').read_text())
-    if document.get('schema_version') == '1.7':
-        return json.loads((ROOT / 'schemas/tree-blueprint-central-oak.schema.json').read_text())
-    if document.get('schema_version') == '1.6':
-        return json.loads((ROOT / 'schemas/tree-blueprint-willow.schema.json').read_text())
-    if document.get('schema_version') == '1.5':
-        return json.loads((ROOT / 'schemas/tree-blueprint-birch.schema.json').read_text())
-    if document.get('schema_version') == '1.4':
-        return json.loads((ROOT / 'schemas/tree-blueprint-crossed-oak.schema.json').read_text())
-    if document.get('schema_version') == '1.3':
-        return json.loads((ROOT / 'schemas/tree-blueprint-painted-oak.schema.json').read_text())
-    if document.get('schema_version') == '1.2':
-        return json.loads((ROOT / 'schemas/tree-blueprint-painted-pine.schema.json').read_text())
-    return PINE_SCHEMA if document.get('schema_version') == '1.1' else SCHEMA
+    return _document_schema(document, 'blueprint')
 
 
 def _instance_validator(document):
-    if document.get('schema_version') == '1.9':
-        return StrictValidator(json.loads((ROOT / 'schemas/tree-instance-centenarian-oak.schema.json').read_text()))
-    if document.get('schema_version') == '1.8':
-        return StrictValidator(json.loads((ROOT / 'schemas/tree-instance-young-oak.schema.json').read_text()))
-    if document.get('schema_version') == '1.7':
-        return StrictValidator(json.loads((ROOT / 'schemas/tree-instance-central-oak.schema.json').read_text()))
-    if document.get('schema_version') == '1.6':
-        return StrictValidator(json.loads((ROOT / 'schemas/tree-instance-willow.schema.json').read_text()))
-    if document.get('schema_version') == '1.5':
-        return StrictValidator(json.loads((ROOT / 'schemas/tree-instance-birch.schema.json').read_text()))
-    if document.get('schema_version') == '1.4':
-        return StrictValidator(json.loads((ROOT / 'schemas/tree-instance-crossed-oak.schema.json').read_text()))
-    if document.get('schema_version') == '1.3':
-        return StrictValidator(json.loads((ROOT / 'schemas/tree-instance-painted-oak.schema.json').read_text()))
-    if document.get('schema_version') == '1.2':
-        return StrictValidator(json.loads((ROOT / 'schemas/tree-instance-painted-pine.schema.json').read_text()))
-    return StrictValidator(PINE_INSTANCE_SCHEMA) if document.get('schema_version') == '1.1' else INSTANCE_VALIDATOR
+    return StrictValidator(_document_schema(document, 'instance'))
+
 
 # Identificadores de capacidades, no rutas de importación ni código desde JSON.
 COMPONENTS = MappingProxyType({
-    'base': ('oak-growth-centenarian@0.6.0', 'oak-growth-centenarian@0.5.0', 'oak-growth-young@0.5.0', 'oak-growth-central@0.1.0', 'oak_geometry_nodes@0.4.0', 'pine-whorls@0.1.0', 'pine-whorls@0.2.0', 'birch-crown@0.1.0', 'willow-weeping@0.1.0', 'willow-weeping@0.2.0'),
-    'distribution': ('oak-centenarian-groups@0.3.0', 'oak-centenarian-groups@0.2.0', 'oak-centenarian-groups@0.1.0', 'oak-young-chains@0.2.0', 'oak-young-chains@0.1.0', 'oak-central-groups@0.11.0', 'foliage-canopy@0.1.0', 'foliage-canopy@0.1.1', 'pine-distal@0.1.0', 'pine-path-groups@0.1.0', 'pine-path-groups@0.2.0', 'birch-twig-groups@0.1.0', 'willow-hanging-groups@0.1.0', 'willow-hanging-groups@0.2.0'),
-    'representation': ('oak-centenarian-crossed@0.3.0', 'oak-centenarian-crossed@0.2.0', 'oak-centenarian-crossed@0.1.0', 'oak-young-crossed@0.2.0', 'oak-young-crossed@0.1.0', 'oak-central-crossed@0.11.0', 'rf3-diamond-six@0.1.0', 'oak-painted-single@0.1.0', 'oak-painted-crossed@0.1.0', 'oak-painted-crossed@0.2.0', 'pine-needle-pairs@0.1.0', 'pine-painted-crossed@0.1.0', 'pine-painted-crossed@0.2.0', 'pine-painted-crossed@0.3.0', 'pine-painted-crossed@0.4.0', 'birch-painted-crossed@0.1.0', 'willow-painted-crossed@0.1.0', 'willow-painted-crossed@0.2.0'),
+    'base': ('oak-growth-centenarian@0.7.0', 'oak-growth-centenarian@0.6.0', 'oak-growth-centenarian@0.5.0', 'oak-growth-young@0.5.0', 'oak-growth-central@0.2.0', 'oak-growth-central@0.1.0', 'oak_geometry_nodes@0.4.0', 'pine-whorls@0.1.0', 'pine-whorls@0.2.0', 'birch-crown@0.1.0', 'willow-weeping@0.1.0', 'willow-weeping@0.2.0'),
+    'distribution': ('oak-centenarian-groups@0.4.0', 'oak-centenarian-groups@0.3.0', 'oak-centenarian-groups@0.2.0', 'oak-centenarian-groups@0.1.0', 'oak-young-chains@0.2.0', 'oak-young-chains@0.1.0', 'oak-central-groups@0.12.0', 'oak-central-groups@0.11.0', 'foliage-canopy@0.1.0', 'foliage-canopy@0.1.1', 'pine-distal@0.1.0', 'pine-path-groups@0.1.0', 'pine-path-groups@0.2.0', 'birch-twig-groups@0.1.0', 'willow-hanging-groups@0.1.0', 'willow-hanging-groups@0.2.0'),
+    'representation': ('oak-centenarian-crossed@0.4.0', 'oak-centenarian-crossed@0.3.0', 'oak-centenarian-crossed@0.2.0', 'oak-centenarian-crossed@0.1.0', 'oak-young-crossed@0.2.0', 'oak-young-crossed@0.1.0', 'oak-central-crossed@0.12.0', 'oak-central-crossed@0.11.0', 'rf3-diamond-six@0.1.0', 'oak-painted-single@0.1.0', 'oak-painted-crossed@0.1.0', 'oak-painted-crossed@0.2.0', 'pine-needle-pairs@0.1.0', 'pine-painted-crossed@0.1.0', 'pine-painted-crossed@0.2.0', 'pine-painted-crossed@0.3.0', 'pine-painted-crossed@0.4.0', 'birch-painted-crossed@0.1.0', 'willow-painted-crossed@0.1.0', 'willow-painted-crossed@0.2.0'),
 })
 
 
@@ -153,18 +130,10 @@ def _patch(parameters, overrides, ranges):
 
 
 def _check_parameters(parameters, blueprint):
-    if blueprint['schema_version'] == '1.9':
+    producer = contract(blueprint['schema_version']).producer()
+    if producer:
         _validate(StrictValidator(_schema(blueprint)['$defs']['parameters']), parameters)
-        from .oak_centenarian_production import check_parameters
-        return check_parameters(parameters, blueprint)
-    if blueprint['schema_version'] == '1.8':
-        _validate(StrictValidator(_schema(blueprint)['$defs']['parameters']), parameters)
-        from .oak_young_production import check_parameters
-        return check_parameters(parameters, blueprint)
-    if blueprint['schema_version'] == '1.7':
-        _validate(StrictValidator(_schema(blueprint)['$defs']['parameters']), parameters)
-        from .oak_central_production import check_parameters
-        return check_parameters(parameters, blueprint)
+        return producer.check_parameters(parameters, blueprint)
     if blueprint['schema_version'] == '1.6':
         _validate(StrictValidator(_schema(blueprint)['$defs']['parameters']), parameters)
         from .willow import budget, validate_resources
@@ -310,15 +279,9 @@ def resolve_blueprint(blueprint, instance):
     parameters = _patch(defaults, instance.get('overrides', {}), blueprint['editable_ranges'])
     budget = _check_parameters(parameters, blueprint)
     base_seed, canopy_seed = instance['seeds']['base'], instance['seeds']['canopy']
-    if blueprint['schema_version'] == '1.9':
-        from .oak_centenarian_production import resolve
-        return resolve(blueprint, instance, name, profile, defaults, parameters, budget)
-    if blueprint['schema_version'] == '1.8':
-        from .oak_young_production import resolve
-        return resolve(blueprint, instance, name, profile, defaults, parameters, budget)
-    if blueprint['schema_version'] == '1.7':
-        from .oak_central_production import resolve
-        return resolve(blueprint, instance, name, profile, defaults, parameters, budget)
+    producer = contract(blueprint['schema_version']).producer()
+    if producer:
+        return producer.resolve(blueprint, instance, name, profile, defaults, parameters, budget)
     if blueprint['schema_version'] == '1.6':
         from .willow import resolve
         return resolve(blueprint, instance, name, profile, defaults, parameters, budget)

@@ -1,16 +1,37 @@
 # Estado del proyecto
-Última actualización: 2026-11-04.
+Última actualización: 2026-12-29.
 ## Situación actual
 
+Fase activa de [consolidación](plans/consolidacion.md). Las candidatas 3.6.0
+(maduro) y 3.7.0 (centenario) reservan madera para el centro y protegen la copa
+del suelo. Se mantienen las aprobaciones y recetas anteriores. La muestra de
+pasto con separación se activa mediante `--spread`. Ver [resultados y reproducción](docs/evidence/consolidacion/informe.md).
+
+F4 comprueba dependencias y diagnostica antes de Blender con el alcance que
+permite cada contrato. El roble 2.2.0 necesita auditoría explícita en Blender.
+Se verificó la reanudación de seis casos con referencia RF3. Los planes
+históricos deben volver a prepararse para ejecutar. [Guía](docs/uso-lenguaje-natural.md).
+El cierre B5 verifica el catálogo en copia aislada con los atlas.
+Matriz de edades con copa 17 y pintura 2718, semillas 0–29. Se pasó de 67/90
+preparaciones a 90/90 y se verificaron los 90 GLB, 4348–6994 triángulos y
+dos materiales. Control 30–59 en Python, 90/90 sin exportar. Se generaron
+184 vistas Godot de ocho controles y 28 de pasto. Pasaron 397 pruebas en
+84 archivos y 62 comprobaciones de exportación y repetición. Los ocho GLB
+fueron idénticos byte por byte al repetir.
+
+Usar `artifacts/produccion/` para los nuevos lotes. Los resultados anteriores
+se consultan por enlaces tras verificar 45 099 archivos y liberar 27,5 GiB del SSD. Conectar el Toshiba antes de generar o revisar
+modelos. [Montaje y restauración](docs/almacenamiento.md).
+
+## Avances verificados
+
 [Sistema de blueprints](plans/sistema-blueprints.md): **B0–B5 cerrado técnicamente**.
-Dos tipos al cierre B5; catálogo actual: cinco tipos/veintitrés recetas, incluido sauce.
+Dos tipos al cierre B5; catálogo actual: cinco tipos y 25 recetas, incluido sauce.
 [F4 lenguaje natural](plans/f4-lenguaje-blueprints.md): **cerrado y aprobado por el usuario**.
 [Arquitectura O5/OF11](plans/arquitectura-roble.md): **familia madura3100–3104 aprobada**; registrada como roble3.0.0 con tres ejes ascendentes. O1–O5/OF8–OF10 históricos conservados.
 [Sauce pintado](plans/sauce-pintado.md): **1.1.0 cerrado y aprobado; 1.0.0 rechazado artísticamente**.
 [Transiciones](plans/transiciones-estacionales.md): **T0–T6 cerradas y lote aprobado; entrega 0.1.0**.
 [Abedul](plans/abedul-pintado.md) 1.0.0 integrado/verificado/aprobado.
-Roble 2.2.0 cerrado: piloto/joven/adulto/viejo **6812/3132/5820/6900 tris**.
-[Resultado y reproducción](docs/evidence/roble-pintado/integracion-madera-01/informe.md).
 Pino [PP1–PP4](plans/pino-pintado.md) cerrado: **2.3.0 aprobado**, cuatro casos.
 Base: [blueprint de pino](plans/blueprint-pino.md), implementado y revisado en
 **1.1.0**; revisión artística del usuario pendiente, acículas conservadas allí.
@@ -31,96 +52,13 @@ El [plan v1](plans/v1-generador-arboles.md) conserva ese alcance separado.
 controles RF4/B3 y lote RF5 verificados y aprobados. **Rediseño cerrado para
 la familia ensayada**, como alternativa explícita a Q3.
 
-## Avances verificados
-
-- Sauce **1.1.0**, contrato 1.6/componentes 0.2.0: cuatro casos **6694 tris/dos
-  materiales**, 587 grupos; tronco corto, brazos distintos, copa y cortinas separadas.
-  Pintura conservada, rama sustituida por delegación; **214 pruebas**, ocho defectos
-  rechazados, repetición/CLI idénticos y cinco regresiones exactas, incluido 1.0.0.
-  120 capturas Godot nuevas revisadas y 30 de referencia idénticas. **Arte aprobado**.
-  [Informe y comparación](docs/evidence/sauce-pintado/revision-01/informe.md).
-  [Aceptación final](docs/evidence/sauce-pintado/revision-01/user-acceptance.json).
-- Abedul **1.0.0**, contrato 1.5: adulto 10 m, cuatro semillas **6278/6278/6278/6254
-  tris**, 399 grupos/1197 planos, dos materiales, PNG de rama 0.1.0 conservados.
-  155 pruebas, ocho defectos rechazados, repetición/CLI con GLB idéntico,
-  regresiones roble/pino/columnar exactas y 80 capturas Godot inspeccionadas.
-  [Informe y aceptación](docs/evidence/abedul-pintado/arbol-01/informe.md). Arte aprobado.
-- Pino PP1–PP3: dirección A/cruzadas elegidas; atlas/corteza 0.1.0 y materiales
-  Godot verificados. [Pintura](docs/evidence/pino-pintado/pp2/informe.md), [materiales](docs/evidence/pino-pintado/pp3/informe.md).
-- Roble **2.2.0** integrado: contrato 1.4, representación 0.2.0; solo secundarias
-  simplificadas a 20 mm. Cuatro casos **6812/3132/5820/6900 tris**; dos materiales,
-  264 grupos/792 láminas. Tronco/primarias/soportes/follaje exactos; atlas y pintura
-  conservados. 145 pruebas, 16 checks, repetición y CLI con GLB idéntico;
-  piloto coincide con candidata aprobada, regresiones 2.1.0/pino/columnar exactas.
-  288 capturas Godot; nueve láminas inspeccionadas. Cambios leves de secundarias,
-  contactos no certificados universalmente. [Informe](docs/evidence/roble-pintado/integracion-madera-01/informe.md).
-  Histórica 2.1.0: 7836/3996/6812/7780, atlas rehorneado RGBA idéntico;
-  [integración de tres láminas](docs/evidence/roble-pintado/implementacion-01/informe.md).
-- Pino PP4 histórico: 2.0.0 ralo según usuario; 2.1.0 aumentó volumen y 2.2.0
-  simplificó madera, antes de 2.3.0 aprobado. Fuentes y regresiones conservadas:
-  [inicial](docs/evidence/pino-pintado/pp4/informe.md),
-  [volumen](docs/evidence/pino-pintado/pp4-volumen/informe.md),
-  [madera](docs/evidence/pino-pintado/pp4-madera/informe.md).
-- Cruzadas **2.3.0**, representación 0.4.0: **12→6 tris/grupo**, 435 grupos,
-  follaje 5220→2610 y total **4518–4554**. Madera/PNG/guías 2.2.0 idénticos.
-  Petición posterior: anchura sqrt(.9), longitud/anclajes fijos; −10 % de
-  envolvente por grupo (no volumen físico de unión). 119 pruebas y 51 checks;
-  repetición y regresiones exactas, 144 capturas reales revisadas. Topología
-  aislada: diferencia de máscara ≤0,151 % del área en 36 pares; sin identidad
-  absoluta de píxeles. [Informe](docs/evidence/pino-pintado/pp4-laminas/informe.md).
-- Benchmark **1.1.0 → 2.3.0**: 24 mediciones Godot/RTX 5060, 1080p/MSAA4/sombras,
-  1/128/512 instancias, cuatro repeticiones. 128: 353→589 FPS; 512: 126→228 FPS,
-  tiempo por cuadro −40,0/−44,9 %, consistente en cuatro parejas. Un árbol sin
-  ganancia útil. Tres pruebas del arnés, auditoría y seis capturas revisadas.
-  [Informe, condiciones y reproducción](docs/evidence/pino-pintado/rendimiento-v11/informe.md).
-- B0: referencia RF3 aprobada, congelada y reproducida. 133 archivos auditados,
-  105 fuentes recuperables de Git. [Informe](docs/evidence/blueprints/b0/informe.md).
-- B1/B2: contratos estrictos, registro, resolución determinista y ejecución
-  integrada desde fuentes sin ensayos previos. `roble_copa_ancha` 1.0.0 reproduce
-  GLB B0 idéntico y doce vistas Godot idénticas; 70 pruebas.
-  [Contrato](docs/contrato-blueprints.md), [B2](docs/evidence/blueprints/b2/informe.md).
-- B3 revisada: receta 1.2.0, joven .45 m sin cambiar soportes/raíces; contactos
-  contra triángulos reales en float64 y proyección 0.1.1 acotada. 22 éxitos,
-  tres rechazos previstos, cuatro repeticiones idénticas, 80 pruebas;
-  22 GLB reimportados y 270 capturas reales. Madera/normales/corteza iguales
-  a siete Q3; piloto intacto. [Informe](docs/evidence/blueprints/b3-revision/informe.md).
-- B4: `arbol_copa_columnar` 1.0.0, 12 m, piloto 4100/controles 4101–4103 y copa 73.
-  Reutiliza los tres componentes y ejecutor, sin algoritmo geométrico nuevo.
-  Diez generaciones, cuatro repeticiones idénticas, 83 pruebas, 12 GLB Godot
-  y 108 capturas. Primer GLB idéntico a B0.
-  [Identidad/reutilización](docs/evidence/blueprints/b4/informe.md).
-- B5: guía, catálogo y selección histórica explícitos. 85 pruebas y siete
-  generaciones CLI en copia sin resultados/evidencia previos; cuatro
-  comparaciones exactas, incluida repetición desde manifiesto. Roble/columnar
-  idénticos a B0/B4. Alias Q3 y versión explícita idénticos. Sin capturas nuevas.
-  [Cierre](docs/evidence/blueprints/b5/informe.md).
-- B5: finalización TreeSpec inicializa `files_sha256`; regresión probada y GLB idéntico.
-- RF5: treinta casos Q3 con follaje RF3, sin retoques por semilla ni fallos;
-  88 pruebas, 74 comprobaciones, tres repeticiones idénticas y viejo-09 igual a B0.
-  Madera/normales/corteza iguales a Q3 en treinta GLB; 7920 inserciones válidas
-  sobre GLB reimportados. 60 escenas Godot (30 copas/30 maderas), 360 capturas;
-  láminas de todos los casos revisadas. Joven/adulto/viejo: 7324/9644/10572
-  triángulos. Generación 2.584–3.994 s; receta y componentes intactos.
-  Lote aprobado por el usuario.
-  [RF5](docs/evidence/rediseno-follaje/rf5/informe.md).
-- Base previa: Q1b y Q2 aprobadas; Q2 normaliza solo Z desde madera y conserva
-  X/Y/radios. Q3 aprobada; Q3b rechazada. Fusión/addons comparados, sin ganador
-  general ni sustitución del generador propio.
-  [Q2](docs/evidence/q2/informe.md), [Q3](docs/evidence/q3/informe.md),
-  [fusión](docs/evidence/q3-fusion/informe.md), [addons](docs/evidence/comparacion-addons/informe.md).
-- RF2/RF3: rama de 144 hojas aprobada; piloto de 9 m, 264 conexiones,
-  1584 hojas/10572 tris/3 materiales. [RF2](docs/evidence/rediseno-follaje/rf2-densidad/informe.md), [RF3](docs/evidence/rediseno-follaje/rf3/informe.md).
-- Entorno: Blender 5.2.1 LTS `9e2066aef7ef`, Python Blender 3.13.13, orquestación
-  3.14.4, jsonschema 4.19.2, Pillow 12.1.1 y Godot 4.7.2 `ed1daf0bf`.
-
 ## Decisiones vigentes
 
 - **Nuevos árboles:** [política de producción optimizada](docs/politica-arboles-optimizados.md)
   vigente: cruzadas, pintura manual, ≤2 materiales y **<7000 tris totales**;
   madera simplificada y revisión Godot. Abedul adulto aprobado.
 - Receta/perfil/ejemplar separados; semillas explícitas y componentes registrados.
-  CLI exige receta y petición; sin selección “latest”. Inicio rápido: roble 1.0.0
-  y viejo-09 aprobado. Recetas 1.0.0/1.1.0/1.2.0 del primero conservadas;
+  CLI exige receta y petición; sin selección “latest”. Inicio rápido con el maduro aprobado 3.0.0. Recetas 1.0.0/1.1.0/1.2.0 del primero conservadas;
   aprobación B3 posterior documentada aparte sin alterar hashes de recetas.
   Columnar y pino geométrico pendientes; pino pintado 2.3.0 aprobado. Contratos 1.1/1.2;
   contratos y recetas históricas 1.0 conservados, componentes no intercambiables.
@@ -158,6 +96,17 @@ la familia ensayada**, como alternativa explícita a Q3.
 
 - Limpieza autorizada 2026-11-04: ~15,17 GiB recuperados; entregas y referencias conservadas; registros extensos locales en artifacts. [Inventario y alcance](docs/evidence/mantenimiento/limpieza-20261104/informe.md).
 ## Siguiente paso y pendientes
+
+Revisar con el usuario los ocho robles de control y las cuatro matas ajustadas
+antes de cambiar referencias o ampliar el catálogo. Valorar huecos y simetría
+desde arriba, sombras, anchura de hoja y repetición del pasto. Sin aceptación
+artística nueva, especies adicionales ni nuevas mediciones de rendimiento.
+
+## Referencias y límites
+
+**G0 pasto implementado; arte pendiente:**cuatro matas12 tris/un material, semilla7100–7103.
+[Plan](plans/pasto-pintado.md), [muestra y reproducción](docs/evidence/pasto-pintado/g0/informe.md).
+3 pruebas/20 checks/28 capturas Godot; composición96 matas bajo roble, sin benchmark.
 **C6 centenario3.5.0 aprobado**:6102/6688/5843/5977 tris,dos materiales.
 Fatiga moderada:sectores débiles10–24 grupos; madera/54 grupos centrales exactos.
 Pintura integrada C5 aprobada; atlas intacto. [C6](docs/evidence/roble-centenario/c6/informe.md).

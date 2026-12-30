@@ -100,15 +100,10 @@ def validate_result(directory):
         from .foliage_twigs_evaluation import inspect_twigs_glb
         roles = ({'wood_material': 'Pine_Bark', 'leaf_material': 'Pine_Needles'}
                  if resolved['base_spec']['algorithm'] == 'pine-whorls' else {})
-        if resolved['resolved_version'] == '1.9':
-            from .oak_centenarian_production import inspect_export
-            detailed = inspect_export(directory, manifest, resolved)
-        elif resolved['resolved_version'] == '1.8':
-            from .oak_young_production import inspect_export
-            detailed = inspect_export(directory, manifest, resolved)
-        elif resolved['resolved_version'] == '1.7':
-            from .oak_central_production import inspect_export
-            detailed = inspect_export(directory, manifest, resolved)
+        from .catalog import contract
+        producer = contract(resolved['resolved_version']).producer()
+        if producer:
+            detailed = producer.inspect_export(directory, manifest, resolved)
         elif resolved['resolved_version'] == '1.6':
             from .willow_evaluation import inspect_willow
             detailed = inspect_willow(directory / 'tree.glb', manifest, resolved)

@@ -1,0 +1,59 @@
+{
+  "version": "1.0.0",
+  "request": "Verificar el perfil centenario con reserva central y casos de control.",
+  "origin": "codex-session",
+  "cases": [
+    {
+      "id": "centenario-3100",
+      "seeds": {
+        "base": 3100,
+        "canopy": 17,
+        "paint": 2718
+      },
+      "proposal": {
+        "profile": "centenario",
+        "changes": [],
+        "explanation": "Control de identidad visual."
+      }
+    },
+    {
+      "id": "centenario-0",
+      "seeds": {
+        "base": 0,
+        "canopy": 17,
+        "paint": 2718
+      },
+      "proposal": {
+        "profile": "centenario",
+        "changes": [],
+        "explanation": "Comprobar el rechazo previo con la nueva receta, sin cambiar las semillas."
+      }
+    },
+    {
+      "id": "centenario-6",
+      "seeds": {
+        "base": 6,
+        "canopy": 17,
+        "paint": 2718
+      },
+      "proposal": {
+        "profile": "centenario",
+        "changes": [],
+        "explanation": "Comprobar el rechazo previo con la nueva receta, sin cambiar las semillas."
+      }
+    },
+    {
+      "id": "centenario-24",
+      "seeds": {
+        "base": 24,
+        "canopy": 17,
+        "paint": 2718
+      },
+      "proposal": {
+        "profile": "centenario",
+        "changes": [],
+        "explanation": "Comprobar el rechazo previo con la nueva receta, sin cambiar las semillas."
+      }
+    }
+  ]
+}

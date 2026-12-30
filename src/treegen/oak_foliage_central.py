@@ -51,12 +51,19 @@ def build(structure,spec,templates,*,prepared=None):
         b=supports[i%len(supports)];rank=i//len(supports);t=.22+.66*(rank+.5)/per_support
         point,tangent=sample(b['points'],t)
         radial=unit((math.cos(i*2.399963),math.sin(i*2.399963),.65))
-        anchor=surface_point(b,t,radial);chosen=None
+        position=t;anchor=surface_point(b,t,radial);chosen=None
         for trial in range(12):
-            attempts+=1;basis=balanced_basis(i*2.399963+trial*math.pi/6,.12*math.sin(i))
+            if structure.get('central_reserve') and trial in (4,8):
+                position=(t*.65 if trial==4 else .94)
+                anchor=surface_point(b,position,radial)
+            attempts+=1
+            tilt=.12*math.sin(i)
+            if structure.get('central_reserve') and trial>=8:
+                tilt=(.45,-.45,.85,-.85)[trial-8]
+            basis=balanced_basis(i*2.399963+trial*math.pi/6,tilt)
             center=sub(anchor,[sum(g['root_normalized'][a]*g['size_m'][a]*basis[a][k] for a in range(3)) for k in range(3)])
-            new={**g,'parent_branch_id':b['id'],'parent_t':t,'anchor_m':anchor,'center_m':center,'axes':basis,
-                 'region_id':'central-upper','candidate_id':f'{b["id"]}:of11:{t:.8f}', 'central_trial':trial}
+            new={**g,'parent_branch_id':b['id'],'parent_t':position,'anchor_m':anchor,'center_m':center,'axes':basis,
+                 'region_id':'central-upper','candidate_id':f'{b["id"]}:of11:{position:.8f}', 'central_trial':trial}
             cards=rooted_panels(new,new['template_index'])
             if min(v[2] for c in cards for v in c['vertices'])<floor:continue
             if max(v[2] for c in cards for v in c['vertices'])>h*1.12:continue

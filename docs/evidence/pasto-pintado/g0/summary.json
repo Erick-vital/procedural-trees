@@ -1,0 +1,201 @@
+{
+  "version": "grass-sample-audit-0.1.0",
+  "passed": true,
+  "checks": {
+    "7100-repeat": true,
+    "7100-geometry": true,
+    "7100-material": true,
+    "7100-texture": true,
+    "7100-grounded": true,
+    "7101-repeat": true,
+    "7101-geometry": true,
+    "7101-material": true,
+    "7101-texture": true,
+    "7101-grounded": true,
+    "7102-repeat": true,
+    "7102-geometry": true,
+    "7102-material": true,
+    "7102-texture": true,
+    "7102-grounded": true,
+    "7103-repeat": true,
+    "7103-geometry": true,
+    "7103-material": true,
+    "7103-texture": true,
+    "7103-grounded": true
+  },
+  "cases": {
+    "7100": {
+      "triangles": 12,
+      "materials": 1,
+      "glb_sha256": "1a3739f12ff1d6dc1bd683a226e194b2d7c8b339fbb146b4300d97960e8619d2",
+      "height_m": 0.412259
+    },
+    "7101": {
+      "triangles": 12,
+      "materials": 1,
+      "glb_sha256": "3b22cf0392e838f157dbdc6a019ea78f45e484081e6174cbcff1b6aec6adbc4e",
+      "height_m": 0.387218
+    },
+    "7102": {
+      "triangles": 12,
+      "materials": 1,
+      "glb_sha256": "bea4515249048e2fb9c37795198c72f0622840afa40531a689115a63b63f5e78",
+      "height_m": 0.401279
+    },
+    "7103": {
+      "triangles": 12,
+      "materials": 1,
+      "glb_sha256": "f8fc3409f3a52c60f84b8b9931a05807187227f3cdbdd0eaad6cca6849249f7f",
+      "height_m": 0.4103
+    }
+  },
+  "artistic_acceptance": "pending-user",
+  "no_performance_tests": true,
+  "godot_passed": true,
+  "captures_sha256": {
+    "variants.png": "8c578604f28f9a7d9141136dc34b85c012fc55efb9a544421d8935be3618e0ee",
+    "7100-perspective.png": "fdbfeb96dd98115972b5cda672237772460b82e5974dec0a4fd3d74557061fc8",
+    "7100-top.png": "8617575f39985928d1a3c7a08fc2d90abdec4d9298d78d6a85b82cc9b50e77b4",
+    "7101-dark.png": "4b020ec6864ad1adc54f5a15a79bb899a46b19a3fba410bb7c803294b9a1c8f5",
+    "7103-side.png": "11cafc4d09b2798cf335d4b560e05f916593432ec866f0c56bdd8fc512d6e884",
+    "7103-top.png": "cd57d96863e853a99fb1501523454b5f618fdedfc5686c2441e6d1b73feb389c",
+    "7102-far.png": "02e965cf3c2913aae2fd9dc1ff084887eec0ef114291a8ac51738d3da8c59ab3",
+    "oak-context.png": "16d8add8bee15c720b241a942f9bba25351653310e25dd928b5ab1a964514ce3",
+    "7102-top.png": "617c55739fc1f6380b72b8511632944977c907bbbe12b3fa84511fbbc1d31b7f",
+    "patch-top.png": "4000c3d7b5b2012e3b8206b3b46e285c152c3a602930cca7843bb2bd55a2d15c",
+    "7100-side.png": "e8b1388b5e4a694127df0248e3e51ae3a9f79ec04000e0c87f55971f67fb0961",
+    "7101-front.png": "f380b62db9aabd5270ef8d2315b05f1e80f6dca8ee3fb5ff82e85a6250598563",
+    "7102-dark.png": "b8e6828fcc526f06aa9648d3ffc0679b51d3bc0ceb77fd07836c685ff83e1783",
+    "7101-side.png": "f28bed399a6afe5d8a8a3cb150a69f718cd40a16720a1fb244b33742a1f1f0a0",
+    "7103-perspective.png": "465c6a7f89d3a5782c2034f10d945c5f7e7100c6f1d0e987b581d331bd39e4b2",
+    "7102-front.png": "c9483e7dbe499195193f57e5622c6cf8fd6c53102e6e2bcb12cfc4db68f5ebb3",
+    "7103-front.png": "f9c7aef983a358d02af429460d71d8e37a1bcc1a1115d78a30a2303ed5a5a3ae",
+    "7100-dark.png": "a8cb3a427cf03eda49503337e26284713baa96c19839b4e074ff5c71ecfb706d",
+    "7101-perspective.png": "89068fa40d4ec370ad9beeaa4673ea80f42f44d8013d9d52c40c88b1bfc3f03c",
+    "7103-far.png": "483e4299ec96157dd47047739b25958cf84006c5b28c59c37a0b1a3f6b01707c",
+    "7100-front.png": "f3a8ef933769a56ff628979601fcbc8203020cd5f50a1d90504c2705817ec57b",
+    "7101-top.png": "c948dff0a7ec72799499a87c10d51adb7e5eb0323b4009919b0d4d2c2ffdc656",
+    "7100-far.png": "9f1ca72edd0147705236d3272d291473999907dcd0aecf6174f0e5a5aca01faf",
+    "7102-perspective.png": "53807ed2d6702a60a9fb333c5815884bde5d2e7e8fab89700f57600ba17cb905",
+    "7101-far.png": "a0443dce671219ac59fec14115160ca2cf9c37510689105a5d0ea89d68ab690e",
+    "patch-close.png": "cf860c1daa1fb5fdb85316a7fe7a6f3d46be17eb0305ead9c52e8f8a65a99bb1",
+    "7102-side.png": "ba6b97caf5eba54ffef21dfc11c914dc4918f732ee36f65f560f90059c1a4b03",
+    "7103-dark.png": "643b554fd882344b2cf89cc15b293d9fdd0a2a092100925ea7063030d424de6c"
+  },
+  "review_protocol_sha256": "565c4769c36a92b58d5682b463659cb84aee028f9f281de6a27c1ef4cd8d7783",
+  "visual_review": "28 capturas inspeccionadas en láminas/galería; mata7100 y detalle de contexto originales900x900.",
+  "tests": {
+    "passed": true,
+    "count": 3,
+    "log_sha256": "89a1555bf55663b54e5c0c49926f5cebeb294d5393744bf50fe33f436aaad76f"
+  },
+  "generation": {
+    "config": {
+      "version": "grass-sample-0.1.0",
+      "seeds": [
+        7100,
+        7101,
+        7102,
+        7103
+      ],
+      "height_m": 0.42,
+      "texture": "assets/pasto-pintado/v0.1.0/foliage.png",
+      "patch_seed": 8123,
+      "patch_count": 96,
+      "patch_radius_m": 3.3,
+      "tree": "artifacts/roble-central/familia-01/trees/maduro-3100/tree.glb"
+    },
+    "regions": [
+      {
+        "bounds_px": [
+          53,
+          104,
+          562,
+          533
+        ],
+        "root_x": 0.5151103663469317,
+        "aspect": 1.1864801864801864,
+        "uv": [
+          0.04226475279106858,
+          0.5749601275917066,
+          0.4481658692185008,
+          0.9170653907496013
+        ]
+      },
+      {
+        "bounds_px": [
+          653,
+          77,
+          1194,
+          536
+        ],
+        "root_x": 0.4905268022181146,
+        "aspect": 1.1786492374727668,
+        "uv": [
+          0.5207336523125997,
+          0.572567783094099,
+          0.9521531100478469,
+          0.9385964912280702
+        ]
+      },
+      {
+        "bounds_px": [
+          54,
+          606,
+          568,
+          1169
+        ],
+        "root_x": 0.4995347656910844,
+        "aspect": 0.9129662522202486,
+        "uv": [
+          0.0430622009569378,
+          0.06778309409888361,
+          0.4529505582137161,
+          0.5167464114832536
+        ]
+      },
+      {
+        "bounds_px": [
+          645,
+          674,
+          1209,
+          1168
+        ],
+        "root_x": 0.45009386733416773,
+        "aspect": 1.1417004048582995,
+        "uv": [
+          0.5143540669856459,
+          0.06858054226475274,
+          0.9641148325358851,
+          0.4625199362041468
+        ]
+      }
+    ],
+    "texture_sha256": "e93d53912cfb3a1d9c976b12cb6c28fa2246b74db4ae6dae7cf8f351189612fe",
+    "sources_sha256": {
+      "src/treegen/grass_sample.py": "60a4bba73e6202289799c4fb3ba608c95cd735ebee0bab6e3ab9ed9420d513de",
+      "blender/generate_grass_sample.py": "04dbcdc4f813bf6a20b0cf6405bea69ce637bfad10ff090e2a14519b664325a8",
+      "godot/review_grass_sample.gd": "56b7de4ea672ff5db6cfb2033a0b6febcf339ebd1e13c05c7b774df620faea9d",
+      "scripts/prepare_grass_sample.py": "e9c42b7ed13d1e32f3d742fd69c13db4ce81180af2c5c29b1ee7855c8e9a211e",
+      "configs/grass/sample-v1.json": "a5174e53f44067178f1396f466c4f54f53abab579edbaed40836c6f2c570304a"
+    }
+  },
+  "godot_report_sha256": "0c78dfec2e8c8e8e9ad51bd6489507777e6bad99e098c8bf18f3920c16b31381",
+  "gpu": "NVIDIA GeForce RTX 5060",
+  "engine": {
+    "build": "official",
+    "hash": "ed1daf0bf001b61586d9930840f2f1394092c079",
+    "hex": 263938,
+    "major": 4,
+    "minor": 7,
+    "patch": 2,
+    "status": "stable",
+    "string": "4.7.2-stable (official)",
+    "timestamp": 0
+  },
+  "saved_scene_load": {
+    "exit_code": 0,
+    "close_warnings": true,
+    "note": "Recursos/RID en uso al cierre automático; logs locales conservados."
+  }
+}

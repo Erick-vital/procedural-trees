@@ -11,7 +11,9 @@ RANDOM_VERSION="oak-growth-0.1.0"
 from .oak_growth import unit,cross,frame,sample,assign_radii
 
 
-def generate(preset,seed,*,max_order=4,spatial=True):
+def generate(preset,seed,*,max_order=4,spatial=True,reserve=0):
+    if type(reserve) is not int or reserve not in (0,237,600):
+        raise ValueError('Reserva de madera inválida')
     p=validate_preset(preset);validate_seed(seed)
     if type(max_order) is not int or not 1<=max_order<=4 or type(spatial) is not bool:raise ValueError('Ablación inválida')
     # La topología base se toma de O2: B/C no consumen triángulos extra.
@@ -95,7 +97,15 @@ def generate(preset,seed,*,max_order=4,spatial=True):
                 return_to_core=max(0.,(math.hypot(points[-1][0],points[-1][1])-math.hypot(q[0],q[1]))/h)
                 score=p['competition']*free+.32*dot(d,wanted)-envelope*.8-field.penalty(q)-index*.001-(12*return_to_core**2 if order>1 else 0)
                 scores.append((score,d,free))
-            _,heading,free=max(scores,key=lambda row:row[0]);points.append(add(points[-1],mul(heading,step)));frees.append(free)
+            _,heading,free=max(scores,key=lambda row:row[0])
+            if reserve:
+                # Elevar gradualmente los brazos bajos antes de crear sus hijos.
+                target=h*(.155+.045*u)
+                lift_needed=min(.48,(target-points[-1][2])/step)
+                if heading[2]<lift_needed:
+                    horizontal=unit((heading[0],heading[1],0))
+                    heading=add(mul(horizontal,math.sqrt(1-lift_needed**2)),(0,0,lift_needed))
+            points.append(add(points[-1],mul(heading,step)));frees.append(free)
         branch={'id':identity,'parent_id':parent['id'],'order':order,'parent_t':t,'points':points,'vigor':vigor,
                 'phase':wave,'growth_habit':kind,'light_response':light_response,'weight_response':weight_response,'role':role,'sides':rule['sides'],'space_availability':sum(frees)/len(frees),'bough_path_to_root':path_to_root,
                 'requested_length_m':requested_size,'budgeted_length_m':size}
@@ -164,7 +174,10 @@ def generate(preset,seed,*,max_order=4,spatial=True):
                 grow(child,parent,order,t,size,direction,vig,'continuation' if continuation else 'lateral')
     # Redistribuir el mismo cupo: ejes secundarios ramificados sobre brazos
     # vacíos antes de añadir ramillas a secundarias ya desarrolladas.
-    extra_budget=min(660,EXTRA_TRIANGLES,WOOD_LIMIT-base_triangles);spent=0
+    wood_limit=WOOD_LIMIT-reserve
+    if base_triangles>wood_limit:
+        raise ValueError('Estructura primaria incompatible con la reserva central')
+    extra_budget=min(660,EXTRA_TRIANGLES,wood_limit-base_triangles);spent=0
     if max_order==4:
         def cost(order):
             r=p['orders'][order-1]
@@ -226,6 +239,6 @@ def generate(preset,seed,*,max_order=4,spatial=True):
     from .oak_growth_joins import fit_root_rings
     fit_root_rings(branches)
     return {'version':VERSION,'seed':seed,'preset':p,'max_order':max_order,'spatial':spatial,
-            'branching_budget':{'base_triangles':base_triangles,'extra_triangles':spent,'extra_limit':EXTRA_TRIANGLES,'wood_limit':WOOD_LIMIT},
+            'branching_budget':{'base_triangles':base_triangles,'extra_triangles':spent,'extra_limit':EXTRA_TRIANGLES,'wood_limit':wood_limit},
             'apical_dominance':apical,'uniform_scale':scale,'branches':branches,
             'balance':{'random_namespace':RANDOM_VERSION,'path_budget_m':field.path_budget,'radial_reference_m':field.radius}}

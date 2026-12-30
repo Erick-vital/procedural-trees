@@ -7,9 +7,10 @@ from .oak_growth_joins import fit_root_rings
 from .oak_periphery import redistribute
 
 
-def generate(preset,seed,*,max_order=4,spatial=True):
+def generate(preset,seed,*,max_order=4,spatial=True,reserve=0):
     p=validate_preset(preset)
-    s=previous({**p,'version':'oak-growth-0.4.0'},seed,max_order=max_order,spatial=spatial)
+    s=previous({**p,'version':'oak-growth-0.4.0'},seed,max_order=max_order,spatial=spatial,reserve=reserve)
+    if reserve:s["central_reserve"]=reserve
     protected={b['id']:copy.deepcopy(b) for b in s['branches'] if b['order']<=1}
     s['version']=VERSION;s['preset']=p
     if max_order>=2:

@@ -10,6 +10,10 @@ from .oak_crossed_production import validate_resources,PATHS
 
 def check_parameters(parameters,blueprint):
     validate_resources(blueprint['resources'])
+    parts=blueprint['components']
+    version='0.12.0' if parts['base']=='oak-growth-central@0.2.0' else '0.11.0'
+    if parts['distribution']!='oak-central-groups@'+version or parts['representation']!='oak-central-crossed@'+version:
+        raise ValueError('Componentes centrales incompatibles')
     limits=blueprint['limits']
     if limits['triangles']!=6999 or limits['materials']!=2 or not 0<limits['generation_seconds']<=120:
         raise ValueError('El roble central requiere techo6999, dos materiales y120 s')
@@ -55,7 +59,8 @@ def prepare(resolved):
     templates=validate_resources(resolved['resources'])['templates']
     image=Image.open(ROOT/PATHS['foliage']).convert('RGBA')
     prepared=prepare_opaque_samples(prepare_templates(templates,image),image)
-    spec=resolved['canopy_spec'];structure=generate(load_growth_preset(ROOT/spec['preset']),spec['seed'])
+    spec=resolved['canopy_spec'];reserve=600 if resolved['blueprint_definition']['components']['base']=='oak-growth-central@0.2.0' else 0
+    structure=generate(load_growth_preset(ROOT/spec['preset']),spec['seed'],reserve=reserve)
     result=build(structure,spec,templates,prepared=prepared)
     if result['ledger']['tree_projected_triangles']>resolved['limits']['triangles']:
         raise ValueError('Presupuesto central excedido antes de Blender')

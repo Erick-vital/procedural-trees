@@ -12,7 +12,7 @@ from .oak_foliage_top import opaque_points
 from .oak_crossed import PLANES
 
 
-def gap_plan(regions, height, core):
+def gap_plan(regions, height, core, *, inward=False):
     """Interfaces cercanas con centro exterior; conservar grandes separaciones."""
     pairs=[]
     for i,a in enumerate(regions):
@@ -27,7 +27,7 @@ def gap_plan(regions, height, core):
             # Objetivo sobre un arco periférico, no sobre una cuerda que cruza
             # el núcleo: permite expansión en los flancos de brazos separados.
             direction=unit(add(va,vb))
-            radius=max(core+height*.12, .90*(math.hypot(*pa[:2])+math.hypot(*pb[:2]))/2)
+            radius=max(core+height*.12, (.80 if inward else .90)*(math.hypot(*pa[:2])+math.hypot(*pb[:2]))/2)
             midpoint=[direction[0]*radius,direction[1]*radius,midpoint[2]]
             # Evitar pares con otra región interpuesta en XY.
             delta=sub(pb,pa);den=dot(delta,delta)
@@ -68,10 +68,11 @@ def build(structure,spec,templates,*,prepared=None):
     p=validate_canopy(spec)
     result=copy.deepcopy(build_v9(structure,{**p,'version':'oak-foliage-canopy-0.9.0'},templates,prepared=prepared))
     h=structure['preset']['height_m'];core=h*p['core_radius_over_height']
-    gaps=gap_plan(result['regions'],h,core)
+    gaps=gap_plan(result['regions'],h,core,inward=bool(structure.get('central_reserve')))
     # Presupuesto autorizado relativo a OF9; no se aplica la reserva histórica
     # 1584 como nuevo límite. El techo real6999 prevalece en todas las semillas.
-    cap=min(350,max(0,(6999-result['ledger']['tree_projected_triangles'])//2))
+    limit=6999-structure.get('central_reserve',0)
+    cap=min(350,max(0,(limit-result['ledger']['tree_projected_triangles'])//2))
     original_count=len(result['foliage']);proposals=[];attempts=0
     base_points=[pt for g in result['groups'] for pt in opaque_points(g,prepared)]
     cell=h*.035

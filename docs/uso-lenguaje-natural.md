@@ -25,7 +25,7 @@ reproducir resultados; no es un intérprete de lenguaje natural por sí sola.
    pintura y representación. No limitarse a copiar diez veces el mismo ejemplar.
    No tocar controles ajenos a una petición más restringida. Si un control no
    representa fielmente la intención, explicarlo y registrar la aproximación.
-4. Ejecutar `plan-blueprints`: validar todos los ejemplares antes de Blender.
+4. Ejecutar `plan-blueprints` para validar todos los ejemplares antes de Blender. Para Geometry Nodes ejecutar además la auditoría indicada abajo.
    Inspeccionar los parámetros resueltos. Preparar el resultado concreto sin
    pedir otra confirmación para generar dentro del alcance autorizado.
 5. Ejecutar `generate-blueprint-plan` en otra carpeta nueva. Cada árbol debe
@@ -73,8 +73,8 @@ La matriz incluida sirve también como ejemplo reproducible sin volver a pedir
 respuestas a Codex:
 
 ```sh
-PYTHONPATH=src python3 -m treegen plan-blueprints blueprints/roble_copa_ancha/2.2.0.json --request configs/language/f4-responses-v1.json --output artifacts/f4/mi-plan
-PYTHONPATH=src python3 -m treegen generate-blueprint-plan artifacts/f4/mi-plan --output artifacts/f4/mis-arboles
+PYTHONPATH=src python3 -m treegen plan-blueprints blueprints/roble_copa_ancha/2.2.0.json --request configs/language/f4-responses-v1.json --output artifacts/produccion/f4/mi-plan
+PYTHONPATH=src python3 -m treegen generate-blueprint-plan artifacts/produccion/f4/mi-plan --output artifacts/produccion/f4/mis-arboles
 ```
 
 Preparar congela `request.json`, `blueprint.json`, `resolved.json` y hashes en
@@ -90,12 +90,44 @@ no llama modelos. Para registrar una reproducción nueva, copiar el plan con
 `origin: "saved-response"`; receta, semillas y parámetros resueltos no cambian.
 Los hashes detectan alteraciones accidentales, no son firmas de autenticidad.
 
+## Diagnóstico y reanudación
+
+El plan fija hashes de módulos Python, adaptadores Blender, esquemas y preset
+externo de crecimiento cuando corresponde. Un cambio en estas fuentes, incluso
+en un módulo no usado, exige preparar otra carpeta. Los planes históricos sin
+este inventario son consultables. Para ejecutarlos otra vez, preparar un plan
+nuevo con sus `blueprint.json` y `request.json`. Los recursos pintados se
+validan contra la receta. Conservar las versiones del entorno indicadas en README.
+
+- Los robles con contratos 1.7–1.9 preparan toda la geometría antes de Blender y
+  cotejan su hash al generar. Pino pintado, sauce y abedul calculan triángulos
+  desde las mallas Python. Revisar `diagnostics.json` para ver todos los rechazos.
+- RF3 histórico requiere tres materiales y queda fuera de F4. El pino geométrico
+  se comprueba por su topología fija.
+- Los robles 1.3 y 1.4 de contrato (incluido el parametrizable 2.2.0) necesitan
+  Blender para conocer el conteo tras simplificar madera. El plan informa
+  `contract-only`. Usar la auditoría explícita siguiente para evaluar todos los
+  casos una vez, sin detener el diagnóstico al primer fallo.
+
+```sh
+python3 scripts/diagnose_plan.py artifacts/produccion/plan --output artifacts/produccion/auditoria
+PYTHONPATH=src python3 -m treegen generate-blueprint-plan artifacts/produccion/plan --resume-from artifacts/produccion/auditoria --output artifacts/produccion/entrega
+```
+
+Usar el segundo comando tras una auditoría satisfactoria. También se puede
+reanudar desde un lote interrumpido del mismo plan. El destino debe ser nuevo.
+Cada éxito previo se valida, copia y vuelve a validar. Los casos pendientes o
+fallidos se ejecutan solo al pedir la reanudación explícita. Conservar el lote
+anterior. Ante incompatibilidades geométricas revisar el plan, sin cambiar una
+semilla silenciosamente. La generación ordinaria sigue deteniéndose al primer
+error de exportación.
+
 ## Evaluación F4
 
 ```sh
 PYTHONPATH=src python3 -m unittest discover -s tests -p test_language.py -v
-python3 scripts/verify_language.py --output artifacts/f4/otra-evaluacion --stage generate
-python3 scripts/verify_language.py --output artifacts/f4/otra-evaluacion --stage review
+python3 scripts/verify_language.py --output artifacts/produccion/f4/otra-evaluacion --stage generate
+python3 scripts/verify_language.py --output artifacts/produccion/f4/otra-evaluacion --stage review
 ```
 
 La segunda etapa requiere escritorio real/Godot. Seis solicitudes, doce árboles,

@@ -1,0 +1,8 @@
+test_atlas_regions_separate_and_grounded_in_paint (test_grass_sample.GrassTests.test_atlas_regions_separate_and_grounded_in_paint) ... ok
+test_geometry_budget_roots_uv_and_determinism (test_grass_sample.GrassTests.test_geometry_budget_roots_uv_and_determinism) ... ok
+test_rejects_invalid_or_unbounded_work (test_grass_sample.GrassTests.test_rejects_invalid_or_unbounded_work) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.077s
+
+OK

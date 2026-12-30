@@ -61,3 +61,10 @@ Desarrollar un generador procedural de robles low-poly como primer experimento d
 - `ESTADO.md`: punto de entrada breve para retomar el trabajo.
 - `docs/evidence/`: informes y comparaciones seleccionadas cuando existan resultados.
 - Mantener rutas y comandos documentados alineados con los archivos realmente disponibles.
+
+## Resultados pesados en esta estación
+
+- Usar `artifacts/produccion/<nombre-nuevo>` para modelos, capturas y lotes
+  pesados en el Toshiba. Comprobar el montaje según [almacenamiento](docs/almacenamiento.md).
+  Conservar los enlaces locales de las entregas anteriores. No subir modelos ni
+  cachés regenerables a Git.

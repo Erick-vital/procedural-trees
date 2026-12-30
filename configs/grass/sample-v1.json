@@ -1,0 +1,10 @@
+{
+  "version": "grass-sample-0.1.0",
+  "seeds": [7100, 7101, 7102, 7103],
+  "height_m": 0.42,
+  "texture": "assets/pasto-pintado/v0.1.0/foliage.png",
+  "patch_seed": 8123,
+  "patch_count": 96,
+  "patch_radius_m": 3.3,
+  "tree": "artifacts/roble-central/familia-01/trees/maduro-3100/tree.glb"
+}

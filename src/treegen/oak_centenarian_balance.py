@@ -74,8 +74,17 @@ def build(structure,spec,templates,*,prepared=None):
             yaw=math.atan2(tangent[1],tangent[0])+(rnd(identity,'yaw')-.5)*math.pi
             anchor=surface_point(b,t,unit((math.cos(yaw+.9),math.sin(yaw+.9),.7)))
             chosen=None
-            for trial in range(12 if central else 1):
-                trials+=1;basis=balanced_basis(yaw+trial*math.pi/6,(rnd(identity,'tilt')-.5)*.28)
+            robust=bool(structure.get('central_reserve'))
+            for trial in range(12 if central or robust else 1):
+                if robust and trial in (3,6,9):
+                    # Buscar otro punto de la misma rama sin duplicar anclajes.
+                    available=[v for v in candidates if v not in used]
+                    if not available:break
+                    used.remove(t)
+                    t=max(available,key=lambda v:sample(b['points'],v)[0][2]/h-.1*abs(v-target))
+                    used.add(t)
+                    anchor=surface_point(b,t,unit((math.cos(yaw+.9),math.sin(yaw+.9),.7)))
+                trials+=1;basis=balanced_basis(yaw+trial*math.pi/6,(rnd(identity,'tilt')-.5)*(.55 if robust else .28))
                 center=[anchor[k]-sum(g['root_normalized'][a]*size[a]*basis[a][k] for a in range(3)) for k in range(3)]
                 group={'id':identity,'parent_branch_id':b['id'],'parent_t':t,'center_m':center,'axes':basis,
                     'size_m':size,'root_normalized':g['root_normalized'],'anchor_m':anchor,'template_index':index,
