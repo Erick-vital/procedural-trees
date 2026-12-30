@@ -1,0 +1,1067 @@
+{
+  "version": "pine-distribution-0.1.2",
+  "primary": "pine:p:0:0",
+  "resources": {
+    "bark": {
+      "path": "assets/pino-pintado/v0.1.0/bark.png",
+      "sha256": "1d68dad6d88d69a80c615f8ffb409e13f87cadc57cd3c2ec1e6c87ef9310799a"
+    },
+    "foliage": {
+      "path": "assets/pino-pintado/v0.1.0/foliage.png",
+      "sha256": "6b47402fa103be09286f7d7866998e56ffef344c9d69caa018f46fa2c643ae33"
+    }
+  },
+  "cases": {
+    "5100": {
+      "seeds": {
+        "base": 5100,
+        "canopy": 97,
+        "paint": 2718
+      },
+      "source": "6260307af88c5fd49e4ba86ffaf561bec864de5678874cbf97cb96b89bd9b81a",
+      "sample": "e085223e237bf3777c108ff269f0a7042a7293e6447d03da1ca2b01cc6254357",
+      "projection": {
+        "primaries": 48,
+        "wood_max": 2300,
+        "foliage": 4050,
+        "total_max": 6350,
+        "materials": 2
+      },
+      "blender": {
+        "version": "5.2.1 LTS",
+        "build": "9e2066aef7ef"
+      },
+      "variants": {
+        "actual": {
+          "contacts": null,
+          "triangles": {
+            "Painted_Bark": 40,
+            "Painted_Foliage": 54
+          },
+          "glb": "ec913e67417924e9c4ab09fc714b58467e7da3fe030b0538f61b5d1d7baf224f",
+          "repeat_identical": true,
+          "silhouette": {
+            "frente": {
+              "pixels": 72398,
+              "gaps": 22463,
+              "height": 275
+            },
+            "oblicua": {
+              "pixels": 100554,
+              "gaps": 40807,
+              "height": 549
+            },
+            "punta": {
+              "pixels": 44061,
+              "gaps": 10114,
+              "height": 259
+            },
+            "arriba": {
+              "pixels": 97872,
+              "gaps": 57073,
+              "height": 708
+            },
+            "abajo": {
+              "pixels": 84817,
+              "gaps": 18867,
+              "height": 474
+            },
+            "dorso": {
+              "pixels": 74310,
+              "gaps": 19124,
+              "height": 305
+            }
+          }
+        },
+        "abanico": {
+          "contacts": {
+            "stems": 28,
+            "max_axis_error_m": 1.1637561048729129e-07,
+            "min_alpha": 247
+          },
+          "triangles": {
+            "Painted_Bark": 40,
+            "Painted_Foliage": 84
+          },
+          "glb": "6ca1718966d9b677d7d7113ba330e810b25b9a8853b957fdd85eda34ff4248d3",
+          "repeat_identical": true,
+          "silhouette": {
+            "frente": {
+              "pixels": 66467,
+              "gaps": 10579,
+              "height": 329
+            },
+            "oblicua": {
+              "pixels": 154476,
+              "gaps": 72856,
+              "height": 626
+            },
+            "punta": {
+              "pixels": 71338,
+              "gaps": 10883,
+              "height": 274
+            },
+            "arriba": {
+              "pixels": 162052,
+              "gaps": 104574,
+              "height": 688
+            },
+            "abajo": {
+              "pixels": 124627,
+              "gaps": 57633,
+              "height": 501
+            },
+            "dorso": {
+              "pixels": 64795,
+              "gaps": 10782,
+              "height": 339
+            }
+          }
+        },
+        "cascada": {
+          "contacts": {
+            "stems": 24,
+            "max_axis_error_m": 1.1812280442628283e-07,
+            "min_alpha": 247
+          },
+          "triangles": {
+            "Painted_Bark": 40,
+            "Painted_Foliage": 84
+          },
+          "glb": "a6a1b71036d717c9525a5d1879bc125f8aa8f0beb9e526dcca380632745616dc",
+          "repeat_identical": true,
+          "silhouette": {
+            "frente": {
+              "pixels": 100538,
+              "gaps": 32686,
+              "height": 437
+            },
+            "oblicua": {
+              "pixels": 146377,
+              "gaps": 84023,
+              "height": 709
+            },
+            "punta": {
+              "pixels": 96576,
+              "gaps": 26409,
+              "height": 409
+            },
+            "arriba": {
+              "pixels": 143607,
+              "gaps": 80876,
+              "height": 644
+            },
+            "abajo": {
+              "pixels": 124928,
+              "gaps": 64368,
+              "height": 543
+            },
+            "dorso": {
+              "pixels": 104072,
+              "gaps": 32246,
+              "height": 419
+            }
+          }
+        },
+        "estratificada": {
+          "contacts": {
+            "stems": 24,
+            "max_axis_error_m": 1.0723561558742638e-07,
+            "min_alpha": 247
+          },
+          "triangles": {
+            "Painted_Bark": 40,
+            "Painted_Foliage": 84
+          },
+          "glb": "ebe119599f7f914aa2b65b74706af36c627156ba766e3d216983e14d066d9bfa",
+          "repeat_identical": true,
+          "silhouette": {
+            "frente": {
+              "pixels": 109878,
+              "gaps": 28840,
+              "height": 389
+            },
+            "oblicua": {
+              "pixels": 204909,
+              "gaps": 91732,
+              "height": 677
+            },
+            "punta": {
+              "pixels": 113224,
+              "gaps": 27587,
+              "height": 358
+            },
+            "arriba": {
+              "pixels": 187720,
+              "gaps": 96368,
+              "height": 655
+            },
+            "abajo": {
+              "pixels": 147787,
+              "gaps": 63280,
+              "height": 576
+            },
+            "dorso": {
+              "pixels": 105594,
+              "gaps": 19998,
+              "height": 359
+            }
+          }
+        }
+      },
+      "captures": {
+        "abanico--abajo.png": "beab2d58a72d5db27d6dfdcf49944e41c99e448fac513532ca8e4fd2c081d679",
+        "abanico--arriba.png": "533c06a31c9c8e153f69beaaf68f94ddb03581dde8ea8fe18a56fe3c3d5ef5ae",
+        "abanico--dorso.png": "39b0b17e45a4a304b308c4a5ce7f3bcd9551651436f90ad2f92d86091b13ca77",
+        "abanico--frente.png": "a6fa7e722a53cde138919d6ed5e4ce2943281f1f0bec62928326aa74cc4fe46b",
+        "abanico--lejos.png": "d78b72630cb8b30af3efb3913302eea3637406fa8e3ef365e183db0645b2f29f",
+        "abanico--media.png": "668f02c09b60fe973ca00c596113692f8d53e6ddf811298f6c421f3fc6cee2a6",
+        "abanico--oblicua.png": "30df3a50ebaf72adb79b2036f5d6858adf9cec0d0ce9b2052120b7cb164326d8",
+        "abanico--oscuro.png": "fb15dc6ae6e2561a99d34fb8ab3edd571cfe81cdf180da7c0b547f5293202fe1",
+        "abanico--punta.png": "cb3868c5e52e1500174c9a2ab38e37b27b690ede92a39c58e0db93795b4f088a",
+        "abanico--sombra.png": "06492d003e8d0fe4361ebd1c41128f152e6225fd212731882c94620616ea2f6b",
+        "actual--abajo.png": "4bf1416d8129c6401e87493c2978ec21360c59c14ea8cab0e8873c31cf5b72b1",
+        "actual--arriba.png": "40409298397fa41d41b3c3742462577151e7328a2ab5adfcfc99099bb56d1e1c",
+        "actual--dorso.png": "f13ea3bc5fd68d5b0cf94bc11e573a895b6dc2318254c65d82c578cc8c2dbf43",
+        "actual--frente.png": "053e3cae8dcbc87c8e56a6c545ce4aa444609fe6dc9e9b3f20d64feff92d57c6",
+        "actual--lejos.png": "fd92ba21f3b6360b9b1fea5acdbb31256bc655938b18befab0e680e81d214b33",
+        "actual--media.png": "a8dd7505aff607de491be9a1e035db096538b0b632c70a201acaf55ee6012c67",
+        "actual--oblicua.png": "eeca83d01f5a6028af1e92e74dd8cbdb97087c9d22674050a0559121b9ed247e",
+        "actual--oscuro.png": "b5b1289fa41ce634b8d500e790a710d4b12ad933772a40e534bba17c34529761",
+        "actual--punta.png": "af4891e11ad69a67f142bee6863ae9cd8f8cefc7701fc77e5b85d81dd3ffbe7c",
+        "actual--sombra.png": "0575d521eb65ffdf222822500a37b54e64a09589c9dae9e1d6e4a7fea9d8fa94",
+        "cascada--abajo.png": "671c3dddfc10f31079cb23fefb72f1cfa466766aa651d176812ead5db3de0a91",
+        "cascada--arriba.png": "6e454bfa84eef4fc435458dc2c94106bd652527a4d2f897039b3fd3e0fbc753a",
+        "cascada--dorso.png": "dfd4c6f1f45b4e7ccef03e6d2a8997ffb37a415c2241ddd02e67aa7604132554",
+        "cascada--frente.png": "fc9fab41272d61f870ac2ebaea4642bc5195d3f80607af85acddaf4918243dc9",
+        "cascada--lejos.png": "85e0762b2dee0b3bed5398ae399625a2504d2db37854ba7c7bdd60f5e016f499",
+        "cascada--media.png": "2beafa2a6c5833c5b39053915fef28c2825e17e8f505dd0acaa09ae30c29d53c",
+        "cascada--oblicua.png": "fcbc498e905fa7b02c45dd4c307aee3417a6568b812c2b7bc1551bf0eb91fbb4",
+        "cascada--oscuro.png": "6b1f2277c5c3b022da1b8ac886f41e13cf4ebbe24b8d68e00a2c3f4328f9ce81",
+        "cascada--punta.png": "26c3067b586ba8148c477255bbb89c7e27e7940d7b0de1a700df837e9a481925",
+        "cascada--sombra.png": "d39ed4b02bcd8fba94d8ae0dbc9914004c4810eee90e2b272d284bf6d2f740ee",
+        "estratificada--abajo.png": "80243184b171673cee3aa021b8acd07b9d65c32445d21b07fa303cd5bfba7bee",
+        "estratificada--arriba.png": "3513913621cf595654b247efb16fb713479f847af2c0183c81fb16d9db70fd93",
+        "estratificada--dorso.png": "7f4416623e2d1c03152c8e751019b6490c87ea8c7584f3c905c88265d8a4c774",
+        "estratificada--frente.png": "fc909ec229e1af5c84d8c4ef37974625b7c7d0bba39eecfacec3a269ef52047d",
+        "estratificada--lejos.png": "987e2ab2e790689a5d4d9c978ad42b73f136fd0d2bcb0ecc8daadd239e1e50e0",
+        "estratificada--media.png": "0b455d51d947fb89d28ce3f57592635d734b428bc6e592f5b39619d52488713a",
+        "estratificada--oblicua.png": "d32ebcea39e62b2fbe264435349d2c5e8b86beea81630dfe5383012c1574ac1a",
+        "estratificada--oscuro.png": "0c5dfea71575732074258e38a1d8075118261d77829e91e876748dc200c5cb67",
+        "estratificada--punta.png": "ec28a822ca1e0a49efc8318d5372d9bc6c0a900a0dd7fb7e40b40a4b7127a913",
+        "estratificada--sombra.png": "0ec6acfdb265b7a0fb7d34909f7fc3aedc2e9bafaaa1ed6d9e3bbbb41c2c5ad9"
+      }
+    },
+    "5101": {
+      "seeds": {
+        "base": 5101,
+        "canopy": 98,
+        "paint": 2718
+      },
+      "source": "a221f66dbaf169156ddcc78e5e76cb88940e6e28e886cf30ad87b87932eb6a1c",
+      "sample": "d946666b1a88547ffc388ff247e49061bb07957001be1df7b6951f0e0fc4ec4b",
+      "projection": {
+        "primaries": 48,
+        "wood_max": 2300,
+        "foliage": 4050,
+        "total_max": 6350,
+        "materials": 2
+      },
+      "blender": {
+        "version": "5.2.1 LTS",
+        "build": "9e2066aef7ef"
+      },
+      "variants": {
+        "actual": {
+          "contacts": null,
+          "triangles": {
+            "Painted_Bark": 40,
+            "Painted_Foliage": 54
+          },
+          "glb": "c7f050081a77d4f119d570947621f80fbf13ac8357a625bc557fe6223d337991",
+          "repeat_identical": true,
+          "silhouette": {
+            "frente": {
+              "pixels": 74902,
+              "gaps": 20406,
+              "height": 269
+            },
+            "oblicua": {
+              "pixels": 115151,
+              "gaps": 57812,
+              "height": 477
+            },
+            "punta": {
+              "pixels": 52443,
+              "gaps": 12277,
+              "height": 238
+            },
+            "arriba": {
+              "pixels": 111479,
+              "gaps": 68695,
+              "height": 611
+            },
+            "abajo": {
+              "pixels": 99006,
+              "gaps": 37090,
+              "height": 469
+            },
+            "dorso": {
+              "pixels": 67601,
+              "gaps": 19156,
+              "height": 248
+            }
+          }
+        },
+        "abanico": {
+          "contacts": {
+            "stems": 28,
+            "max_axis_error_m": 9.939519315717904e-08,
+            "min_alpha": 247
+          },
+          "triangles": {
+            "Painted_Bark": 40,
+            "Painted_Foliage": 84
+          },
+          "glb": "1af37d972beb27a130f998d817b165e81a2dcaf287e4d4e8ca6ea84304077ce1",
+          "repeat_identical": true,
+          "silhouette": {
+            "frente": {
+              "pixels": 67923,
+              "gaps": 13843,
+              "height": 315
+            },
+            "oblicua": {
+              "pixels": 150671,
+              "gaps": 66668,
+              "height": 634
+            },
+            "punta": {
+              "pixels": 59546,
+              "gaps": 9516,
+              "height": 217
+            },
+            "arriba": {
+              "pixels": 158337,
+              "gaps": 90499,
+              "height": 598
+            },
+            "abajo": {
+              "pixels": 132068,
+              "gaps": 54812,
+              "height": 462
+            },
+            "dorso": {
+              "pixels": 71669,
+              "gaps": 13854,
+              "height": 295
+            }
+          }
+        },
+        "cascada": {
+          "contacts": {
+            "stems": 24,
+            "max_axis_error_m": 1.0620283341498729e-07,
+            "min_alpha": 247
+          },
+          "triangles": {
+            "Painted_Bark": 40,
+            "Painted_Foliage": 84
+          },
+          "glb": "720f8e7c6727420d090726035acbdd6d10491ab42d5eef61ee994eb6a720c451",
+          "repeat_identical": true,
+          "silhouette": {
+            "frente": {
+              "pixels": 102064,
+              "gaps": 35393,
+              "height": 424
+            },
+            "oblicua": {
+              "pixels": 151970,
+              "gaps": 89454,
+              "height": 721
+            },
+            "punta": {
+              "pixels": 80409,
+              "gaps": 23647,
+              "height": 346
+            },
+            "arriba": {
+              "pixels": 130729,
+              "gaps": 68052,
+              "height": 488
+            },
+            "abajo": {
+              "pixels": 115331,
+              "gaps": 52701,
+              "height": 492
+            },
+            "dorso": {
+              "pixels": 101973,
+              "gaps": 29570,
+              "height": 353
+            }
+          }
+        },
+        "estratificada": {
+          "contacts": {
+            "stems": 24,
+            "max_axis_error_m": 1.1299310848580558e-07,
+            "min_alpha": 247
+          },
+          "triangles": {
+            "Painted_Bark": 40,
+            "Painted_Foliage": 84
+          },
+          "glb": "12773ec7c132f2a308e6f885d4053bd749e17d096f400c549a8f8326b14841c4",
+          "repeat_identical": true,
+          "silhouette": {
+            "frente": {
+              "pixels": 120507,
+              "gaps": 34775,
+              "height": 428
+            },
+            "oblicua": {
+              "pixels": 209666,
+              "gaps": 86758,
+              "height": 689
+            },
+            "punta": {
+              "pixels": 95676,
+              "gaps": 26532,
+              "height": 381
+            },
+            "arriba": {
+              "pixels": 179073,
+              "gaps": 84307,
+              "height": 597
+            },
+            "abajo": {
+              "pixels": 145774,
+              "gaps": 54006,
+              "height": 536
+            },
+            "dorso": {
+              "pixels": 112668,
+              "gaps": 19727,
+              "height": 353
+            }
+          }
+        }
+      },
+      "captures": {
+        "abanico--abajo.png": "9244b45a384c3f3f2af5ee2aed760c05c523641b1396afcff80a15211424d030",
+        "abanico--arriba.png": "4fb511928af50d99a37a71b0849ae6bf64b3f6429dab6bff95ae51765b82868c",
+        "abanico--dorso.png": "128dcbca3acd1719a64a9879ac5ff1711a36497c969e1b93e5f1df72e0e42830",
+        "abanico--frente.png": "5e59dbfa2863a3a8e60905852a81fcf694c44bb0b702b26c53c9272a086d7e70",
+        "abanico--lejos.png": "73173be2369cefe119832dd0f2d9dfb14017a51409a756b8a9dffb146299ed17",
+        "abanico--media.png": "bee0ae9e929e66f8c7ae669d5da05012eaeca026d459114416acb1c905350494",
+        "abanico--oblicua.png": "08e3f8948b4739de01d71c5cf6ca9c79b94822dbb9ae83fbb8079c2c2acbbe89",
+        "abanico--oscuro.png": "27260af29bbd97c24caafedbfedf6e8ecbd3893d15d0d9ba93ca15203125b87c",
+        "abanico--punta.png": "da85d946d31b281808ecbf19166a5dd937959bba77a910170c9ea2f813504714",
+        "abanico--sombra.png": "b93888f9780fae88fa33edac249c580d62b4628183e8f55df789d7b7247b58cd",
+        "actual--abajo.png": "54f2bf021cf07635aaf512a66a239557f3d31f17538f52462384055191893a44",
+        "actual--arriba.png": "f42f3118bd61c6241e25bde2201508f003dec0502b4f4b697ba299b8e74eef41",
+        "actual--dorso.png": "def9cb02f84b3fdf83bd4ef8cf6b9d52b5d9151f5b22206a4d86e7b4144a1b14",
+        "actual--frente.png": "9e52d2f92ae12d91811a51ff2a9ac4e8927cc7d284b2b8fecef47828dff419ac",
+        "actual--lejos.png": "8c7e1a3b8fa0d47ed99a8e8df262414aa243f6656450328b3f2ff507d639c85d",
+        "actual--media.png": "2e5a56ba8e609e0e0c072cddfc218983be1f4a8445b3474f08d76f12785fc433",
+        "actual--oblicua.png": "04cc9e22e6a269e6dc9bcbaf8e5f31cf19d664fea3e5e98d35a94a6ac670b5e3",
+        "actual--oscuro.png": "7b463498cc6e03d583991dd5fac17b21c9f0a532e64280d1cd9215c4dff79931",
+        "actual--punta.png": "1256c568611205954d55a9d19d84c0945e68fd09f468634be48f324aa5a64da8",
+        "actual--sombra.png": "a2e1ca1cb40cabbcb5dc1746c15af4c587962e86e66bf9f8ad54566bb3ea61e4",
+        "cascada--abajo.png": "7b1e349431b9001aa30c1f64e9aaf2ccc8fc4b06066b5bb8e951e34f0640ecbc",
+        "cascada--arriba.png": "9285005d80f6e1e27dd8918c75df7cfd8d268ce35ceeb4b282209343aceb73c3",
+        "cascada--dorso.png": "c5859f5d96fefbff98e958e002d03e95b29b28f5332f19075d46143ee131d986",
+        "cascada--frente.png": "9f4fcfad68a08ff4af431869ffb6870ade001a7934d8a151e3f162fead24017a",
+        "cascada--lejos.png": "4a282b7ae479bf11dac2e59be741279d28ed101aa860f55716770587ad19a59d",
+        "cascada--media.png": "5207f5fb1dd2e81cb534f08de0eca49861e277aebb906f40631dea7745a114ba",
+        "cascada--oblicua.png": "e888742739fde99baad2a7f33ad5264a1de490a11da9d3fcf9a6838c3a031df8",
+        "cascada--oscuro.png": "ffa44e0b8997f45530a8b00b795334e74fa96a6ae784b03388f11c9357d16e8c",
+        "cascada--punta.png": "fd808ac953112fcc92c694c950e920ca4fefffd9b888eb4d2a618c7811053c0c",
+        "cascada--sombra.png": "116d392db67dd88029824e031eb8dd41a9da1ed53a9a19a02497dcae6c56e853",
+        "estratificada--abajo.png": "401291a4fd24109d2703fb86b3e3c46b659f4f630a08638be4b1cfa4b2e170ec",
+        "estratificada--arriba.png": "04f839e8740b9dd9ffd7b3a0949a267c0dca94231c61eb7f8b3e4668d0aa060b",
+        "estratificada--dorso.png": "5b327995662f3868ee6ce18cdd81abbc94ea1deb731523090c5141f9a886961f",
+        "estratificada--frente.png": "d2d0d32a74015104d2128953565fb651c4d4096e8da3a3d46d1f7e28b70b66b7",
+        "estratificada--lejos.png": "7aa473883e991a64b0fddd20e659a806c538af6e2d0dfae870f6181df20de047",
+        "estratificada--media.png": "bb6f8eb5873241252be4dda699a2cb0bf77c405fa5903f01f698b48d063f61f0",
+        "estratificada--oblicua.png": "8df8f83db71486f3b8ccbf1ebbe4222ef19373c3ea6b8d974561dac979a9231c",
+        "estratificada--oscuro.png": "41ea13831802ed8b36e591c36bfbbbe86a4900cb044b28081b51e084dd124102",
+        "estratificada--punta.png": "a546085654ad5fc0a219e5f39a86cedca76cc99d6408c97a7541d306d0c17691",
+        "estratificada--sombra.png": "8186850fe2b4a593750eab8589a051fac5f353b56d9cc4344ba456e3fccf6b6d"
+      }
+    },
+    "5102": {
+      "seeds": {
+        "base": 5102,
+        "canopy": 99,
+        "paint": 2718
+      },
+      "source": "e9179fc52173ae974b9a8724de4b1325e2e7d217056b4c9c9d082233ff98451e",
+      "sample": "c73ef015f2473870b23cf355e093a14d973480363aab728c60a0480c00a82059",
+      "projection": {
+        "primaries": 48,
+        "wood_max": 2300,
+        "foliage": 4050,
+        "total_max": 6350,
+        "materials": 2
+      },
+      "blender": {
+        "version": "5.2.1 LTS",
+        "build": "9e2066aef7ef"
+      },
+      "variants": {
+        "actual": {
+          "contacts": null,
+          "triangles": {
+            "Painted_Bark": 40,
+            "Painted_Foliage": 54
+          },
+          "glb": "70157b7e2e7dc615275b5ad890f40067d3bd0bec5b24dea24a70b685c8faf855",
+          "repeat_identical": true,
+          "silhouette": {
+            "frente": {
+              "pixels": 71509,
+              "gaps": 16458,
+              "height": 276
+            },
+            "oblicua": {
+              "pixels": 95793,
+              "gaps": 33962,
+              "height": 460
+            },
+            "punta": {
+              "pixels": 76156,
+              "gaps": 16325,
+              "height": 300
+            },
+            "arriba": {
+              "pixels": 118666,
+              "gaps": 64018,
+              "height": 615
+            },
+            "abajo": {
+              "pixels": 124474,
+              "gaps": 55983,
+              "height": 539
+            },
+            "dorso": {
+              "pixels": 77715,
+              "gaps": 24419,
+              "height": 337
+            }
+          }
+        },
+        "abanico": {
+          "contacts": {
+            "stems": 28,
+            "max_axis_error_m": 1.2102371822589066e-07,
+            "min_alpha": 247
+          },
+          "triangles": {
+            "Painted_Bark": 40,
+            "Painted_Foliage": 84
+          },
+          "glb": "87ef9769123ef9c2296eeb98ab6c781b2229e7eeba4059ffc0cf4264ef5da94c",
+          "repeat_identical": true,
+          "silhouette": {
+            "frente": {
+              "pixels": 65295,
+              "gaps": 9751,
+              "height": 270
+            },
+            "oblicua": {
+              "pixels": 102206,
+              "gaps": 44193,
+              "height": 482
+            },
+            "punta": {
+              "pixels": 61384,
+              "gaps": 9316,
+              "height": 227
+            },
+            "arriba": {
+              "pixels": 137667,
+              "gaps": 80038,
+              "height": 542
+            },
+            "abajo": {
+              "pixels": 123943,
+              "gaps": 52814,
+              "height": 449
+            },
+            "dorso": {
+              "pixels": 63065,
+              "gaps": 10662,
+              "height": 257
+            }
+          }
+        },
+        "cascada": {
+          "contacts": {
+            "stems": 24,
+            "max_axis_error_m": 1.1566663552316353e-07,
+            "min_alpha": 247
+          },
+          "triangles": {
+            "Painted_Bark": 40,
+            "Painted_Foliage": 84
+          },
+          "glb": "10c475d6fd1fc17dacd8e61dbe5ca967c544a3e160a61a63e7ba4fa4b5d63817",
+          "repeat_identical": true,
+          "silhouette": {
+            "frente": {
+              "pixels": 90322,
+              "gaps": 29487,
+              "height": 362
+            },
+            "oblicua": {
+              "pixels": 101114,
+              "gaps": 59450,
+              "height": 551
+            },
+            "punta": {
+              "pixels": 88242,
+              "gaps": 25453,
+              "height": 382
+            },
+            "arriba": {
+              "pixels": 124255,
+              "gaps": 63015,
+              "height": 509
+            },
+            "abajo": {
+              "pixels": 117797,
+              "gaps": 55064,
+              "height": 501
+            },
+            "dorso": {
+              "pixels": 91924,
+              "gaps": 24952,
+              "height": 341
+            }
+          }
+        },
+        "estratificada": {
+          "contacts": {
+            "stems": 24,
+            "max_axis_error_m": 1.1166814210572237e-07,
+            "min_alpha": 247
+          },
+          "triangles": {
+            "Painted_Bark": 40,
+            "Painted_Foliage": 84
+          },
+          "glb": "32d52b12435f57e7b5ed6f73174bd646cd3a108c3341b7eab0d70b58ccb55690",
+          "repeat_identical": true,
+          "silhouette": {
+            "frente": {
+              "pixels": 106925,
+              "gaps": 31245,
+              "height": 381
+            },
+            "oblicua": {
+              "pixels": 143677,
+              "gaps": 61239,
+              "height": 521
+            },
+            "punta": {
+              "pixels": 113135,
+              "gaps": 26380,
+              "height": 428
+            },
+            "arriba": {
+              "pixels": 163494,
+              "gaps": 78187,
+              "height": 600
+            },
+            "abajo": {
+              "pixels": 138429,
+              "gaps": 55993,
+              "height": 541
+            },
+            "dorso": {
+              "pixels": 96301,
+              "gaps": 18144,
+              "height": 299
+            }
+          }
+        }
+      },
+      "captures": {
+        "abanico--abajo.png": "a8ff20bad76da15092311dd0d13ec1f9085228262d05dc6baa18efeb55c3fa43",
+        "abanico--arriba.png": "4519b69ad1c3782d6e32483ca5ab800ad5d7412a7fca9fe5ebed638d81210046",
+        "abanico--dorso.png": "222ff9f1b72c4afe562d1cdfe97a021f8e86b631b284dacee2d4d0842e0aded0",
+        "abanico--frente.png": "8ddc8e6af545c9f36c275773b82e26e7b2990eaff25cfbab5c9c46ac06b77c60",
+        "abanico--lejos.png": "5dd01234b8f45fcdc2adb88531276436813b8e35ad73dc8b5ed7b304387df4f8",
+        "abanico--media.png": "448fde801cb87fde39a7fa32c6afa5e4e888e643f923ed6b0ebd0d5653dad9b2",
+        "abanico--oblicua.png": "b160508676fde033bda23f0631b3cc96fde4be76f5cbfc290dfd38929b666594",
+        "abanico--oscuro.png": "64f6d6ad0f338ce2547171cf57e52993830bbf90087743479098b0699f757a86",
+        "abanico--punta.png": "a5f45adce155c6560721318d3be3d660024114eb40142e5fd3abfa294ebf273e",
+        "abanico--sombra.png": "8948305f6396c4e4f69d22243f526be749d7aee844bbf87b7fa6d44467eb59b8",
+        "actual--abajo.png": "2c6debe90d8b81ee17616464841f9223203fcf7fbc46b13e661505045df34239",
+        "actual--arriba.png": "d1094bd9600a758e27ccf83dcaf67e18789b58aeda70d4a7debfab5b2397f049",
+        "actual--dorso.png": "667e1d557e652942b5015998190a225e34d989f7d06e2da32358c670b18af002",
+        "actual--frente.png": "51bf8f8e242d3121861f601e8600ce2e656d02b4442d5a625d8d9988c5bcf30f",
+        "actual--lejos.png": "7266d1b47401e2a382675d175b175c44dcc1178769802614b4bab2ae98007e75",
+        "actual--media.png": "49a1dc8ee8083e0734de8eb43557ff603c3274ef1e83b8e2fb7e72fd7cbd2161",
+        "actual--oblicua.png": "422af8c19e5d34d08c2c7879cdeed1e1df651e1a20e9c79b3c77cdf8f99963de",
+        "actual--oscuro.png": "9ad95178c4dbcdcdf8167660caab2c2d12f87bd1bed52651e2a3a49a92b940cd",
+        "actual--punta.png": "42402a21a144efbe779719ebc32b2ab6bb0ce27217113ae38413ed75db78e28c",
+        "actual--sombra.png": "f5430c004991b9c39da564fb06b12a588e03d00d979f94c4564f18897b544469",
+        "cascada--abajo.png": "134806748cb77be20b4a39d75fd716d85e4da38cb08ee6a06106af26b14e7a63",
+        "cascada--arriba.png": "78d43719f143f44114df4b5e99c7138f22bf4efbecd4a05d649fd337f0c7f9fa",
+        "cascada--dorso.png": "f66b9f4b627efe93ca077cab551ebf1f613e4e283407a8faa8c9c7287705470e",
+        "cascada--frente.png": "61ef600a506068d9249d0ee048593d19a2d279dbdb70eb325ab6cd9438748a63",
+        "cascada--lejos.png": "5d8db25e508575f2bff4fece23aa99b12d8f5af6363728cdbb855ce7b7bfb617",
+        "cascada--media.png": "b80fe9b460533c79b646c2ff6b6df26af3d8bb97d8d4ef9a028fd2b5c2c6d650",
+        "cascada--oblicua.png": "ba1f4d7d5d89e1b92636113202c7553fa171efc3de11448033937f5b270af809",
+        "cascada--oscuro.png": "13a9099dbc32e9608f8a8be0cb9e185a54c92665509a39a0ffacf5cbcce7aaca",
+        "cascada--punta.png": "a5d95b81bee5bdc0f1eb479e92f6f22dc621fc66c1d2412bf7aeadcfe711b4d4",
+        "cascada--sombra.png": "0574169a423ade70bfb5688542fe50fabeeadf31ffb4517c9e127def1cda05f8",
+        "estratificada--abajo.png": "24d988d68938143b946aa22263922296255cfa04888388756b038d361ebaab00",
+        "estratificada--arriba.png": "b9d34920c09b1a63d76b19c9356f2266852751e7d5b7f8eea35753eff31ec6de",
+        "estratificada--dorso.png": "66a003a73ea948d064c33b9566da18101ef85bcc703d0aff75ed9885f20623b1",
+        "estratificada--frente.png": "73cea6d8cd00660aebb873602176a4152f82f8aea073593753d7ca4c128739ac",
+        "estratificada--lejos.png": "104fd5c834c24551cebf972d08411cf4672bd44473d7c2ddc1461b2aa820a73f",
+        "estratificada--media.png": "9cd193f53ac2319dc9b95948bf05210a330ca534c0a5cd8d2e45fa2f71571cf6",
+        "estratificada--oblicua.png": "753f9b5bc2c2364962496d4d70a5e9bf289f6112f8b23a3078b81dcf5efb939e",
+        "estratificada--oscuro.png": "39bb17a3fb8f0d3de2df51ed2df59c4603e1a5de99eda88613d4b540542080bc",
+        "estratificada--punta.png": "69d8f371bc750b16f727eb72f040f7bff9c8500f8414aa8e09dfbb8f2b499bb2",
+        "estratificada--sombra.png": "72d2774bbb9e8f154ec4a55ee489a904379d352c7f6b481975f8325dc17c74a4"
+      }
+    },
+    "5103": {
+      "seeds": {
+        "base": 5103,
+        "canopy": 100,
+        "paint": 2718
+      },
+      "source": "e2eef07777f0d847064fd350f0601a21b6c0581d842959970a01694cd88acdc6",
+      "sample": "c33967491c1669cf65d82fb8f8ff52040fa0211a5971654f90b23ccfa13063aa",
+      "projection": {
+        "primaries": 48,
+        "wood_max": 2300,
+        "foliage": 4050,
+        "total_max": 6350,
+        "materials": 2
+      },
+      "blender": {
+        "version": "5.2.1 LTS",
+        "build": "9e2066aef7ef"
+      },
+      "variants": {
+        "actual": {
+          "contacts": null,
+          "triangles": {
+            "Painted_Bark": 40,
+            "Painted_Foliage": 54
+          },
+          "glb": "82338add239d21e1835928367dbe3fc67a9004ac2ef90e8e15ea53617c46c7d0",
+          "repeat_identical": true,
+          "silhouette": {
+            "frente": {
+              "pixels": 64748,
+              "gaps": 19205,
+              "height": 288
+            },
+            "oblicua": {
+              "pixels": 99872,
+              "gaps": 50697,
+              "height": 557
+            },
+            "punta": {
+              "pixels": 62785,
+              "gaps": 15882,
+              "height": 255
+            },
+            "arriba": {
+              "pixels": 88614,
+              "gaps": 46176,
+              "height": 499
+            },
+            "abajo": {
+              "pixels": 73850,
+              "gaps": 21802,
+              "height": 353
+            },
+            "dorso": {
+              "pixels": 61111,
+              "gaps": 15089,
+              "height": 244
+            }
+          }
+        },
+        "abanico": {
+          "contacts": {
+            "stems": 28,
+            "max_axis_error_m": 1.1192992077071177e-07,
+            "min_alpha": 247
+          },
+          "triangles": {
+            "Painted_Bark": 40,
+            "Painted_Foliage": 84
+          },
+          "glb": "78ed67ad1d80dcc6575a587057480e6b5dbfd1e24a7468f324967bd0b8b17296",
+          "repeat_identical": true,
+          "silhouette": {
+            "frente": {
+              "pixels": 61662,
+              "gaps": 12521,
+              "height": 316
+            },
+            "oblicua": {
+              "pixels": 133609,
+              "gaps": 61397,
+              "height": 578
+            },
+            "punta": {
+              "pixels": 85625,
+              "gaps": 14964,
+              "height": 277
+            },
+            "arriba": {
+              "pixels": 132583,
+              "gaps": 76473,
+              "height": 522
+            },
+            "abajo": {
+              "pixels": 109368,
+              "gaps": 45476,
+              "height": 442
+            },
+            "dorso": {
+              "pixels": 64266,
+              "gaps": 11459,
+              "height": 275
+            }
+          }
+        },
+        "cascada": {
+          "contacts": {
+            "stems": 24,
+            "max_axis_error_m": 1.21393749291958e-07,
+            "min_alpha": 247
+          },
+          "triangles": {
+            "Painted_Bark": 40,
+            "Painted_Foliage": 84
+          },
+          "glb": "99b0ec0c7cb8387d4ba13d5447d04b5a5cbcfb6359f55ef9cf564a3245a947b6",
+          "repeat_identical": true,
+          "silhouette": {
+            "frente": {
+              "pixels": 95383,
+              "gaps": 34915,
+              "height": 419
+            },
+            "oblicua": {
+              "pixels": 131727,
+              "gaps": 85326,
+              "height": 667
+            },
+            "punta": {
+              "pixels": 109337,
+              "gaps": 29586,
+              "height": 434
+            },
+            "arriba": {
+              "pixels": 120245,
+              "gaps": 55551,
+              "height": 458
+            },
+            "abajo": {
+              "pixels": 99392,
+              "gaps": 45630,
+              "height": 430
+            },
+            "dorso": {
+              "pixels": 95231,
+              "gaps": 27268,
+              "height": 360
+            }
+          }
+        },
+        "estratificada": {
+          "contacts": {
+            "stems": 24,
+            "max_axis_error_m": 1.222729306936011e-07,
+            "min_alpha": 247
+          },
+          "triangles": {
+            "Painted_Bark": 40,
+            "Painted_Foliage": 84
+          },
+          "glb": "1e3e64fe3ffb03a96e9fd84ea09808098a91a2130ebd1add2379e6edd9242ae5",
+          "repeat_identical": true,
+          "silhouette": {
+            "frente": {
+              "pixels": 110769,
+              "gaps": 30942,
+              "height": 391
+            },
+            "oblicua": {
+              "pixels": 184469,
+              "gaps": 83475,
+              "height": 638
+            },
+            "punta": {
+              "pixels": 127778,
+              "gaps": 32657,
+              "height": 432
+            },
+            "arriba": {
+              "pixels": 158170,
+              "gaps": 67865,
+              "height": 539
+            },
+            "abajo": {
+              "pixels": 117473,
+              "gaps": 44475,
+              "height": 463
+            },
+            "dorso": {
+              "pixels": 101959,
+              "gaps": 18501,
+              "height": 328
+            }
+          }
+        }
+      },
+      "captures": {
+        "abanico--abajo.png": "36d6979375babdac1417c839347bdc21f28ed39bd393010e569ed120083500b1",
+        "abanico--arriba.png": "9f707b49150090352df85d8fa5a284cb9e2f38e80d67c1e7760b8668b2c1c690",
+        "abanico--dorso.png": "911c56d25bed6114b894b5a7ccf76a2fe819f713a3c264a5160f1d9dafe24680",
+        "abanico--frente.png": "6601af4853ba53ea00e68849d7dae19c701dfb03419ba352c64835a11ca9f76a",
+        "abanico--lejos.png": "a6c4ec57099a113efb13357a0cc23cf65ec8b51d570cdb581b1d73bfc0897fba",
+        "abanico--media.png": "3c2c3f2c41dda50898c75a39312eb0942b43676e4b051519bc6cc34b887fa4ff",
+        "abanico--oblicua.png": "c80424ce37d8acb4448074ac669622244ee58d22e3e303be9f736d42e21c66c9",
+        "abanico--oscuro.png": "5888e3efb172e24009205d4618ea5627dc77757cb63d45c8b1ac95c1e808afe1",
+        "abanico--punta.png": "4bfde5368cc0e0f54bd2d7e6918c17d0d50b5ce602ac838cc03583260dfc242b",
+        "abanico--sombra.png": "ea3e567ad8aa55daa2312a8462c19dc1ab6aff147c7ab745b50de18e048dc33f",
+        "actual--abajo.png": "dcf0ba1b8436dd8cbc124b266d5b46fca4c97e599e993d5d9692f93edfd5f364",
+        "actual--arriba.png": "eb998674522a09d5b736500d25106d68541f9044498974b49b210ba1b0f0c1d1",
+        "actual--dorso.png": "f910c4d9c0e54e2d5d23b7589a8f3020f82198a3e249051e6c79ae3f917bd42f",
+        "actual--frente.png": "8c7397cd1c50806bb47e5dd2d4eec6f9710be10f4f771c3dd4796232e222910f",
+        "actual--lejos.png": "7f985140543c74974b140bc5244afbda6292ef84d47adb515cdf156a48d805b5",
+        "actual--media.png": "b8ae5a6b1e5ab31eb4a7abcdae4fa3990e198f8de0ea0bd91f6b6c135f3544d3",
+        "actual--oblicua.png": "a3f6569734774e83ecbd843d1697bf938d07830d66234b9e7353500c9eccfb11",
+        "actual--oscuro.png": "c307d360edb8dce750c0167fd80f09b5ebd3c6b31abb32fcb078e454fa3b073a",
+        "actual--punta.png": "45aca520874db101b247bbed35b1cd632f2440633093e4863715e0c23a471e3f",
+        "actual--sombra.png": "ba66b4945b5d3eb6553830d82476595d631cca68ca11c2143e2e485b22a4543a",
+        "cascada--abajo.png": "63c450c57f0f165495f3b786a6d1e045747363cbf0ec86a72cca2012369894a5",
+        "cascada--arriba.png": "5640f0c511cef0e24b69ad7ac991fdad5ec4dac911db128629d3e234e9d19b5f",
+        "cascada--dorso.png": "5363e6aef386f0637b7f884b1d17f1d42f40bf9f240069cdf394d66fb6159014",
+        "cascada--frente.png": "15d066a5f0fee4c0eabea76e11aca2a0cbd3adaa1b52b97f41b77a1af8c6f5c6",
+        "cascada--lejos.png": "40cc2167e4ccc8b63cbd636c0224482eff60cde5eef709c75d911bf1b7dc01d9",
+        "cascada--media.png": "8d62d7232a52dba6c09dbb039358250d3f5cad0b5b74cddbe9f15d9ebd0ab5ae",
+        "cascada--oblicua.png": "2cd70ad2c00d24e258a26579cc03b51ccbd739c71fc09639d2ad1cead56ec7a0",
+        "cascada--oscuro.png": "f08b2ffa2fffcc41c73a50fbbc9f29301ddc0e812217457764fba730e87819c3",
+        "cascada--punta.png": "e1e7af62a6e95c2a72659d5f616e2c0c20af647b418af77acdc94fe2281accaf",
+        "cascada--sombra.png": "68ae5413f371ac0a9c236d8b9ba0e88a1c9f34ddc7d789f3225ba23d89226035",
+        "estratificada--abajo.png": "2ab8eba48e486cb4c0b00863369cb147657e6cd27fbdaa4614dc483d4e806c5e",
+        "estratificada--arriba.png": "687f1e727914eb3c71fcfc3c3414ae9a578697ac084ed35eaea95fea0aa18602",
+        "estratificada--dorso.png": "e6fb0b83da4646d0e78a766a92b6116d6d900c07250f7249ca583e9bfc8492ce",
+        "estratificada--frente.png": "dec8c6c4fe255bcf7a89fcefeb1c015b6cd1c2e7e5c31c6e4b57c016632d28e8",
+        "estratificada--lejos.png": "c6c93e56f65153921eeb4931b6c570428d12c9f467aac1b7dccde69f1090a090",
+        "estratificada--media.png": "c94ca8ab32536ebbc4966dc0d7aa50091e836b3263a7fef505a879b50aa0254a",
+        "estratificada--oblicua.png": "e59ed1efe8e95e047587a0b0976d8aad9e8e635b3236530fb00bcfe26f7539b4",
+        "estratificada--oscuro.png": "9bc0564595fb181d3880edcb29484b5bfb561bfa261134bcea156cee9fb6fead",
+        "estratificada--punta.png": "dd9172e4e27b4fb019814370a82f65e1bde2a8b0c4b6570749175801d8e00bb7",
+        "estratificada--sombra.png": "3237e0d5a1fce4ed4d7f62a8813ad43697db54d6a485f2a4959ad9e866cbfd80"
+      }
+    }
+  },
+  "godot": {
+    "godot": {
+      "build": "official",
+      "hash": "ed1daf0bf001b61586d9930840f2f1394092c079",
+      "hex": 263938,
+      "major": 4,
+      "minor": 7,
+      "patch": 2,
+      "status": "stable",
+      "string": "4.7.2-stable (official)",
+      "timestamp": 0
+    },
+    "renderer": "gl_compatibility",
+    "video_adapter": "NVIDIA GeForce RTX 5060",
+    "environment": {
+      "ambient": 0.35,
+      "exposure": 1,
+      "shadow_bias": 0.100000001490116,
+      "shadow_normal_bias": 2.0,
+      "shadows": true,
+      "sun_energy": 0.75,
+      "tonemap": "linear"
+    },
+    "msaa": 2
+  },
+  "artistic_acceptance": "pending-user",
+  "sources": {
+    "godot/verify_oak.gd": "6cc07d2c3fdd2df934f9c3b6b69263ec710eef528a96c9f98eef687050ba49a0",
+    "godot/review_birch_sample.gd": "ae3efd9d9a1355f47e73a409f9bbdb70755c1a7bdce2ad5696906937b3cb95a1",
+    "godot/painted_pine_asset.gd": "3c39d07732f1885c02c351b41261965e4193102b86906b4089cf788f93ae3cad",
+    "godot/birch_distribution_viewer.gd": "722d4847f675de825b982d77a6ce9e7560c8b6509d7f35b03d655391008d294b",
+    "godot/check_birch_distribution.gd": "de0f1ebed37113ff7add588b9611298944c08f748b3ac18444640af61a2fcac7",
+    "configs/verification/pine-painted-cards-v1.json": "b03e57294e2134559c062b82711a384c73f246281e41e142a26cbaf7bc6f5cdd",
+    "scripts/pine_distribution.py": "9e09abf461ba7ac17d40280a0beeba41955342b9761a0041afeeade220aaf9ba",
+    "blueprints/pino_conico/2.3.0.json": "507423c05e3b9461a1f1f07b9b6683d4c24eb435f4c14e7faedac6449bb27943",
+    "src/treegen/pine_distribution.py": "e7fa1d7e337cd1963eae77a3d782ec0008f3b829443651033f1edef5ccafdb60",
+    "src/treegen/pine_distribution_evaluation.py": "8ae15aa3cee74a8a43552a55a89dbe0af2f8ac6c4d473a10ec2d80611dfeea71",
+    "src/treegen/pine_painted.py": "46bf5c8672bef173fc41f2e09e1fc988f3f77b21dfdccc8d20f2188c62580392",
+    "src/treegen/pine_painted_sample.py": "728d85e48acc5c67a486cbcf50123c686add0b24671c17d2f52f1762af996e7b",
+    "src/treegen/pine_painted_cards.py": "6af9db38692b98904cf37e5a6d646ef934d1378ac3251d349965ce0da00cfc0c",
+    "src/treegen/pine_painted_volume.py": "121c34c7e3ae4955eb00fbc58844b97859fc26b7924ec23a4552e9a0557a6576",
+    "src/treegen/pine_painted_wood.py": "47948ec623476c2df6cadab87b43590607bcd025ecc6e92ac1f5d6f512680274",
+    "src/treegen/pine_structure_v2.py": "591ecaf076667a037248de90a75da93b62d317a448f9029267ff574760e99b0f",
+    "src/treegen/oak_crossed_evaluation.py": "13b44e290fdc5a613d6e461b0c70fad3121b9ef66a62c450b2fcdec54a077f05",
+    "src/treegen/oak_foliage_evaluation.py": "d2487d77561b726b0612f512bf44192aae183091c30d1adea2e295563e4380d6",
+    "scripts/birch_distribution.py": "86fadcf5d1769d0d93070010c8ec242c32a56f7a7371d9e519e7683a5ae0cc15",
+    "blender/export_birch_distribution.py": "0414d7fc08d9b21379a9a4d644cb9779e617fc64f3b0388d52c8c42f644ddf7f",
+    "blender/birch_sample.py": "668dbb55609a4d88812e9b52505d6fd0f2c58b637478b9e85ff22d8d381070ad",
+    "blender/pine_painted_sample.py": "6ab7d003cdc2a1b938fad4bead9332ae6d21f133b24c6302781d467771006f97",
+    "blender/foliage_canopy_lab.py": "e52dea82676685f1f17263fd58b49cbcf5b63cda837c2d9060a1dcaa556cb1a5",
+    "src/treegen/birch.py": "89a4fabce283c89b0d48448da82e3dccc9dbde4a5da510db08fad4502fe880e2",
+    "src/treegen/birch_sample.py": "3530e76f940d513cbe9aac71bda954bcf258a843129de876fb6755fb71dc79d6",
+    "src/treegen/birch_distribution.py": "0097b94b4243ae0c92e5a603b666c131927ad474bb181d986889fa53ca300495",
+    "src/treegen/birch_distribution_evaluation.py": "382fbefd0ce2af25d11b19b999f34329a0f4a717b06eb7b56575bece858d9d62",
+    "src/treegen/pine.py": "7053bb176d77c47d649f1a71542d6a7da8a9f78a432bf8c636e0da2ccc32f591",
+    "scripts/birch_distribution_evidence.py": "0b1339fa8dbbdb7713274ccfe90e9f7a4d72630f3c678dfdb8e809e31ee6adf8"
+  },
+  "summary": {
+    "actual": {
+      "pixels": 2009887,
+      "gaps": 763900,
+      "views": 24,
+      "more_open": 0,
+      "gap_pct": 27.54,
+      "area_delta_pct": 0.0
+    },
+    "abanico": {
+      "pixels": 2424642,
+      "gaps": 945563,
+      "views": 24,
+      "more_open": 8,
+      "gap_pct": 28.06,
+      "area_delta_pct": 20.64
+    },
+    "cascada": {
+      "pixels": 2663543,
+      "gaps": 1155122,
+      "views": 24,
+      "more_open": 19,
+      "gap_pct": 30.25,
+      "area_delta_pct": 32.52
+    },
+    "estratificada": {
+      "pixels": 3295055,
+      "gaps": 1183013,
+      "views": 24,
+      "more_open": 10,
+      "gap_pct": 26.42,
+      "area_delta_pct": 63.94
+    }
+  }
+}

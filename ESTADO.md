@@ -1,8 +1,11 @@
 # Estado del proyecto
 Última actualización: 2026-12-30.
 ## Situación actual
-
-Fase activa de [consolidación](plans/consolidacion.md) · Actualización de especies.
+Fase activa de [consolidación](plans/consolidacion.md) · [Pino P2](docs/evidence/pino-pintado/estratificada-01/informe.md) · `./scripts/ver-pino.sh --adulto`.
+5100–5103 · Rama C aprobada. 6750 tris, dos materiales, [viento GPU](artifacts/produccion/pino-p2-02/viento.mp4). 63 pruebas, 165 capturas.
+[Abedul A4 · Raíces A2](docs/evidence/abedul-pintado/base-restaurada/informe.md) · `./scripts/ver-abedul.sh --uniones`.
+6100–6103, 20/20 vistas del pie idénticas a A2 y ramas de A3. 6878 tris, dos materiales, viento. 59 pruebas.
+[Rama C aceptada](docs/evidence/abedul-pintado/distribucion-01/user-acceptance.json). [A2 Racimos](docs/evidence/abedul-pintado/racimos-01/informe.md) · [Vídeo](artifacts/produccion/abedul-a2-04/viento.mp4). Catálogo 1.0.0.
 [Sauce S5, claros entre cortinas](docs/evidence/sauce-pintado/claros-01/informe.md) · `./scripts/ver-sauce.sh --s5`
 · [Vídeo](artifacts/produccion/sauce-s5-01/viento.mp4). 7100–7103/17/2718, dos materiales y viento GPU.
 6994 tris en optimizado y 11 806 en detalle por excepción del usuario. 50 pruebas y 16 GLB repetidos.
@@ -58,8 +61,7 @@ Galería local en `artifacts/produccion/copa-38-01/abc/index.html`.
 Persisten huecos cenitales. Revisión artística pendiente.
 
 Las candidatas 3.6.0 (maduro) y 3.7.0 (centenario) reservan madera para el centro y protegen la copa
-del suelo. Se mantienen las aprobaciones y recetas anteriores. La muestra de
-pasto con separación se activa mediante `--spread`. Ver [resultados y reproducción](docs/evidence/consolidacion/informe.md).
+del suelo. Se mantienen las aprobaciones y recetas anteriores. [Pasto con `--spread` y resultados](docs/evidence/consolidacion/informe.md).
 
 F4 comprueba dependencias y diagnostica antes de Blender con el alcance que
 permite cada contrato. El roble 2.2.0 necesita auditoría explícita en Blender.
@@ -115,9 +117,7 @@ la familia ensayada**, como alternativa explícita a Q3.
   aprobación B3 posterior documentada aparte sin alterar hashes de recetas.
   Columnar y pino geométrico pendientes; pino pintado 2.3.0 aprobado. Contratos 1.1/1.2;
   contratos y recetas históricas 1.0 conservados, componentes no intercambiables.
-- B5 resuelve los alias TreeSpec `presets/{joven,adulto,viejo}.json`: ahora
-  idénticos a Q3 `presets/v0.4.0/`. Sus contenidos Q3b previos se conservaron
-  byte por byte en `presets/v0.4.1/`; `q3b-cases.json` histórico intacto.
+- B5 mantiene los alias TreeSpec iguales a `presets/v0.4.0/` (Q3). Q3b se conserva en `presets/v0.4.1/`.
   [Decisión y hashes](docs/evidence/blueprints/b5/defaults-decision.json).
 - `generate` y API siguen recibiendo TreeSpec; `generate-blueprint`, receta y
   ejemplar. API solo loopback, un servidor por carpeta, sin reintentos.
@@ -150,7 +150,7 @@ la familia ensayada**, como alternativa explícita a Q3.
 - Limpieza autorizada 2026-11-04: ~15,17 GiB recuperados; entregas y referencias conservadas; registros extensos locales en artifacts. [Inventario y alcance](docs/evidence/mantenimiento/limpieza-20261104/informe.md).
 ## Siguiente paso y pendientes
 
-Valorar los claros de S5 frente a S4. Próxima muestra de rama en abedul, seguida del pino.
+Valorar el pino P2 y su viento frente al 2.3.0 estático. A4 recupera el pie de A2. Sauce S5 pendiente.
 Sigue pendiente el arte de D.
 El centenario E deja más huecos que B en 20/20 vistas medidas. Persisten huecos cenitales,
 cambios de dirección en la veta y algunas aristas bajo las ramas.

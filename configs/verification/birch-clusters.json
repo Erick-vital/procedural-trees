@@ -1,0 +1,10 @@
+{
+  "version": "birch-clusters-0.1.0",
+  "source": "abedul_pintado@1.0.0",
+  "distribution": "birch-branch-distribution-0.1.0",
+  "pattern": "racimos",
+  "height_m": 10,
+  "lean_m": 0.52,
+  "arch_m": 0.19,
+  "limits": {"triangles": 6999, "materials": 2}
+}

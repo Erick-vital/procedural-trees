@@ -298,3 +298,99 @@ La excepción de detalle sigue limitada a la variante de 10–12 mil tris.
 En 96 comparaciones la superficie proyectada de madera baja aumentó
 un 3,43 % en conjunto y la de follaje disminuyó un 2,51 %. S5 pendiente
 de valoración artística. S4 se conserva como referencia.
+
+## A1 · Ramillas de abedul · 2026-12-30
+
+El usuario pide comenzar la actualización del abedul. Comparar tres
+distribuciones con una rama de media copa del adulto 1.0.0. Mantener
+la misma primaria y sus cinco secundarias, el atlas, la corteza, los dos
+materiales y las semillas originales de los cuatro casos 6100–6103.
+Estudiar apertura lateral, caída progresiva y agrupación irregular sin
+aumentar el coste de las cruzadas. Proyectar el presupuesto completo antes
+de mallar, con máximo de 6999 triángulos. Verificar anclajes, repetición
+y vistas en Godot con luz y cámara comunes por caso. La aprobación de la
+muestra precede a la integración. El ensayo se limita a distribución
+estática. Se conservan el catálogo y la valoración pendiente de sauce S5.
+
+[Resultados de A1 y reproducción](../docs/evidence/abedul-pintado/distribucion-01/informe.md).
+Se verificaron 16 ramas de 336 triángulos con cámara común por caso.
+Racimos conserva más área aparente que Abanico y deja más huecos que
+la referencia en 19 de 24 vistas. Recomendación pendiente de revisión
+artística. El adulto 1.0.0 permanece como referencia.
+
+## A2 · Abedul adulto con Racimos · 2026-12-30
+
+El usuario [acepta la muestra recomendada](../docs/evidence/abedul-pintado/distribucion-01/user-acceptance.json)
+y pide continuar. Integrar C en una candidata experimental de 10 m, con
+tronco sinuoso, ramificación irregular, brotes interiores, tono según
+exposición y viento en Godot. Mantener atlas, corteza, dos materiales y
+máximo de 6999 triángulos. Comparar 6100–6103 con el adulto 1.0.0 bajo
+las mismas cámaras y luz. Revisar conexiones en reposo y en flexión,
+sombras, transparencia y repetición. Conservar el catálogo y separar
+aceptación artística de la revisión técnica. Sin LOD ni benchmark.
+
+[Resultados y reproducción de A2](../docs/evidence/abedul-pintado/racimos-01/informe.md).
+Cuatro adultos de 6950 triángulos con viento. El fondo central bajó en
+32 de 32 comparaciones frente a 1.0.0. El adulto A2 y su movimiento
+quedan pendientes de valoración. Se mantiene 1.0.0 en catálogo.
+
+## A3 · Uniones del abedul · 2026-12-30
+
+El usuario pide mejorar las uniones de las ramas y, sobre todo, la
+conexión entre raíces y tronco del adulto A2. Prolongar la superficie
+del tronco hasta el suelo y dar volumen a los nacimientos de las
+primarias. Revisar también la transición visual hacia las secundarias.
+Preservar copa, pintura, viento, dos materiales y máximo de 6999 tris.
+Comparar A2 y A3 a cámara y luz comunes en 6100–6103, con primeros planos,
+madera aislada y árboles completos. Mantener las candidatas separadas
+y el catálogo histórico. La petición no aprueba el adulto completo.
+
+[Resultados de A3](../docs/evidence/abedul-pintado/uniones-01/informe.md).
+Cuatro adultos de 6992 triángulos. Base continua hasta el suelo, 18 cuellos
+principales y suavizado de los nacimientos. Las ramas conservan solapes.
+Follaje A2 intacto. El usuario descartó la forma de la base de A3.
+
+## A4 · Recuperación de las raíces del abedul · 2026-12-30
+
+El usuario pide mejorar la base o volver a la anterior. Se recuperan el
+tronco y las cuatro raíces de A2 con su pintura y sombreado, manteniendo
+los cuellos y el suavizado de las ramas de A3. Se conserva A3 como
+ensayo histórico. El catálogo sigue sin cambios.
+
+[Resultados de A4](../docs/evidence/abedul-pintado/base-restaurada/informe.md).
+Las cinco vistas del pie coinciden exactamente con A2 en las cuatro
+semillas. 6878 triángulos y dos materiales. Pendiente de valoración artística.
+
+## P1 · Distribución de acículas del pino · 2026-12-30
+
+El usuario autoriza empezar la revisión del pino. Comparar la primera rama
+baja del adulto pintado 2.3.0 con A · Abanico, B · Cascada y C · Estratificada.
+Mantener la madera, la corteza y el atlas de acículas en las cuatro muestras.
+Revisar desde varios ángulos, con fondo claro y oscuro, sombras y distancia
+en Godot. Usar las cuatro semillas históricas 5100–5103. El visor de ramas
+y las comprobaciones de exportación se comparten con A1 del abedul.
+
+[Comparación de ramas P1](../docs/evidence/pino-pintado/distribucion-01/informe.md).
+Cada alternativa reserva 84 triángulos de follaje por primaria. Con las
+48 primarias, las tres cruzadas apicales y la madera de 2.3.0 se proyectan
+hasta 6350 triángulos y dos materiales. Es una estimación para el adulto.
+
+Tras la elección artística de la rama, revisar la inclinación por altura,
+la separación de los pisos, el ápice y las uniones en una receta aparte.
+Volver a calcular el presupuesto con la madera nueva y verificar el adulto
+en Godot antes de añadir viento en GPU. Se conserva 2.3.0 en el catálogo.
+
+## P2 · Pino estratificado adulto y viento · 2026-12-30
+
+El usuario [eligió la rama C](../docs/evidence/pino-pintado/distribucion-01/user-acceptance.json)
+y autorizó continuar. Integrar sobre las 48 primarias de las cuatro semillas
+del pino pintado, graduar la postura y el alcance por piso, ajustar la
+transición a la guía, reforzar los cuellos y ensanchar discretamente el pie.
+Conservar la pintura y la referencia 2.3.0 en el catálogo. Añadir flexión
+del tronco, ramas, ramillas y acículas en GPU, con controles de viento.
+
+[Resultados de P2](../docs/evidence/pino-pintado/estratificada-01/informe.md).
+La nueva madera lleva el presupuesto a 6750 triángulos, con dos materiales.
+El ensayo inicial perdió cobertura arriba. La receta 0.1.1 reajusta el
+alcance de los pisos. Se comprobaron comparaciones con geometría histórica,
+sombras, anclajes y movimiento en Godot. Pendiente de valoración del adulto.

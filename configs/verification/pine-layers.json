@@ -1,0 +1,12 @@
+{
+  "version": "pine-layers-0.1.1",
+  "source": "pino_conico@2.3.0",
+  "branch": "pine-distribution-0.1.2",
+  "variant": "estratificada",
+  "lower_slope": -0.14,
+  "upper_slope": 0.46,
+  "reach_by_level": [0.95, 0.95, 1.00, 1.04, 1.12, 1.19, 1.28, 1.34],
+  "minimum_spray_span_m": 1.52,
+  "base_scale": 1.17,
+  "limits": {"triangles": 6999, "materials": 2}
+}

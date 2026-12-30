@@ -1,0 +1,569 @@
+{
+  "version": "birch-clusters-0.1.0",
+  "recipe": {
+    "version": "birch-clusters-0.1.0",
+    "source": "abedul_pintado@1.0.0",
+    "distribution": "birch-branch-distribution-0.1.0",
+    "pattern": "racimos",
+    "height_m": 10,
+    "lean_m": 0.52,
+    "arch_m": 0.19,
+    "limits": {
+      "triangles": 6999,
+      "materials": 2
+    }
+  },
+  "resources": {
+    "bark": {
+      "path": "assets/abedul-pintado/v0.1.0/bark.png",
+      "sha256": "f3c10c3608b10e44a683baed82074a82a4fc996936ba2ea3216a36abd76529e0"
+    },
+    "foliage": {
+      "path": "assets/abedul-pintado/v0.1.0/foliage.png",
+      "sha256": "d8073caf5f1b220f702e654392340a7defa8974b168cc8562fb1ae2430c388b7"
+    },
+    "atlas": {
+      "path": "assets/abedul-pintado/v0.1.0/manifest.json",
+      "sha256": "97487c0fb3c0b153db811e6468e97ee864937d6d5d3ed67c5762c83ade6f044f"
+    }
+  },
+  "cases": {
+    "6100": {
+      "actual": {
+        "glb": "e728bacfb6f2a5acad931f9f142d997a815a50682b2a858f03179b47d8f1daf9",
+        "repeat_identical": true,
+        "triangles": {
+          "Painted_Bark": 3884,
+          "Painted_Foliage": 2394
+        },
+        "reference_geometry": "296d4d0cb180871d7258a15f02dba50f48a1c25f4686364615c5ec874a3e32ac",
+        "attributes": "55178f41d75d534571e308a4dc492cf79f167594dde3721284c2277e4b520d47",
+        "central_gaps_px": [
+          7794,
+          8347,
+          8823,
+          13131,
+          7774,
+          8365,
+          8836,
+          13128
+        ]
+      },
+      "racimos": {
+        "glb": "93b47a471358f8922900af1c677042f350eeca331815f153ed6a89d74d854395",
+        "repeat_identical": true,
+        "triangles": {
+          "Painted_Bark": 4340,
+          "Painted_Foliage": 2610
+        },
+        "contact": {
+          "maximum_error_m": 4.4080031347990976e-07,
+          "minimum_alpha": 235,
+          "passed": true
+        },
+        "wind": {
+          "cards": 1305,
+          "fixed_roots": 8,
+          "max_basis_distance_m": 6.617633005795698e-07,
+          "max_pivot_residual_m": 8.328259733374044e-07,
+          "max_wave_residual": 6.042503900710594e-08,
+          "fixed_root_tubes": 4,
+          "rest_identical": true,
+          "motion_mae": {
+            "apagado": 8.735439778645834,
+            "inverso": 10.427833984374999,
+            "tarde": 6.6196028645833325
+          }
+        },
+        "attributes": "832310096c7791e3a3d61924cd2531dd4b8702320df7aa4c38d8d8231769a2e3",
+        "central_gaps_px": [
+          5884,
+          6109,
+          5987,
+          6875,
+          5892,
+          6129,
+          5985,
+          6900
+        ]
+      },
+      "seeds": {
+        "base": 6100,
+        "canopy": 197,
+        "paint": 2718
+      },
+      "source": "9fd243dcaf4abc9fc0833f573389ed1911aaa2a865eb70a3a25a58c76a3618e0",
+      "sample": "7fdb0dc266f21be57830f58bbbcfc900711133a58efda1de483eed3076111abc",
+      "blender": {
+        "version": "5.2.1 LTS",
+        "build": "9e2066aef7ef"
+      },
+      "budget": {
+        "wood": 4340,
+        "groups": 435,
+        "foliage": 2610,
+        "triangles": 6950,
+        "materials": 2
+      }
+    },
+    "6101": {
+      "actual": {
+        "glb": "e55902429408ad41300aa185982ff8344593a196c4f18bea32ed8994f6ed984c",
+        "repeat_identical": true,
+        "triangles": {
+          "Painted_Bark": 3884,
+          "Painted_Foliage": 2394
+        },
+        "reference_geometry": "738f636d033c554ee787c25060bf28ee36bb0cce8f7ecf316b61ca1c2ec80bc4",
+        "attributes": "58a4cc9d326f1ade706fd32b52fdc9438486e7a948bd5ff2e0a53a456aabc07c",
+        "central_gaps_px": [
+          11891,
+          11583,
+          12552,
+          8453,
+          11860,
+          11558,
+          12570,
+          8460
+        ]
+      },
+      "racimos": {
+        "glb": "5c1ab0304f1c5b9abb4e8e81bf902941f83acba61a236628b4b289248fed3feb",
+        "repeat_identical": true,
+        "triangles": {
+          "Painted_Bark": 4340,
+          "Painted_Foliage": 2610
+        },
+        "contact": {
+          "maximum_error_m": 4.70659143297795e-07,
+          "minimum_alpha": 235,
+          "passed": true
+        },
+        "wind": {
+          "cards": 1305,
+          "fixed_roots": 8,
+          "max_basis_distance_m": 5.237824647630033e-07,
+          "max_pivot_residual_m": 8.243326545144565e-07,
+          "max_wave_residual": 6.042503900710594e-08,
+          "fixed_root_tubes": 4,
+          "rest_identical": true,
+          "motion_mae": {
+            "apagado": 8.235794596354166,
+            "inverso": 10.105344401041668,
+            "tarde": 5.714752278645833
+          }
+        },
+        "attributes": "e8cfa9cc56651b9f15c8e6f07713cebe05fa4466101a7ea2893793f87052366e",
+        "central_gaps_px": [
+          7787,
+          8418,
+          7203,
+          5921,
+          7759,
+          8414,
+          7229,
+          5928
+        ]
+      },
+      "seeds": {
+        "base": 6101,
+        "canopy": 198,
+        "paint": 2718
+      },
+      "source": "d585ccf292bf7be03176fc4b3bdc7e9860f4e7d1fd7391c81e06a5bb50b934b4",
+      "sample": "3aefe30f6cb686913c5508cec32eef8d11bd012fef49f9283bcc0877f7022083",
+      "blender": {
+        "version": "5.2.1 LTS",
+        "build": "9e2066aef7ef"
+      },
+      "budget": {
+        "wood": 4340,
+        "groups": 435,
+        "foliage": 2610,
+        "triangles": 6950,
+        "materials": 2
+      }
+    },
+    "6102": {
+      "actual": {
+        "glb": "3a4dc35e126c60b561420c4fd95e1283c41186dd583197a1ae6577058514d8e8",
+        "repeat_identical": true,
+        "triangles": {
+          "Painted_Bark": 3884,
+          "Painted_Foliage": 2394
+        },
+        "reference_geometry": "4942766342416e4b3fab00a5b720282b307d7e7680d7cdc18ee63c7ad085c6d6",
+        "attributes": "05d61606793613a9d3a86bdf514106ca5e45bfbb9b082a4c22bae9d71cc58cda",
+        "central_gaps_px": [
+          12967,
+          11245,
+          9450,
+          9644,
+          12930,
+          11222,
+          9454,
+          9665
+        ]
+      },
+      "racimos": {
+        "glb": "ffba917eb42c49e9016fa1e64a6d0833c8504f9b30da17bc124a3ade7373b709",
+        "repeat_identical": true,
+        "triangles": {
+          "Painted_Bark": 4340,
+          "Painted_Foliage": 2610
+        },
+        "contact": {
+          "maximum_error_m": 4.814567191241061e-07,
+          "minimum_alpha": 235,
+          "passed": true
+        },
+        "wind": {
+          "cards": 1305,
+          "fixed_roots": 8,
+          "max_basis_distance_m": 6.627637867387271e-07,
+          "max_pivot_residual_m": 8.073644308113742e-07,
+          "max_wave_residual": 6.042503900710594e-08,
+          "fixed_root_tubes": 4,
+          "rest_identical": true,
+          "motion_mae": {
+            "apagado": 8.582879231770834,
+            "inverso": 10.4792783203125,
+            "tarde": 6.230502278645833
+          }
+        },
+        "attributes": "632bc17577074e7a6978700fa4da28f7790f748c54bdb0bbce8797727df9945b",
+        "central_gaps_px": [
+          7263,
+          6757,
+          7029,
+          5217,
+          7264,
+          6756,
+          7055,
+          5230
+        ]
+      },
+      "seeds": {
+        "base": 6102,
+        "canopy": 199,
+        "paint": 2718
+      },
+      "source": "89683561bfdca059a35ee8a8ffbd27031233aa520f1000411ceacad8dbfdde66",
+      "sample": "75ae410b745fc55e21c1cf84de403c32acc06088c04a497aedc8027aedb2db21",
+      "blender": {
+        "version": "5.2.1 LTS",
+        "build": "9e2066aef7ef"
+      },
+      "budget": {
+        "wood": 4340,
+        "groups": 435,
+        "foliage": 2610,
+        "triangles": 6950,
+        "materials": 2
+      }
+    },
+    "6103": {
+      "actual": {
+        "glb": "a390ac8a5e1c20fa12d0fe1d7a9052725c1be99a613e801b041c0a131d656d1f",
+        "repeat_identical": true,
+        "triangles": {
+          "Painted_Bark": 3860,
+          "Painted_Foliage": 2394
+        },
+        "reference_geometry": "8bb5b0c2663f76150fca03afa34d1d63f16763e8204f7510d525138cb9a74c5d",
+        "attributes": "f61e5c8fae41139506db81da96b4310d7750b003dfa8efe58a0cba6fa9ac73a7",
+        "central_gaps_px": [
+          12354,
+          13418,
+          11052,
+          9489,
+          12366,
+          13426,
+          11070,
+          9492
+        ]
+      },
+      "racimos": {
+        "glb": "94de84367374c2c4fadb04a696a777e525ff09cf3a47842a00d4fb164852b84c",
+        "repeat_identical": true,
+        "triangles": {
+          "Painted_Bark": 4340,
+          "Painted_Foliage": 2610
+        },
+        "contact": {
+          "maximum_error_m": 4.519033416235321e-07,
+          "minimum_alpha": 235,
+          "passed": true
+        },
+        "wind": {
+          "cards": 1305,
+          "fixed_roots": 8,
+          "max_basis_distance_m": 6.495935353105343e-07,
+          "max_pivot_residual_m": 8.438571068169816e-07,
+          "max_wave_residual": 6.042503900710594e-08,
+          "fixed_root_tubes": 4,
+          "rest_identical": true,
+          "motion_mae": {
+            "apagado": 8.1951083984375,
+            "inverso": 10.073449544270835,
+            "tarde": 6.1242161458333335
+          }
+        },
+        "attributes": "50315d69b8eeceb70d236a408a0af47cdbad021021ca2a6383c42e3a4293eefb",
+        "central_gaps_px": [
+          7616,
+          8040,
+          6966,
+          7191,
+          7621,
+          8041,
+          6976,
+          7179
+        ]
+      },
+      "seeds": {
+        "base": 6103,
+        "canopy": 200,
+        "paint": 2718
+      },
+      "source": "fbf8608cbc4c039b943c8984c11cb5faa270cebff7f051ced24c1399838d99a0",
+      "sample": "2937e3cb831c7308bb17fc4dcb67c4b471547531125f8509c87c772a43a24e7b",
+      "blender": {
+        "version": "5.2.1 LTS",
+        "build": "9e2066aef7ef"
+      },
+      "budget": {
+        "wood": 4340,
+        "groups": 435,
+        "foliage": 2610,
+        "triangles": 6950,
+        "materials": 2
+      }
+    }
+  },
+  "captures": {
+    "6100-actual-abajo.png": "3801368cf99fa7d5d9a9b75e6c23a4f80c44c2d122e9109727001c4c66997f31",
+    "6100-actual-copa.png": "98d5028fd3e3952a127bd4b072de3832c94ebe1cf4266c69336e7beef6f3b5fe",
+    "6100-actual-detalle.png": "c08310b9b84f1295c162d34ed62467bc7afb72cf63b373a978add3a2fae15262",
+    "6100-actual-dorso.png": "4de60a0cd2fe094fe0e6c178db93732859731b2ea77b30ba7cb3a951a8503731",
+    "6100-actual-frente.png": "b992c8cd9ac556f73d320982e9c1642034a49b70df7f975cc83b035826d454c7",
+    "6100-actual-lejos.png": "7a7f57eb332a84d563f38c1a5103eb4ab7b25868dbd8e62b36c47d75ecc0c078",
+    "6100-actual-madera.png": "4cce1b0a3c08dea3924e15f18a7a0809eb797eaba3efbdeb8e1336ebd36b00a1",
+    "6100-actual-mascara-0.png": "d296fc80bad1702a90a6144e1adf492a99719472ea65c215f3e349df931417e7",
+    "6100-actual-mascara-1.png": "86d59a70b3d49428c16fd6bf46ba6416848c9ce148a6f58998e22a296ab5a02a",
+    "6100-actual-mascara-2.png": "147cb08d3f0622df1121cc27a3ec80a8fbfee896b1598d4f9577c94ceae0aa2b",
+    "6100-actual-mascara-3.png": "5e168725c2756b0d9d5c6c420fae8c5e339715333e42c037884e5e347d8ec3fc",
+    "6100-actual-mascara-4.png": "bd032886e4b4ab92481c20decacc3ed9e6e562e28ee57b1395ab4352ecadab1b",
+    "6100-actual-mascara-5.png": "8753c17f358af883d92b516155287115fd85b9fd8349c1f3bb7cadc0655ef5ce",
+    "6100-actual-mascara-6.png": "e4bc1654074ef4b01d0a232624c3bba35ff8fd214c7a452809be8ebadc4ffdd1",
+    "6100-actual-mascara-7.png": "e72052d1b4d063004e8a397a60ba83518e3fbaa6ff0058c6a1c2e4262babb921",
+    "6100-actual-oblicua.png": "792db737bd641a44c7e85d2bca0e97990baecee8ce9b0ccf8eb922d59126d598",
+    "6100-actual-perfil.png": "75e0135eb7eb8ab3964ba62bd6e8dcd842d6aa1beeaf7d95226fdcd9a55e5a29",
+    "6100-actual-sombra.png": "55def48ea3fc02fae6295764c643433e555729d2a90828443d5e0e7b3e8eb45d",
+    "6100-ambos.png": "42333cd14060b030e97fd86e9ff52562de69bf0da6cec9ea50ce4a6475af767d",
+    "6100-apagado.png": "db3e11c7f95ecc567331bc76d8b4c5378540861756ddeb98f9f46dd2c579e5f4",
+    "6100-inverso.png": "d8aad7690e84384449d22ea0dbdef44199c98a06c4237da74450d80b84c5e61f",
+    "6100-racimos-abajo.png": "eaaadafbb440ec673e04394051a30192852d2da082c2e14129d05430b657f84e",
+    "6100-racimos-copa.png": "14a7d7aa7c11385707a4d25a6e31dca17407e2ef4bb7a6e80d4a6bb5723d6487",
+    "6100-racimos-detalle.png": "558b4ff3169a464ed8a00d3ce47a549dba936c1a28ca58d38191996f4b2a8c39",
+    "6100-racimos-dorso.png": "3d32d9dd2062e6912bcb7ef86372d1a034b9762ea3f66f264a6c6e76aa7fa496",
+    "6100-racimos-frente.png": "db3e11c7f95ecc567331bc76d8b4c5378540861756ddeb98f9f46dd2c579e5f4",
+    "6100-racimos-lejos.png": "ceb892bec0498eb060992bad28963b0821b2a9f6fb2977c55e227c87afa11eb1",
+    "6100-racimos-madera.png": "48d626684dccb86dd4e5847c97e8b2695fec92bb56d600cf603050815c0c9a9f",
+    "6100-racimos-mascara-0.png": "7c1d459c35589c00d646fbd3d4d1e1db3f214b3a64cd43a2c1657b593ee77a8f",
+    "6100-racimos-mascara-1.png": "78c4ec8aa5a4a7aecfded191ac37f303cddd471d3e58373a4f390c41589d7435",
+    "6100-racimos-mascara-2.png": "7e072f8c0462bf981051780b71e6a21ad1951c44158954992b010cf820fed78c",
+    "6100-racimos-mascara-3.png": "ac29b7f51f19163557ced7d45b8409c5126aa69c9ec3526b5bf0de135eb8e71d",
+    "6100-racimos-mascara-4.png": "8af8523a22e69f8756d0f58c1905099a98052d21090df3a1a474e4fca4bf2208",
+    "6100-racimos-mascara-5.png": "97fe591f58eb9e37a22f5fa603a849fb03d15f13d4bcb743034b9c8a44f4566a",
+    "6100-racimos-mascara-6.png": "8b813ed2de921a82ff64ceac6a66e5324d2e018e0bc8727b8537eb9d8c748a4d",
+    "6100-racimos-mascara-7.png": "0f0db27f629b7ce1115839b8889f49cf1cf6f12bde5472eadbfbf1e6a02ff26e",
+    "6100-racimos-oblicua.png": "5e85c620eabd46003f78703a0dd99474803028f69c16330899bcd27070210e14",
+    "6100-racimos-perfil.png": "89ef492256415c390a9050e73ed4613fb533056f07764f3684b22567dbbe0995",
+    "6100-racimos-sombra.png": "30d7b38a7e67b3da988ff46777eff388c5b55415d5f194efab318cece519959e",
+    "6100-tarde.png": "b9ab654862c466e5ca0ad89ddbde30ff76153884e7da99e56ca24f587f8e59e1",
+    "6100-viento.png": "6b1b0b33974d3a4f1b448276c6a1598f5582cf86cc89260a81ca4c64261433cc",
+    "6101-actual-abajo.png": "18a4451cefc3e566cf086defed4bc3f3a0bd9df5d4184d3081110a007d036bf1",
+    "6101-actual-copa.png": "b8d3dc9d294de8a4cee5d71cb41cf0f97ec4b17518b2209651331502ab67dd01",
+    "6101-actual-detalle.png": "29b2bb14b7abeb9c8e7c03ce08a9c6562e80a493257834f8833895dbe69480c9",
+    "6101-actual-dorso.png": "ce64140ae80d3177e028b702533807b2003b44ced0a8670ae4516c71fc290ff9",
+    "6101-actual-frente.png": "cee84426a317f2687dfa4db4a62e17bfc9fc4683c1735c06e6041990327fc7d8",
+    "6101-actual-lejos.png": "2fa6db54f18fa2c0d724f990cbac47eae31440984c0157a73de86d1d8432078c",
+    "6101-actual-madera.png": "e4453bdaf167ca8c68d719fc669a4cb1cf1859f1ca5c84fd81aa02dfb8055da6",
+    "6101-actual-mascara-0.png": "04a78fa96f259acea9d96861f360792c618cb882a528841ea26831bfd08c191e",
+    "6101-actual-mascara-1.png": "2db936e8a7470b48355757a90cb91a99dcc6a613f49cafd7f880af67701f8b8a",
+    "6101-actual-mascara-2.png": "faf35a295420b40a5fd7b2ab695be9403f24d049e62685a3a462e0b51b58ea19",
+    "6101-actual-mascara-3.png": "1d0f9dde4da582af5af0307bb823449fee7ad7c1af23dfce0483d3b9a4727b46",
+    "6101-actual-mascara-4.png": "48b73ba1372c54d41f0389f570b9a972f8e440801acefa2b2864a4dafd1a4280",
+    "6101-actual-mascara-5.png": "1c2a6e31f347311313ec7858b9639c7cb2b09628d6cdac58f179740220bd2473",
+    "6101-actual-mascara-6.png": "3b1703159db8c1f26516d559c6f3cb0bb4d4ab2f41fee8b316340bb5a7fb7faa",
+    "6101-actual-mascara-7.png": "3132abf66acb7ccd4cdaa040773500698acd2b8adba13260574d3ad880206fb6",
+    "6101-actual-oblicua.png": "4d064447883914bd1afe460bccb9d62374cd3626ab9e265c934c3d4c5abaf522",
+    "6101-actual-perfil.png": "a9d85fed3faa60261daa3d13db5b52dbaf6647fca2a0911fdc3958e43e8c6788",
+    "6101-actual-sombra.png": "99c38c755d5fb7f4244fdff6f9d30ec3c8d6480b0f6ed6ea26a702bdf45aaf39",
+    "6101-ambos.png": "36d8b77a72a8feabafd95bf91b152f76f03b73f7cd305637485ff5129303e016",
+    "6101-apagado.png": "73e59bc28ec66fc692710f1381e6b047ed98859279b3907286915deac47022ee",
+    "6101-inverso.png": "bbd27dded33ef99708c7541663946ef0c51fa78617efe028e99bff62b5e361eb",
+    "6101-racimos-abajo.png": "375876838982e74ca1b22a680f25d585ffc1b8d4707ccc724333be30717350fd",
+    "6101-racimos-copa.png": "0cc11d9ffa6acdaefa12ac112003d8a363c45c735a78c0c11ac0dbc47137395d",
+    "6101-racimos-detalle.png": "b230d72e1ded792b18fa079a01dbeed311e31ba53afe2df27daf4d58fe596480",
+    "6101-racimos-dorso.png": "09146fc93723926f27448ac098c963ae44d13efa239115d6c6749e19b740d3e9",
+    "6101-racimos-frente.png": "73e59bc28ec66fc692710f1381e6b047ed98859279b3907286915deac47022ee",
+    "6101-racimos-lejos.png": "f48e3ad8e1c056f34ebfc662587ba996130c8db9b53657b1d445938582697b5c",
+    "6101-racimos-madera.png": "43b0113a4b81e659c1409c3430cc7f5a9508937177c16c33b9d3707b6bcc20bd",
+    "6101-racimos-mascara-0.png": "980bfaf98515ec3a372f63a52cb65f851fcc2a93bb3161804ac6a2ef177c6ad3",
+    "6101-racimos-mascara-1.png": "655b9bf7e9b90802de7eac4855892b57d10ec320fbba36524bff09e3b34ce521",
+    "6101-racimos-mascara-2.png": "370b5ff69f104233269119621c697c7a78a36844b5da7d3977b691abf7d2106c",
+    "6101-racimos-mascara-3.png": "fb1ae95dd652eb07409228d3f8286feff93eea1efc0a1fc8a279ad9b1816561a",
+    "6101-racimos-mascara-4.png": "2bb4317de4cdb29d495a0673a9ba7447b4c4734646e97566c1b8923d33dcee52",
+    "6101-racimos-mascara-5.png": "8437bba0a449c36baa1ea879bfff11e3d94f81c2d6dd0ba7dcd02d1575ecf0e4",
+    "6101-racimos-mascara-6.png": "8cc50dff04804e7383139e6e910a9be577e599feccd456287d972189353e2d5b",
+    "6101-racimos-mascara-7.png": "f374ca3018c9ae174b2ece0ba9d77e083f2646465394094615581c50ab767639",
+    "6101-racimos-oblicua.png": "3ddc2f6e5463b38530ab98aa89f729349bcf15571eff720e8c2e63e897a22e55",
+    "6101-racimos-perfil.png": "8dda7d9b8aabe6c4c7715fb52e41122ff68f99ec192dcfe5028000caf0c902ff",
+    "6101-racimos-sombra.png": "963ddab9e1669ede3c1468c3c3b29f57d01ca435ab9efaed3fbd2d1404bb5694",
+    "6101-tarde.png": "cce49474d777c6d4d4fb8a087acca2be983efc44a1def3ca01d145e2904057dc",
+    "6101-viento.png": "c06b8f8dcf6541603483c47dc827a5a523ce8fe6841343455fe4165e67c59a88",
+    "6102-actual-abajo.png": "20274d918b8f43420ed43dae05fc42a648f3f27d4f9c9a9b5c2ad0c6ac4a0b11",
+    "6102-actual-copa.png": "257b19b18997decac20092494e571a00600f2e800c0ccdf4a2d1de6e76ca5754",
+    "6102-actual-detalle.png": "a49b264d0e1fdec69157e524e217c1f33e5ca8faa7749fb6f37a895bc9188ad5",
+    "6102-actual-dorso.png": "37a816964df9407906d280709d403520ba9936943136560ecb952ed23490897f",
+    "6102-actual-frente.png": "8eb6d42e4284d903d8fec8fbc66ce222228b909a95814e24508dc91d57caa21d",
+    "6102-actual-lejos.png": "6e86847f25a8210d1d76e8a2cc78c31e53dffc68cfe2469d01a5e6772d4d009a",
+    "6102-actual-madera.png": "0e6bc29d0b1d8858e7897ef0dbdf2fa646bd46f67d697701a6128e720e406974",
+    "6102-actual-mascara-0.png": "251785bfec283976a87e35ee3cc03783e6e4b3abff5d74bd7c95f5d3fff15d63",
+    "6102-actual-mascara-1.png": "e25deaaa9209efd360e9bd631dfa9df5c60dc01fd656225d345b2748548d5d7b",
+    "6102-actual-mascara-2.png": "77e1d415e09fb5f2987e63b566ff39fc5e70bc797062ce4edbb81cda7243e829",
+    "6102-actual-mascara-3.png": "ef89f727a4221e1410a275d632d5832e27a5501eedc6cafb1a34b1345cc39c80",
+    "6102-actual-mascara-4.png": "248f1b3fc002af64075951ab8718a40b101f95302052f7a0e84a20032e90f06e",
+    "6102-actual-mascara-5.png": "4cb2d4d9b3ade5ae6a253cdca979f54282771937f2fb8e9e7420f5a00d66b5f4",
+    "6102-actual-mascara-6.png": "3564370188d91e4f84cfab8d6ff21d37e72ce8a3df9501b8a0d72b89c2f0aafc",
+    "6102-actual-mascara-7.png": "38ce8a4e11f8a7eccc9ce9629bb581bc9bc96d0f3a8dcd2e65aeba9d060f71a3",
+    "6102-actual-oblicua.png": "ac021c88e9bde8b5e149464a09309e62fffbacac3c1d1d188a2c9cbef75f0ff4",
+    "6102-actual-perfil.png": "94759335928e8613d94795cdb8f9e12a0917f9cdc0dcb6965fdbe362023cd1a4",
+    "6102-actual-sombra.png": "b19a196c4f62410d3ae08ad465bab85a2780b4f6a594080544cea9d7a2c880d0",
+    "6102-ambos.png": "dd1ea05f380a23732ce2de96cc178ae9a3f2662e3f233ae13de70efc220c0e03",
+    "6102-apagado.png": "35e3e895be04c77f3fa13fe70a5fe93b0b54e1af0961ac1d12eb8be9a902c327",
+    "6102-inverso.png": "b0633d75af337bd8442c7d4b21127fd59b613b378f1b91ac39f4d0139fa02fb9",
+    "6102-racimos-abajo.png": "b060d8746df0b0ac32e09b637b2befe0e59fd6cd9ee25716ed7ae1b1a8b4a4d2",
+    "6102-racimos-copa.png": "28f9d4df6192e311a96415a136199284e5ad09685af849bea29adea3b783ad3f",
+    "6102-racimos-detalle.png": "21515c8911738b5cf5bfd1a9c6397dfdcc1d9f5bba6b2ae1848c3ac271aa9359",
+    "6102-racimos-dorso.png": "4c88ff2e39acc9968ad5e494cf58cfeca21b4e73e2cd055e026dcf211e9b74c9",
+    "6102-racimos-frente.png": "35e3e895be04c77f3fa13fe70a5fe93b0b54e1af0961ac1d12eb8be9a902c327",
+    "6102-racimos-lejos.png": "bed0bd97675fe96d44247095015e4262369ad051848de28518a83ee328d2a645",
+    "6102-racimos-madera.png": "4731e4b63bc9911e293baa891af0c0e25d4ea1e934d684e1265b3af110ef3f08",
+    "6102-racimos-mascara-0.png": "b561654c98529e98841fb4c88cea79a60a712ff4f08f2814968970e8f1620b86",
+    "6102-racimos-mascara-1.png": "f91d88f082ed4172b1a5e8839f6ee9fb22415e50eff933d3108d408cb2176c9f",
+    "6102-racimos-mascara-2.png": "a203981a30d117cc0a6e58791c9682d1f6e36b8fe556cc89fda969261d9854ed",
+    "6102-racimos-mascara-3.png": "4b5b8edd84551216fc77e6c5c8822c2808f254bb5a09654cbfc4ba83c7b1a744",
+    "6102-racimos-mascara-4.png": "153035238590fa6a44633fd87beb444acbebee30f32ccfd16c52a5aeca3e4d4d",
+    "6102-racimos-mascara-5.png": "392d44538a2d8a1e4dbc06be988705cebf070fb853c6a08e475c390de06c38a6",
+    "6102-racimos-mascara-6.png": "961772d2e619d3f366b1cada5162504a747a04cae4a41aae98cfe7c20a6a2315",
+    "6102-racimos-mascara-7.png": "ce75216f1b6de7b91e49ed7cc89a1db0fc514761c9be49ebef473beb8db284b6",
+    "6102-racimos-oblicua.png": "515ea7fb04c3b94d187427650cc27c7c06fab9dc494712fe92fd152231424364",
+    "6102-racimos-perfil.png": "7279dbfcaf8db6d460c98b5a6ccc233056a0981ffeac8dd55295572fa6e79f00",
+    "6102-racimos-sombra.png": "de2536a35d4d3877d703b3fc472895a3dae776ec36563fb03c7bc523b7fb5de6",
+    "6102-tarde.png": "edeb65786e1a597fb30b88e14350ad5c3f42fb141cc37aab009604e3c4d3c3d6",
+    "6102-viento.png": "51997041645486379066161c88152feb34170ace6025c97ae6c86b2a7dcb4183",
+    "6103-actual-abajo.png": "87579c7d7263cad8c7b4c4be1fea8e2f2b0b209bb69173a5f504f8c206603c5e",
+    "6103-actual-copa.png": "d1958a6a34738cc41d21cc53e718c5cf3c38f50b62e09faaacf6ea5a43e3a5b5",
+    "6103-actual-detalle.png": "7a5eb262219231e8b24c4684fce398202a9c0570f1808974002bb0a5c94b35d3",
+    "6103-actual-dorso.png": "e64c849233e7605c87482be34527373d093a781474391491dc6a07a78f4dc009",
+    "6103-actual-frente.png": "de6bab524738a3b0e1d0d4b87f1cfb096375b7464ca85f9fb79e0339c3bf5b96",
+    "6103-actual-lejos.png": "1ebe3f41636b3463bad251fe425d5ceea06c0e92e5810aa29a1ad73dd89caafa",
+    "6103-actual-madera.png": "b35abd1975d6d1526063aa975c6cf33f0fd685db0d49af01682759ebe012c12c",
+    "6103-actual-mascara-0.png": "321b036c0c57b01355e68a154029009f4db96f7b8f67dfa0170c4925fb757a32",
+    "6103-actual-mascara-1.png": "b6aaf04f51fe5c1d735981d712a68bf63237538c42e86bcb644af4e0ab463152",
+    "6103-actual-mascara-2.png": "9158bcb327c65a91b7f0214cd9e67abc8771d6685913b002154a9c16c3ebe7f3",
+    "6103-actual-mascara-3.png": "1cecda82e10946d1a356ac6742130ee1c879bd059dca32e43aab1f9ab98455a7",
+    "6103-actual-mascara-4.png": "943beed70c8b6def206a3d07b5f44cb2900d02ea6c9baa99367b4643f628730e",
+    "6103-actual-mascara-5.png": "7beb8193201fb98f3850561c5453907f90282228621a35296744ca4d71b8dd78",
+    "6103-actual-mascara-6.png": "01825f1e955b1b762bfe88eb51340170cadaa9fd24a4b538e4f09f9602ea7f5b",
+    "6103-actual-mascara-7.png": "12b20b358f945332194920f08eb55cbb4ee18f5bebdb53dde4a5714bbf4aeea4",
+    "6103-actual-oblicua.png": "ef778c045c375d6d8d65dddafdc39214a49213f6c03a0a4eef59ae9bc2d3155d",
+    "6103-actual-perfil.png": "c6113c035f43771941757d648a459cd8e4d6f134ad571314070f2c470f3bdfa5",
+    "6103-actual-sombra.png": "31259be786a0a4722f8535299b08a96180cd00edd133f6c6630dc22cb68bf3d0",
+    "6103-ambos.png": "1b44d49216b5b76492dfad8de113786d7da3167ef74e01c152798f34901400cf",
+    "6103-apagado.png": "da456eee84fa04bc65509950865ef23afb3a5a6f93873f0413b3518e1236f5d4",
+    "6103-inverso.png": "701d4476606da8ce8b3ed4582ac910ef06a6dbcfd7948a01074904042571aedf",
+    "6103-racimos-abajo.png": "f578e931ee6697d749ed307b4aaab632e9f83422e250d6932dd5b1376483962c",
+    "6103-racimos-copa.png": "88bd819ecc8614631b9f10f2324ee39029e90bcdd90c2b42eba5bba281ba2217",
+    "6103-racimos-detalle.png": "ab524cc5d5393046ba602f66f15f532f51b5c80ce1a52784e1d087de38567e71",
+    "6103-racimos-dorso.png": "a5751e93f6e9be08cc1f87ecbac503abf9ff8c3ad72a149680294367b939453d",
+    "6103-racimos-frente.png": "da456eee84fa04bc65509950865ef23afb3a5a6f93873f0413b3518e1236f5d4",
+    "6103-racimos-lejos.png": "8f21119faec13832f28f6623fe4c3f65e44cd1a413630d7e29c5e695851d1bed",
+    "6103-racimos-madera.png": "13fa90ce9f70d9e3f13c74f71544621d29dfbcd04a09fc5f70132fea40aaca79",
+    "6103-racimos-mascara-0.png": "88a3cc03fd9df4804a7e6b6bcf83f38589db6c7b0e5ce7d48bcd555a50aadcb7",
+    "6103-racimos-mascara-1.png": "7d02ed5806f910bc07112bdace1894f21ea80df7eeed908af77127f71cadbc14",
+    "6103-racimos-mascara-2.png": "57713662f7e21713e9aa98ba603574ebf172b1e70dea464c6fb870826baa1d6f",
+    "6103-racimos-mascara-3.png": "c3a839392ab4430de3c6185a40ac9fedca0c55283c6e1567f53a600b3a7dc982",
+    "6103-racimos-mascara-4.png": "e1a6f6abbd9aa49c98bff2279324651bc9a40aa407706d79634387e7bd8b3064",
+    "6103-racimos-mascara-5.png": "7dbe570ba20e9d15e3527aa6f0265cda072f22ef985277fe5e819cc9ef876390",
+    "6103-racimos-mascara-6.png": "cce85f77d36459f06ccf1a0f662ba752fe88356445730fbea309316c679d7552",
+    "6103-racimos-mascara-7.png": "7481c6d382725ebaa1b20b373e83ace7dc8311ad148b82372a3d501a0f704562",
+    "6103-racimos-oblicua.png": "680a9e0a4b460002b20c211eee470259bfa248e453e808563ae72705c462f0a9",
+    "6103-racimos-perfil.png": "20882e7cebd931812fb505c7a556f8e151a65d52330e79736fdb10ce7617aa75",
+    "6103-racimos-sombra.png": "2237107f51ed4a7e13bd333aec83bb824e12974f7cfadaab4c514ba77d77a411",
+    "6103-tarde.png": "a303c14d780f297f69abad21592a5c257290dc217706ba5385d4168c6df3580c",
+    "6103-viento.png": "2a3755f226a00667e16c5f50ff48b7df03142665cbc51fb4dfa48ee0eb28e65a",
+    "panel.png": "eb78930e00bdc3fd135cfd03fb2ff54f967c7a8e446a20fa39704b35d0793831"
+  },
+  "sources": {
+    "configs/verification/birch-clusters.json": "8406bdbb3a780fcd7d2aaf24758d714805116229f4988247428964f3a3617b27",
+    "configs/verification/birch-v1.json": "0973a315b4aa630ca8857b98b861052e36d7eec9f072e0dc51fab331ad2cc1b0",
+    "scripts/birch_clusters.py": "3bb15365b35a7a81950616270112f3f734db9f41a879dbc768579bb148e01ef9",
+    "scripts/oak_wind.py": "1af197cdf32462da9ac4f252cebdb38e36ec2d0eb56bac9e516c2f5d500cc33c",
+    "blender/export_birch_clusters.py": "0b0297897ff620e80bfe99c03812a7b927750f828d7c3701ce744edd8aaa0814",
+    "blender/birch_sample.py": "668dbb55609a4d88812e9b52505d6fd0f2c58b637478b9e85ff22d8d381070ad",
+    "blender/pine_painted_sample.py": "6ab7d003cdc2a1b938fad4bead9332ae6d21f133b24c6302781d467771006f97",
+    "blender/foliage_canopy_lab.py": "e52dea82676685f1f17263fd58b49cbcf5b63cda837c2d9060a1dcaa556cb1a5",
+    "src/treegen/birch.py": "89a4fabce283c89b0d48448da82e3dccc9dbde4a5da510db08fad4502fe880e2",
+    "src/treegen/birch_sample.py": "3530e76f940d513cbe9aac71bda954bcf258a843129de876fb6755fb71dc79d6",
+    "src/treegen/birch_distribution.py": "0097b94b4243ae0c92e5a603b666c131927ad474bb181d986889fa53ca300495",
+    "src/treegen/birch_clusters.py": "136a546b329bcff82c240ac9556312efa2ec1951ccc35572a22305b4dc4c87d0",
+    "src/treegen/birch_wind.py": "c181e23b1e493c380a3d9a62d813340677465852422b81687bb440aeb4f136b6",
+    "src/treegen/pine.py": "7053bb176d77c47d649f1a71542d6a7da8a9f78a432bf8c636e0da2ccc32f591",
+    "src/treegen/willow_dome.py": "2dbf4ed41b25a465af74eaf6f55bd0f1591486cd348a7bbc753503e4b6f83f33",
+    "src/treegen/willow_cascade.py": "b3b17e9784b607e82403050bdb9535509987a562f8014a2dc088f932ccbccf01",
+    "src/treegen/willow_wind.py": "19ed32a7d09f754c4cfec6695e8aace902c9e64190965c5d9406aa922b2534d0",
+    "src/treegen/oak_wind.py": "632854b7dcf4f9be70d9d9b9a316341956c79ceaf31f8d00cc717c0524ff95c7",
+    "src/treegen/oak_wind_evaluation.py": "fea8a6982eac624f1ee079a8b6d3ec1f526b2d2380e2bbb4d013e469b1ddc4db",
+    "src/treegen/oak_detail_evaluation.py": "832f47c2069857456f9ccf9db79d9c3019972d906cfda25466b864bfb3638185",
+    "src/treegen/oak_crossed_evaluation.py": "13b44e290fdc5a613d6e461b0c70fad3121b9ef66a62c450b2fcdec54a077f05",
+    "godot/willow/bake.gd": "25492ef8ad2b3cfabe6b1823095496831cdce847d5a765dcb7fb24dc81840bee",
+    "godot/willow/leaves.gdshader": "0cde1adb18585332e4b566f41cf886f8685aca8dadedfa308390140a11131e9f",
+    "godot/birch/project.template": "211a5320c15d41f44813c7d65984851c631e6fce314fc2a7e501e9a986720531",
+    "godot/birch/review.gd": "05e764974f5747ee699d5ac95703ce30df966de8ccf6dcc56ff0b9302f1046b9",
+    "godot/birch/viewer.gd": "7a43dd9df3c298fa1d5ed431bc0bd9604edaf356c744c4d938f18e3fa19c13e2",
+    "godot/birch/viewer.tscn": "d419c376b7cc812d53ae0941fe3ecde478941dcbfe6b9e92e3ef255d1d282a41",
+    "godot/wind/bake.gd": "0b6a8b9550de78786eb5cb182d17effb364995460a532153c17e5b70e7dbf042",
+    "godot/wind/bark.gdshader": "f7d09522e844228adecb466a9000767b1c302f54b8c93682fa68c090e3628aaf",
+    "godot/wind/environment.gd": "d33b19a873ccaf0902a3e18b7c960f69a211f2de2bafd6dcdddd401cc9f2e5e1",
+    "godot/wind/leaves.gdshader": "18c197896e2573001a0bf2da07c4209e3b43d2f66659af82b1e6b6350aff6467",
+    "godot/wind/motion.gdshaderinc": "3d2876c30489dc65d4345c1f253cfc4967bc3241362ca280a732056fd8683047",
+    "godot/wind/project.template": "e45abdd4e116ec44e67d6de4750cd5ff1706f3cecb2390fcb7214ee9ae7726f4",
+    "godot/wind/review.gd": "9d563a9ccc992c231ceaad2464417d45d185ef58ca2801ab4e0c3214c6f4e3b1",
+    "godot/wind/viewer.gd": "2761b0dd4148aff93e90f5613de4102fa8d052c5b023ea01bd390284cf19b298",
+    "godot/wind/viewer.tscn": "15546304e6b75580ba439466b1bae01b7d9a30ff82dbb6a9710125e95a40cfa4",
+    "scripts/birch_clusters_evidence.py": "b1c0942ccaf9fa01777e44a39c4312e294f3bf76dd08e84061a110a7502d77ab"
+  },
+  "godot": [
+    "Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org",
+    "OpenGL API 3.3.0 NVIDIA 595.112.07 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 5060"
+  ],
+  "video": "e099d51d74e114b65eeac6aa6426758389cfde5f4ba88ba1af2403d26fe04a8b",
+  "artistic_acceptance": "pending-user",
+  "center": {
+    "region_px": [
+      140,
+      280
+    ],
+    "views": 32,
+    "less_background": 32,
+    "equal": 0,
+    "background_pct": [
+      27.45,
+      17.59
+    ]
+  }
+}
