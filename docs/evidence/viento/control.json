@@ -1,0 +1,67 @@
+{
+  "version": "oak-wind-0.1.0",
+  "shader_version": "0.1.1",
+  "cases": {
+    "e": {
+      "recipe": "4.10.0",
+      "seeds": {
+        "base": 3100,
+        "canopy": 17,
+        "paint": 2718
+      },
+      "glb": "e9562de828e448633c0324c0462b329acb6363d403d72c2e185f45af499c478d",
+      "attributes": "42aea6957d16b0c09c22699d5a240ca885289447720ff29349a82fc45168a9fb",
+      "geometry": "87b15f076759638bcaef2e9bf473af4094cc6b5a7097b31ba95cd752cf5c9332",
+      "triangles": {
+        "Painted_Bark": 5052,
+        "Painted_Foliage": 1946
+      },
+      "contacts": {
+        "cards": 921,
+        "fixed_roots": 161,
+        "max_basis_distance_m": 7.491152789810763e-07,
+        "max_pivot_residual_m": 8.78641787846282e-07,
+        "max_wave_residual": 4.569393796671761e-08
+      },
+      "branches": 162,
+      "groups": 307,
+      "cards": 921
+    },
+    "d": {
+      "recipe": "4.7.0",
+      "seeds": {
+        "base": 3100,
+        "canopy": 17,
+        "paint": 2718
+      },
+      "glb": "0b70a627f33343afc8250a703b2f97f1d474018eeee133ec46624926a72bc838",
+      "attributes": "5e2610b89e8afbd43fc156d8d9720c57b420ce5b7045e7c01270c74a0b8b3d18",
+      "geometry": "2aa7d3e702b46aaca7b866a83c5b39cec0ff856c670bfeda4b33acefc13481c8",
+      "triangles": {
+        "Painted_Bark": 7937,
+        "Painted_Foliage": 4062
+      },
+      "contacts": {
+        "cards": 1680,
+        "fixed_roots": 161,
+        "max_basis_distance_m": 6.499799880747678e-07,
+        "max_pivot_residual_m": 9.843919517419115e-07,
+        "max_wave_residual": 4.879735339066715e-08
+      },
+      "branches": 218,
+      "groups": 560,
+      "cards": 1680
+    }
+  },
+  "sources": {
+    "bake.gd": "9a023521f29dd7111205519dec61d58880e2cc9ae0e9df25729c44c6918c9e19",
+    "bark.gdshader": "f7d09522e844228adecb466a9000767b1c302f54b8c93682fa68c090e3628aaf",
+    "environment.gd": "d33b19a873ccaf0902a3e18b7c960f69a211f2de2bafd6dcdddd401cc9f2e5e1",
+    "leaves.gdshader": "18c197896e2573001a0bf2da07c4209e3b43d2f66659af82b1e6b6350aff6467",
+    "motion.gdshaderinc": "556a82ef9a5c43db34ffdfb561180955b73ff9e059fa6fd84210ce1ca9df33f2",
+    "project.template": "e45abdd4e116ec44e67d6de4750cd5ff1706f3cecb2390fcb7214ee9ae7726f4",
+    "review.gd": "9d563a9ccc992c231ceaad2464417d45d185ef58ca2801ab4e0c3214c6f4e3b1",
+    "viewer.gd": "6f763bfad858fff5a0d4d9bd178721fa6cd22c0b37de1d78a4b29dfc8735c89e",
+    "viewer.tscn": "15546304e6b75580ba439466b1bae01b7d9a30ff82dbb6a9710125e95a40cfa4"
+  }
+}

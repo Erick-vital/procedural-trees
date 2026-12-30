@@ -9,6 +9,7 @@ revisados de cada versión.
 | --- | --- |
 | Robles aprobados joven, maduro y centenario | 3.2.0, 3.0.0 y 3.5.0 de `roble_copa_ancha` |
 | Robles adaptativos experimentales | 4.0.0–4.5.0, [comparación de dos presupuestos](docs/evidence/roble-adaptativo/informe.md) |
+| Viento procedural en Godot | Maduro 3100 en E y D · [visor, vídeo y reproducción](docs/evidence/viento/informe.md) |
 | Robles con ramillas optimizadas | 4.9.0–4.11.0, [comparación de las tres edades hasta 6999 tris](docs/evidence/follaje-detalle/optimizadas/informe.md) |
 | Robles con ramillas curvas | 4.6.0–4.8.0, [comparación en Godot](docs/evidence/follaje-detalle/f8/informe.md) y [rama aprobada](docs/evidence/follaje-detalle/f3/informe.md) |
 | Robles candidatos maduro y centenario | 3.6.0 y 3.7.0 de `roble_copa_ancha`, [consolidación](plans/consolidacion.md) |
@@ -151,8 +152,8 @@ reconstruir las referencias Q3 si faltan y conservar evidencia seleccionada.
 Tras cerrar B5, el usuario aprobó B3 y autorizó **RF5** el 2026-10-23.
 La matriz fija treinta casos Q3, diez por edad; lote completo verificado y
 revisado en capturas Godot y aprobado por el usuario. El rediseño queda cerrado
-para esta familia, como alternativa explícita a Q3. No se incorporan
-viento, LOD, bosque o terreno. F4 y F5 tienen resultados propios y F6 sigue pendiente según el
+para esta familia, como alternativa explícita a Q3. El viento se ensaya aparte
+en el maduro 3100. Siguen pendientes LOD, bosque y terreno. F4 y F5 tienen resultados propios y F6 sigue pendiente según el
 [plan v1](plans/v1-generador-arboles.md). Las edades son perfiles artísticos;
 los rangos permitidos no acreditan todas sus combinaciones ni rendimiento FPS.
 

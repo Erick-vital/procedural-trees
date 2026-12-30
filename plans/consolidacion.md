@@ -151,3 +151,34 @@ El piloto maduro 3100 precedió al lote de cuatro semillas por edad.
 Sin cambios en los presupuestos de B, C o D, las referencias ni el alcance de LOD.
 El usuario aceptó E como referencia optimizada para los casos presentados.
 Se conservan los perfiles predeterminados y las recetas anteriores.
+
+## Viento procedural en Godot · 2026-12-30
+
+El usuario amplía el alcance al viento en GPU. Piloto sobre el maduro
+3100/17/2718 en E (4.10.0, ≤6999) y D (4.7.0, excepción existente de
+10 000–12 000). Conservar las exportaciones originales, pigmentos, dos
+materiales y atlas. El trabajo se limita al viento, sin iniciar LOD, bosque,
+otras especies, crecimiento ambiental ni cambios de pintura.
+
+1. V1 genera atributos reproducibles de flexión y anclaje a partir de la
+   estructura y los triángulos reales de la madera.
+2. V2 mantiene fijas las raíces y flexiona el eje y las primarias.
+3. V3 propaga el movimiento del padre y superpone flexión de órdenes 2–4.
+4. V4 anima cada lámina pintada alrededor de su tallo.
+5. V5 comparte ráfagas y turbulencia con dirección, intensidad y frecuencia
+   regulables en tiempo real.
+6. V6 compara ambas calidades en Godot. Comprobar reposo, aislamiento de
+   capas, contactos, silueta, alfa y sombras. Separar la verificación técnica
+   de la aceptación artística. Sin nuevas mediciones de rendimiento.
+
+[Resultados V1–V6 y reproducción del piloto](../docs/evidence/viento/informe.md).
+La revisión técnica del maduro 3100 no amplía la aceptación artística de E a
+la animación ni cambia el estado de D.
+
+El usuario valoró positivamente el piloto y pidió hacer más visible la dirección.
+El ajuste 0.1.1 del shader refuerza el empuje de las ráfagas sobre la copa.
+Se compara con el piloto a igual cámara, tiempo e intensidad en sentidos opuestos.
+
+El usuario aprobó el viento del maduro 3100 con el ajuste 0.1.1 el 2026-12-30.
+La aceptación comprende el movimiento de E y D. La evaluación de la geometría
+de D como referencia de detalle sigue separada.

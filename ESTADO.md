@@ -2,7 +2,12 @@
 Última actualización: 2026-12-30.
 ## Situación actual
 
-Fase activa de [consolidación](plans/consolidacion.md). [Ramillas optimizadas E](docs/evidence/follaje-detalle/optimizadas/informe.md)
+Fase activa de [consolidación](plans/consolidacion.md) · [Viento V1–V6](docs/evidence/viento/informe.md).
+Piloto GPU con shader 0.1.1 del maduro 3100 E/D, 6998/11 999 tris, dos materiales.
+51 pruebas del piloto y 6 de viento repetidas, 2601 tallos, 30 capturas Godot y [vídeo](artifacts/produccion/viento-02/viento.mp4).
+Visor local con `./scripts/ver-viento.sh`. Viento 0.1.1 aprobado por el usuario.
+
+[Ramillas optimizadas E](docs/evidence/follaje-detalle/optimizadas/informe.md)
 4.9.0/4.10.0/4.11.0, [comparador B/E/D](artifacts/produccion/ramillas-opt-01/index.html). 12 GLB, 6998–6999 tris,
 dos materiales, madera y grupos de B. 45 pruebas y 156 vistas E revisadas. Maduro 3100 repetido idéntico.
 [Atlas y rama curva aprobados](docs/evidence/follaje-detalle/f3/user-acceptance.json). [Detalle D](docs/evidence/follaje-detalle/f8/informe.md)
@@ -147,7 +152,7 @@ la familia ensayada**, como alternativa explícita a Q3.
 - Limpieza autorizada 2026-11-04: ~15,17 GiB recuperados; entregas y referencias conservadas; registros extensos locales en artifacts. [Inventario y alcance](docs/evidence/mantenimiento/limpieza-20261104/informe.md).
 ## Siguiente paso y pendientes
 
-Revisar D. El centenario E deja más huecos que B en 20/20 vistas medidas. Persisten huecos cenitales,
+Revisar el arte de D. El centenario E deja más huecos que B en 20/20 vistas medidas. Persisten huecos cenitales,
 cambios de dirección en la veta y algunas aristas bajo las ramas.
 
 Revisar siluetas 3.6.0 y 3.8.0, ocho robles de control y cuatro matas antes
@@ -183,17 +188,13 @@ T6 cerrada: [entrega de transiciones](docs/entrega-transiciones.md), lote aproba
   `presets/blueprints/roble-madera/`; galería `artifacts/roble-pintado/integracion-madera-01/index.html`.
 - Roble2.2.0 sin benchmark ni garantía de rangos completos; posibles separaciones/cantos/costuras.
 Pino **2.3.0 aprobado y benchmark cerrado**; `artifacts/pino-pintado/pp4-cards-02/index.html`. Base geométrica 1.1.0 en `artifacts/blueprints/pine-v1.1-review-01/`, aceptación pendiente.
-RF5 cerrado con aprobación artística del lote completo. Matriz
-`configs/verification/rf5-v1.json`; galería
-`artifacts/rediseno-follaje/rf5-lote-01/index.html`. RF3 aprobada como alternativa
-explícita a Q3; predeterminados conservados. F4 usa únicamente Codex en este
-repositorio, según decisión del usuario del 2026-11-02. F5 conserva Q2 solo Z y radios posiblemente elípticos.
+F4 usa únicamente Codex en este repositorio (decisión del 2026-11-02). F5 conserva Q2 solo Z y radios posiblemente elípticos.
 
 Límites: B4 solo ensaya columna de 12 m/cuatro semillas; intervalos completos y otras
 edades no garantizados. Caso 2 m/moldes 3 m técnicamente válido pero visualmente
 inadecuado. Extremo de 20 m completa 2021/2048 intentos, cerca del límite de trabajo.
 Conexiones superpuestas a Q3, sin soldar ni resolver todas las intersecciones;
-hojas angulosas/solapadas. FPS medidos para pino2.3.0 y roble3.0.0; sin viento, LOD ni bosque.
+hojas angulosas/solapadas. FPS medidos para pino2.3.0 y roble3.0.0 sin viento. Sin LOD ni bosque.
 Sin bloqueos técnicos fuera del sandbox. Dentro pueden fallar audio al cerrar
 Blender y sockets loopback; ejecución autorizada fuera. T5 captura por lotes acotados,
 bucle automático desactivado y dos dibujos explícitos por vista.
